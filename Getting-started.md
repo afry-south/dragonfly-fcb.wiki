@@ -1,0 +1,10 @@
+## Installation and configuration
+1.	Download ARM GCC (https://launchpad.net/gcc-arm-embedded/)
+2.	Download CooCox CoIDE (http://www.coocox.org/)
+3.	Download STM32 ST-LINK Utility (http://www.st.com/web/en/catalog/tools/PF258168)
+4.	Install ARM GCC
+5.	Install CoIDE
+6.	Configure CoIDE to point to ARM GCC  (In CoIDE, go to: Project->Select Toolchain Path)
+7.	Install STM32 ST-LINK Utility
+8.	Plug in USB cable from PC to ST-LINK on discovery board
+9.	If STM32 ST-LINK isn't discovered by Windows, try another USB port.
