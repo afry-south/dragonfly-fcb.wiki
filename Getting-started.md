@@ -1,3 +1,6 @@
+## Checking out the code
+1. Install a git client (such as Git Bash or SourceTree)
+
 ## Installation and configuration
 1.	Download ARM GCC (https://launchpad.net/gcc-arm-embedded/)
 2.	Download CooCox CoIDE (http://www.coocox.org/)
