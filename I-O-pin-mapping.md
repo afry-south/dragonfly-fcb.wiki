@@ -1,3 +1,4 @@
+### PORT A
  * PA.00 USER pushbutton
  * PA.05 SPI1_SCK (L3GD20 Gyroscope)
  * PA.06 SPI1_MISO (L3GD20 Gyroscope)
@@ -6,16 +7,19 @@
  * PA.12 USBDP
  * PA.13 SWDAT
  * PA.14 SWCLK
- *
+
+### PORT B
  * PB.03 TRACESWO
  * PB.04 TIM3_CH1 (Receiver PWM input)
  * PB.05 TIM3_CH2 (Receiver PWM input)
  * PB.06 I2C1_SCL (LSM303 Accelerometer/Magnetometer)
  * PB.07 I2C1_SDA (LSM303 Accelerometer/Magnetometer)
- *
+
+### PORT C
  * PC.14 OSC32_IN
  * PC.15 OSC32_OUT
- *
+
+### PORT D
  * PD.03 TIM2_CH1 (Receiver PWM input)
  * PD.04 TIM2_CH2 (Receiver PWM input)
  * PD.06 TIM2_CH4 (Receiver PWM input)
@@ -24,7 +28,8 @@
  * PD.13 TIM4_CH2 (ESC/Motor PWM output)
  * PD.14 TIM4_CH3 (ESC/Motor PWM output)
  * PD.15 TIM4_CH4 (ESC/Motor PWM output)
- *
+
+### PORT E
  * PE.00 L3GD20 INT1 (Interrupt 1)
  * PE.01 L3GD20 DRDY/INT2 (Data ready/interrupt 2)
  * PE.02 LSM303 DRDY (Data ready)
