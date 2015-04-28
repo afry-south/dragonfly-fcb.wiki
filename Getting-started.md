@@ -13,4 +13,4 @@
 9.	If STM32 ST-LINK isn't discovered by Windows, try another USB port.
 
 ### COM Port
-To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. It can be downloaded from here: [http://www.st.com/web/en/catalog/tools/PF257938](http://www.st.com/web/en/catalog/tools/PF257938)
+To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
