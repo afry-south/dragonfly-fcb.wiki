@@ -13,4 +13,4 @@ This is where Daniel keeps his FCB notes.
 * Flight logging (probably needs an external memory) -> Visualize performed flight in PC app
 * Flash writing stalls CPU if executed from flash.
 * Way ahead, it might be fun to replace the Discovery board with a self-designed PCB where sensors, I/O connectors etc could be chosen with care.
-* Build out own ESC:s to drive the motors (analog circuits? FPGA?)
+* Build our own ESC:s to drive the motors (analog circuits? FPGA?)
