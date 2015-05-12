@@ -1,0 +1,14 @@
+This is where Daniel keeps his FCB notes.
+
+### Notes to self
+* Replace floats with int values (for instance, use milli Newton instead of Newton etc.)
+* Calculate Moment of inertia (approx.) and Mass of quadrotor UAV. Could these be identified online?
+* Gather all relevant documentation in a suitable place (add the STM32F3 HAL and STM32CubeF3 .pdf's) to ONE project site. Store this documentation elsewhere?
+* Uses of DMA to set/read PWM?
+
+### Future ideas and plans
+* Online identification of thrust and drag coefficients (using sensor readings/estimation)
+* Extended Kalman filter or other non-linear estimation could improve upon the Linear Kalman filter
+* DF Simulator SW on PC. HIL (Hardware in loop) with the FCB.
+* Flight logging (probably needs an external memory) -> Visualize performed flight in PC app
+* Flash writing stalls CPU if executed from flash.
