@@ -12,5 +12,6 @@ This is where Daniel keeps his FCB notes.
 * DF Simulator SW on PC. HIL (Hardware in loop) with the FCB.
 * Flight logging (probably needs an external memory) -> Visualize performed flight in PC app. Done by Linux board?
 * Flash writing stalls CPU if executed from flash.
+* Perhaps an STM32 Nucleo board would have been an easier HW platform to work with?
 * Way ahead, it might be fun to replace the Discovery board with a self-designed PCB where sensors, I/O connectors etc could be chosen with care.
 * Build our own ESC:s to drive the motors (analog circuits? FPGA?)
