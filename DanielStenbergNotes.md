@@ -5,6 +5,7 @@ This is where Daniel keeps his FCB notes.
 * Calculate Moment of inertia (approx.) and Mass of quadrotor UAV. Could these be identified online?
 * Gather all relevant documentation in a suitable place (add the STM32F3 HAL and STM32CubeF3 .pdf's) to ONE project site. Store this documentation elsewhere?
 * Uses of DMA to set/read PWM?
+* Motor configuration struct (CW/CCW rotation, channel enumation etc.)
 
 ### Future ideas and plans
 * Online identification of thrust and drag coefficients (using sensor readings/estimation)
