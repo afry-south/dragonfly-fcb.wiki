@@ -16,5 +16,5 @@ This is where Daniel keeps his FCB notes.
 * Perhaps an STM32 Nucleo board would have been an easier HW platform to work with?
 * Way ahead, it might be fun to replace the Discovery board with a self-designed PCB where sensors, I/O connectors etc could be chosen with care.
 * Build our own ESC:s to drive the motors (analog circuits? FPGA?)
-* Use STMStudio tool for non-intrusive debugging
+* Use STMStudio tool for non-intrusive debugging and static code analysis
 * USB: If CDC is deemed to slow, perhaps use other class such as HID
