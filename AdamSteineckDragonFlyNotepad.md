@@ -2,9 +2,7 @@ This is where I keep notes about DragonFly development.
 
 ## Tools, Tips & Tricks
 ### git
-* remove executable permissions in cygwin
-
-    git update-index --chmod=-x FILENAME
+* `git update-index --chmod=-x FILENAME` remove executable permissions in cygwin
 
 ## To Read
 * Quadcopter Flight Theory, [Tomasso Bresciani's document (LTH)](http://www.control.lth.se/documents/2008/5823.pdf)
