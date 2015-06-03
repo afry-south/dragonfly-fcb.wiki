@@ -1,10 +1,15 @@
 This is where I keep notes about DragonFly development.
 
+## To Do
+
 ## Hardware
+### L3GD20 Gyroscope
 * In the [Gyroscope Document](https://one.afconsult.com/projects/38671/Documents/Embedded/Flight%20Control%20Board/HW%20Documentation/L3GD20%20Gyroscope.pdf) there is a page 15/44 where the orientation of the x, y and z axes are made clear. In our case:
  * the y axis longitudinally points in the direction of the USB contacts
  * the x axis points laterally parallell to the board in the direction of the black button
  * z axis vertically upwards.
+* Although the gyroscope circuit supports both I2C and SPI communications, the `stm32f3_discovery.c` file appears to initiate SPI communication only.
+* The sensitivity is set in DPS (degrees per second) - convert into radians??
 
 ## Tools, Tips & Tricks
 ### git
