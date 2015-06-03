@@ -1,5 +1,11 @@
 This is where I keep notes about DragonFly development.
 
+## Hardware
+* In the [Gyroscope Document](https://one.afconsult.com/projects/38671/Documents/Embedded/Flight%20Control%20Board/HW%20Documentation/L3GD20%20Gyroscope.pdf) there is a page 15/44 where the orientation of the x, y and z axes are made clear. In our case:
+ * the y axis longitudinally points in the direction of the USB contacts
+ * the x axis points laterally parallell to the board in the direction of the black button
+ * z axis vertically upwards.
+
 ## Tools, Tips & Tricks
 ### git
 * `git update-index --chmod=-x FILENAME` remove executable permissions in cygwin
