@@ -22,3 +22,11 @@ See the README.md file at the top of the git repo for installation and configuri
 
 ## IDE
 We use CooCox CoIDE. See [CoIDE](#CoIDE)
+
+## Termite
+This is a terminal emulator used to view printouts via a USB cable to a Windows PC.
+
+(settings image tbd)
+
+## Workstation
+FCB software is developed on a Windows PC running MS Windows 7.
