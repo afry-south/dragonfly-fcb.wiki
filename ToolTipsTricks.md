@@ -9,7 +9,7 @@ We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tu
 * `git config user.email "someone@somewhere.com"` set email address BEFORE committing
 * Clone repo: `git clone https://github.com/afconsult-south/dragonfly-fcb.git your-repo-name`
 * `git checkout -b new_local_branch_name remotes/origin/anyremote_branch_name` create a new branch to track a remote branch. 
-** `remote_branch_name` should be `master` if you are starting FCB development.
+ * `remote_branch_name` should be `master` if you are starting FCB development.
 
 ## CoIDE
 ### Installing CoIDE
