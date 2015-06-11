@@ -26,7 +26,7 @@ We use CooCox CoIDE. See [CoIDE](#CoIDE)
 ## Termite
 This is a terminal emulator used to view printouts via a USB cable to a Windows PC.
 
-(settings image tbd)
+![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/Tools/Termite/termite_settings_dragonfly-fcb.png)
 
 ## Workstation
 FCB software is developed on a Windows PC running MS Windows 7.
