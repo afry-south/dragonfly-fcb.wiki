@@ -1,4 +1,4 @@
-### Specifications
+## Specifications
 * STM32F303VCT6 microcontroller featuring 256 KB Flash, 48 KB RAM in an LQFP100 package
 On-board ST-LINK/V2 with selection mode switch to use the kit as a standaloneST-LINK/V2 (with SWD connector for programming and debugging)
 * Board power supply: through USB bus or from an external 3 V or 5 V supply voltage
@@ -9,3 +9,9 @@ LSM303DLHC, ST MEMS system-in-package featuring a 3D digital linear acceleration
 * Two pushbuttons (user and reset)
 * USB USER with Mini-B connector
 * Extension header for all LQFP100 I/Os for quick connection to prototyping board and easy probing
+
+## Manuals & Documentation
+
+### STM manuals
+* [STM32F3 Discovery User Manual doc UM1570](http://www.st.com/st-web-ui/static/active/jp/resource/technical/document/user_manual/DM00063382.pdf)
+
