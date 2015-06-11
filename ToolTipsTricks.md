@@ -1,9 +1,15 @@
 The tools we use in alphabetic order. 
 
 ## git
+
 We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tutorial.
 *  `git update-index --chmod=-x FILENAME` remove executable permissions (they show up in cygwin).
 
+### git workflow
+* `git config user.email "someone@somewhere.com"` set email address BEFORE committing
+* Clone repo: `git clone https://github.com/afconsult-south/dragonfly-fcb.git your-repo-name`
+* `git checkout -b new_local_branch_name remotes/origin/anyremote_branch_name` create a new branch to track a remote branch. 
+** `remote_branch_name` should be `master` if you are starting FCB development.
 
 ## CoIDE
 ### Installing CoIDE
