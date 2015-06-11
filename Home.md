@@ -11,7 +11,7 @@ tbd
 
 ### Design
 ### Tools
-We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tutorial.
+See the [Tools, Tips & Tricks page](ToolTipsTricks). It has work instructions for tools used to develop FCB.
 
 ## Hardware
 The Flight Control board is implemented on an STM32F3 Discovery evaluation board which has builtin gyro, accelerometer, magnetometer.
