@@ -14,8 +14,7 @@ This is where I keep notes about DragonFly development.
 * The sensitivity is set in DPS (degrees per second) - convert into radians??
 
 ## Tools, Tips & Tricks
-### git
-* `git update-index --chmod=-x FILENAME` remove executable permissions in cygwin
+Look [here](ToolTipsTricks).
 
 ## To Read
 * Quadcopter Flight Theory, [Tomasso Bresciani's document (LTH)](http://www.control.lth.se/documents/2008/5823.pdf)
