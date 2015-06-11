@@ -14,10 +14,7 @@ tbd
 See the [Tools, Tips & Tricks page](ToolTipsTricks). It has work instructions for tools used to develop FCB.
 
 ## Hardware
-The Flight Control board is implemented on an STM32F3 Discovery evaluation board which has builtin gyro, accelerometer, magnetometer.
-
-### Hardware manuals
-* [STM32F3 Discovery User Manual doc UM1570](http://www.st.com/st-web-ui/static/active/jp/resource/technical/document/user_manual/DM00063382.pdf)
+The Flight Control board is implemented on an STM32F3 Discovery evaluation board which has builtin gyro, accelerometer, magnetometer. See the [STM32F3Discovery](STM32F3Discovery) page, there are links and specifications on that page.
 
 ## See also
 * table of [Abbreviations & Acronyms](AbbreviationsAcronyms)
