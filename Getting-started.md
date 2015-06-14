@@ -14,3 +14,6 @@
 
 ### COM Port
 To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
+
+### To come
+Set up environment with GCC for ARM, Eclipse IDE, OpenOCD Debugger and Git. More details on compiler/linker commands, project settings and git usage (see also ToolsTipsTricks).
