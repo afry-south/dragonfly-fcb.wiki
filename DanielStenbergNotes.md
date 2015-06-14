@@ -6,6 +6,7 @@ This is where Daniel keeps his FCB notes.
 * Gather all relevant documentation in a suitable place (add the STM32F3 HAL and STM32CubeF3 .pdf's) to ONE project site. Store this documentation elsewhere?
 * Uses of DMA to set/read PWM?
 * Use STM32/ARM-Cortex simulator? QEMU: http://wiki.qemu.org/Main_Page, http://gnuarmeclipse.livius.net/wiki/How_to_use_QEMU. Support STM32F3Discovery "STM32F3-Discovery    ST Discovery kit for STM32F303 line (Experimental)"
+* Investigate motor and ESC:s. Check how input signals relate to 3-phase sinusoid output. Make a DC motor model (first order, use motor KV value, Jr inertia of motor+propeller etc) and calculate time constant. Set up an optical rpm sensor (led lamp+photoresistor) and check the rpm on oscilloscope (2 pulses per revolution if measured through propeller disc).
 
 ### Future ideas and plans
 * Online identification of thrust and drag coefficients (using sensor readings/estimation)
