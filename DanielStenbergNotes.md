@@ -1,7 +1,7 @@
 This is where Daniel keeps his FCB notes.
 
 ### Notes to self
-* Use printing to terminal in code (receiver.c)
+* Use printing to terminal in code (receiver.c, print some information, calibration values, receiver pulse values, period etc)
 * Replace floats with int values (for instance, use milli Newton instead of Newton etc.)
 * Calculate Moment of inertia (approx.) and Mass of quadrotor UAV. Could these be identified online?
 * Gather all relevant documentation in a suitable place (add the STM32F3 HAL and STM32CubeF3 .pdf's) to ONE project site. Store this documentation elsewhere?
