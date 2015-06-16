@@ -1,9 +1,11 @@
 ## Coding conventions
 We use the following conventions for naming code:
-* Variables begin with lowercase, every new word is uppercase: `uint8_t myVariable`
-* Function names begin with uppercase, every new word is uppercase: `void MyFunction(void)`
+* Variables begin with lowercase, every new word is uppercase: 
+ * `uint8_t myVariable`
+* Function names begin with uppercase, every new word is uppercase: 
+ *`void MyFunction(void)`
 * Structs begin with uppercase:
-`struct MyStruct {
+ * `struct MyStruct {
   uint8_t firstMember;
   uint8_t secondMember;
 };`
