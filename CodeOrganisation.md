@@ -1,0 +1,14 @@
+## Coding conventions
+We use the following conventions for naming code:
+* Variables begin with lowercase, every new word is uppercase: `uint8_t myVariable`
+* Function names begin with uppercase, every new word is uppercase: `void MyFunction(void)`
+* Structs begin with uppercase:
+`struct MyStruct {
+  uint8_t firstMember;
+  uint8_t secondMember;
+};`
+* typedefs begin with uppercase `typedef uint32_t TimerHandle;`
+* enum and #define are allcaps with underscores:
+ * `enum { MY_ENUM = 0x2 };`
+ * `#define MY_STRING "Danger, Will Robinson!"`
+ * We prefer enum above #define for numbers.
