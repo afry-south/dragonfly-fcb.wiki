@@ -13,5 +13,6 @@ LSM303DLHC, ST MEMS system-in-package featuring a 3D digital linear acceleration
 ## Manuals & Documentation
 
 ### STM manuals
-* [STM32F3 Discovery User Manual doc UM1570](http://www.st.com/st-web-ui/static/active/jp/resource/technical/document/user_manual/DM00063382.pdf)
+* [STM32F3 Discovery - User Manual UM1570](http://www.st.com/st-web-ui/static/active/jp/resource/technical/document/user_manual/DM00063382.pdf)
+* [Developing Applications on STM32Cube with RTOS - User Manual UM1722](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105262.pdf)
 
