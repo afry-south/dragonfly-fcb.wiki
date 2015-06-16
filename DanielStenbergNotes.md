@@ -12,6 +12,7 @@ This is where Daniel keeps his FCB notes.
 * Failt detection and handling
 * Make a motor configuration struct typedef so that each motor channel (1-4) can be enumerated with a different motor number. Define forward as between motor 1 and 2?
 * Scilab + XCos simulator (also used for HIL?)
+* Use low power mode / sleep mode in main loop to save MCU power? (Peripheral must be kept running and system must be able to wake up from any interrupt source)
 
 ### Future ideas and plans
 * Online identification of thrust and drag coefficients (using sensor readings/estimation)
