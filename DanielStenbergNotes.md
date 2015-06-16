@@ -11,7 +11,7 @@ This is where Daniel keeps his FCB notes.
 * Risk analysis, functional safety analysis - classification (SIL?)
 * Failt detection and handling
 * Make a motor configuration struct typedef so that each motor channel (1-4) can be enumerated with a different motor number. Define forward as between motor 1 and 2?
-* Scilab + XCox simulator (also used for HIL?)
+* Scilab + XCos simulator (also used for HIL?)
 
 ### Future ideas and plans
 * Online identification of thrust and drag coefficients (using sensor readings/estimation)
