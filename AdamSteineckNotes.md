@@ -6,6 +6,9 @@ This is where I keep notes about DragonFly development.
   * The current idea with thread pending on semaphore that's given from ISR does not yet work.
  * Fix up the header file definitions. Perhaps look into newer versions of STM32 Cube.
 
+## Theory
+* A Kalman filter provides an estimated state from measurements, in cases where the state is not directly observable.
+
 ## Hardware
 ### L3GD20 Gyroscope
 * We set the full scale setting to 500 dps, because 250 dps is a rather slow roll and a wind gust could easily create this roll rate.
