@@ -5,6 +5,7 @@ This is where I keep notes about DragonFly development.
  * Fix the gyroscope race conditions and the fact that it's being read too seldom. The oscilloscope giving a 10Hz DRDY frequence is of course that the thread reading it only reads every 100ms.
   * The current idea with thread pending on semaphore that's given from ISR does not yet work.
  * Fix up the header file definitions. Perhaps look into newer versions of STM32 Cube.
+* Change the name of `df_error`to `fcb_error`, FCB is the name of our application domain and they signify application errors.
 
 ## Theory
 * A Kalman filter provides an estimated state from measurements, in cases where the state is not directly observable.
