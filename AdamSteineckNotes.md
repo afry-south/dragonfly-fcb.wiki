@@ -2,6 +2,7 @@ This is where I keep notes about DragonFly development.
 
 ## To Do
 * Select the "navigation" camera perhaps from this one: https://pixhawk.org/modules/px4flow
+ * Find out whether our STM32F3 accelerometer sensor is accurate enought to actually use for speed estimates.
 * Gyro 
  * Fix the gyroscope race conditions and the fact that it's being read too seldom. The oscilloscope giving a 10Hz DRDY frequence is of course that the thread reading it only reads every 100ms.
   * The current idea with thread pending on semaphore that's given from ISR does not yet work.
