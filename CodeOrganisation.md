@@ -1,4 +1,5 @@
-## Coding conventions
+## Naming
+### Capitalisation
 We use the following conventions for naming code:
 * Variables begin with lowercase, every new word is uppercase: 
  * `uint8_t myVariable`
@@ -14,3 +15,12 @@ We use the following conventions for naming code:
  * `enum { MY_ENUM = 0x2 };`
  * `#define MY_STRING "Danger, Will Robinson!"`
  * We prefer enum above #define for numbers.
+
+### Choice of names
+* A function name must contain a verb
+* Pairs of functions that do the reverse operation should use antonyms.
+ * start - stop
+ * begin - end
+ * open - close
+ * set up - tear down
+ * assemble - dismantle
