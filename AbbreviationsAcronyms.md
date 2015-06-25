@@ -6,6 +6,7 @@ AHB | Advanced High-Performance bus (STM32 HW)
 APB | Advanced Peripheral bus (STM32 HW)
 BSP | Board-specific Package
 CDC | USB Communication Device Class
+CRC | Cyclic Redundancy Check
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
 I2C | Inter-integrated Circuit
