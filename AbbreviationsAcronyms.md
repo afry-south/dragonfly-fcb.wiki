@@ -3,13 +3,14 @@ This page has a list of abbreviations and acronyms in the DragonFly project.
 Abbreviation or Acronym  | Meaning
 :------------- | :-------------
 AHB | Advanced High-Performance bus (STM32 HW)
-APB | Advanced Peripheral bus (STM32 HW)
+APB | Advanced Peripheral bus (STM32 HW has APB1 and APB2)
 BSP | Board-specific Package
 CDC | USB Communication Device Class
 CRC | Cyclic Redundancy Check
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
 HAL | Hardware Abstraction Layer
+HCLK | CPU clock
 HSE | High Speed External Clock
 HSI | High Speed Internal Clock
 I2C | Inter-integrated Circuit
@@ -19,10 +20,12 @@ MCU | Microcontroller Unit
 MSP | MCU Specific Package
 PCD | Peripheral Controller Driver (USB)
 PID | Proportional Integral Derivative Control Algorithm
+PLL | Phase-locked Loop Clock
 PVD | Programmable Voltage Detection
 PWM | Pulse-width Modulation
 RCC | Reset and Clock Control
 RTOS | Real-time Operating System
 SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
 SPI | Serial Peripheral Interface
+SYSCLK | System Clock
 VCP | Virtual Com Port
