@@ -13,6 +13,7 @@ HAL | Hardware Abstraction Layer
 I2C | Inter-integrated Circuit
 MCU | Microcontroller Unit
 MSP | MCU Specific Package
+PCD | Peripheral Controller Driver (USB)
 PID | Proportional Integral Derivative Control Algorithm
 PVD | Programmable Voltage Detection
 PWM | Pulse-width Modulation
