@@ -12,5 +12,6 @@ I2C | Inter-integrated Circuit
 MCU | Microcontroller Unit
 MSP | MCU Specific Package
 PID | Proportional Integral Derivative Control Algorithm
+PWM | Pulse-width Modulation
 SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
 SPI | Serial Peripheral Interface
