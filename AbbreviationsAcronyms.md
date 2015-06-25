@@ -7,8 +7,10 @@ APB | Advanced Peripheral bus (STM32 HW has APB1 and APB2)
 BSP | Board-specific Package
 CDC | USB Communication Device Class
 CRC | Cyclic Redundancy Check
+DMA | Direct Memory Access
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
+GPIO | General-purpose Input/Output
 HAL | Hardware Abstraction Layer
 HCLK | CPU clock
 HSE | High Speed External Clock
