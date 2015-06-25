@@ -14,6 +14,7 @@ I2C | Inter-integrated Circuit
 MCU | Microcontroller Unit
 MSP | MCU Specific Package
 PID | Proportional Integral Derivative Control Algorithm
+PVD | Programmable Voltage Detection
 PWM | Pulse-width Modulation
 RTOS | Real-time Operating System
 SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
