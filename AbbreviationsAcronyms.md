@@ -16,6 +16,7 @@ MSP | MCU Specific Package
 PID | Proportional Integral Derivative Control Algorithm
 PVD | Programmable Voltage Detection
 PWM | Pulse-width Modulation
+RCC | Reset and Clock Control
 RTOS | Real-time Operating System
 SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
 SPI | Serial Peripheral Interface
