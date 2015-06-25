@@ -9,6 +9,7 @@ CDC | USB Communication Device Class
 CRC | Cyclic Redundancy Check
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
+HAL | Hardware Abstraction Layer
 I2C | Inter-integrated Circuit
 MCU | Microcontroller Unit
 MSP | MCU Specific Package
