@@ -10,7 +10,11 @@ CRC | Cyclic Redundancy Check
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
 HAL | Hardware Abstraction Layer
+HSE | High Speed External Clock
+HSI | High Speed Internal Clock
 I2C | Inter-integrated Circuit
+LSE | Low Speed External Clock
+LSI | Low Speed Internal Clock
 MCU | Microcontroller Unit
 MSP | MCU Specific Package
 PCD | Peripheral Controller Driver (USB)
