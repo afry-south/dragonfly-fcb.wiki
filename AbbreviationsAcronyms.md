@@ -8,6 +8,7 @@ BSP | Board-specific Package
 CDC | USB Communication Device Class
 CRC | Cyclic Redundancy Check
 DMA | Direct Memory Access
+EXTI | External Interrupt
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
 GPIO | General-purpose Input/Output
