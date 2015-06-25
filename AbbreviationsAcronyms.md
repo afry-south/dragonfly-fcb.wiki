@@ -2,6 +2,14 @@ This page has a list of abbreviations and acronyms in the DragonFly project.
 
 Abbreviation or Acronym  | Meaning
 :------------- | :-------------
-AHB  | Advanced High-Performance bus (STM32 HW)
+AHB | Advanced High-Performance bus (STM32 HW)
+APB | Advanced Peripheral bus (STM32 HW)
+BSP | Board-specific Package
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
+I2C | Inter-integrated Circuit
+MCU | Microcontroller Unit
+MSP | MCU Specific Package
+PID | Proportional Integral Derivative Control Algorithm
+SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
+SPI | Serial Peripheral Interface
