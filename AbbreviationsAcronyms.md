@@ -27,5 +27,6 @@ RCC | Reset and Clock Control
 RTOS | Real-time Operating System
 SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
 SPI | Serial Peripheral Interface
+SWD | Serial Wire Debug
 SYSCLK | System Clock
 VCP | Virtual Com Port
