@@ -8,6 +8,7 @@ BSP | Board-specific Package
 CDC | USB Communication Device Class
 CRC | Cyclic Redundancy Check
 DMA | Direct Memory Access
+EKF | Extended Kalman Filter
 EXTI | External Interrupt
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
@@ -17,6 +18,7 @@ HCLK | CPU clock
 HSE | High Speed External Clock
 HSI | High Speed Internal Clock
 I2C | Inter-integrated Circuit
+KF | (Linear) Kalman Filter
 LSE | Low Speed External Clock
 LSI | Low Speed Internal Clock
 MCU | Microcontroller Unit
