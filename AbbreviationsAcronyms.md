@@ -19,3 +19,4 @@ PWM | Pulse-width Modulation
 RTOS | Real-time Operating System
 SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
 SPI | Serial Peripheral Interface
+VCP | Virtual Com Port
