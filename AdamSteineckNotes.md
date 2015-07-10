@@ -10,7 +10,6 @@ This is where I keep notes about DragonFly development.
  * Reset the gyroscope upon boot of FCB.
   * For instance if the USB cable is attached, the code uploaded power remains on and the gyroscope doesn't reset and code doesn't work.
  * Figure out why it isn't possible to read the gyro from the ISR when no FreeRTOS scheduler is launched. This is odd and should work just fine.
-
 * CRC
  * separate initialisation and use of `Calculate_CRC`
 
