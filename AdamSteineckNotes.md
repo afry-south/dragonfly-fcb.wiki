@@ -5,6 +5,7 @@ This is where I keep notes about DragonFly development.
  * Find out whether our STM32F3 accelerometer sensor is accurate enought to actually use for speed estimates.
 * Magnetometer
  * an example: https://my.st.com/public/STe2ecommunities/mcu/Lists/STM32Discovery/Attachments/10198/main.c
+ * See this [AN3192 application note for the magnetometer](https://www.pololu.com/file/0J434/LSM303DLH-compass-app-note.pdf)
 * Gyro 
  * Apparently BSP_GYRO_GetXYZ has to be called from ''both'' the ISR and the looping thread in order for the DRDY interrupt to be triggered at the 95Hz rate. So it seems that BSP is probably broken somewhere.
  * Reset the gyroscope upon boot of FCB.
