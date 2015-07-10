@@ -6,14 +6,13 @@ This is where I keep notes about DragonFly development.
 * Magnetometer
  * an example: https://my.st.com/public/STe2ecommunities/mcu/Lists/STM32Discovery/Attachments/10198/main.c
 * Gyro 
- * Fix up the header file definitions. Perhaps look into newer versions of STM32 Cube.
  * Apparently BSP_GYRO_GetXYZ has to be called from ''both'' the ISR and the looping thread in order for the DRDY interrupt to be triggered at the 95Hz rate. So it seems that BSP is probably broken somewhere.
  * Reset the gyroscope upon boot of FCB.
   * For instance if the USB cable is attached, the code uploaded power remains on and the gyroscope doesn't reset and code doesn't work.
+ * Figure out why it isn't possible to read the gyro from the ISR when no FreeRTOS scheduler is launched. This is odd and should work just fine.
+
 * CRC
  * separate initialisation and use of `Calculate_CRC`
-* Misc
- * Figure out why it isn't possible to read the gyro from the ISR when no FreeRTOS scheduler is launched. This is odd and should work just fine.
 
 ## Theory
 * A Kalman filter provides an estimated state from measurements, in cases where the state is not directly observable.
