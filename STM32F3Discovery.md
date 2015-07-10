@@ -4,7 +4,7 @@ On-board ST-LINK/V2 with selection mode switch to use the kit as a standaloneST-
 * Board power supply: through USB bus or from an external 3 V or 5 V supply voltage
 * External application power supply: 3 V and 5 V
 * L3GD20, ST MEMS motion sensor, 3-axis digital output gyroscope
-LSM303DLHC, ST MEMS system-in-package featuring a 3D digital linear acceleration sensor and a 3D digital magnetic sensor
+* LSM303DLHC, ST MEMS system-in-package featuring a 3D digital linear acceleration sensor and a 3D digital magnetic sensor. [Link to LSM303DLHC Data Sheet](http://www.st.com/web/en/resource/technical/document/datasheet/DM00027543.pdf)
 * Ten LEDs
 * Two pushbuttons (user and reset)
 * USB USER with Mini-B connector
