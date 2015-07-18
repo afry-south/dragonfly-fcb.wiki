@@ -24,3 +24,4 @@ We use the following conventions for naming code:
  * open - close
  * set up - tear down
  * assemble - dismantle
+ * init - deinit
