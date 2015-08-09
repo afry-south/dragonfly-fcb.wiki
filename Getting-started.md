@@ -25,19 +25,26 @@ Before using your Eclipse workspace, some recommended settings for it are provid
 Messes up include paths in source. TODO: UPDATE WITH INSTRUCTIONS
 
 ### Set auto-save when build and text encoding
-After entering the _Preferences_ menu, go to _General->Workspace_
+In the _Preferences_ menu, go to _General->Workspace_
 
 * Enable automatic save when building: Check the _Save automatically before build_ box
 * Select text encoding to UTF-8: Look under _Text file encoding_ and select _Other: UTF-8_
 * Set line delimeter type to Unix: Look under _New text file line delimiter_ and select _Other: Unix_
 
 ### Editor Settings
-After entering the _Preferences_ menu, go to _General->Editors->Text Editors_.
+In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 
 * Set tab width to 2
 * Uses spaces instead of tabs: Check the _Insert spaces for tabs_ box
 * Enable line numbering: Check the _Show line numbering_ box
 * Enable print margin: Check the _Show print margin_ box and set the margin to 80
+
+### Set code style formatter
+In the _Preferences_ menu, go to _C/C++->Code Style->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _GNU_.
+
+### Build console settings
+
+### Debug configuration settings
 
 # Build Tools
 These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
