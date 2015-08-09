@@ -37,6 +37,9 @@ Read more: http://gnuarmeclipse.livius.net/
 
 ## Workspace configuration
 
+## Build Tools
+(For Windows only)
+
 ## Installing the GCC ARM Toolchain
 
 ## Checking out the source code project
