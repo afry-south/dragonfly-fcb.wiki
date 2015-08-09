@@ -27,7 +27,7 @@ Read more: http://gnuarmeclipse.livius.net/
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
 
-## Installing the Eclipse CDT with GCC ARM Eclipse Plug-ins
+## Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
 2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
 3. Install the _GNU ARM Eclipse Plug-ins_ by going to _Help->Install new software..._. In the _Install_ windows, press _Add..._ and fill in:
