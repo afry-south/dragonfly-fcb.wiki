@@ -39,7 +39,12 @@ Read more: http://gnuarmeclipse.livius.net/
 ## Workspace configuration
 
 ## Build Tools
-(For Windows only)
+These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
+
+1. Download the Build Tools from here for 32 or 64 bit Windows:  http://sourceforge.net/projects/gnuarmeclipse/files/Build%20Tools/
+2. Install the Build Tools
+
+That should be it as the Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
 
 ## Installing the GCC ARM Toolchain
 
@@ -47,3 +52,7 @@ Read more: http://gnuarmeclipse.livius.net/
 
 ## Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
+
+## More information
+* The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging and more. Link: http://gnuarmeclipse.livius.net/
+* The _GCC ARM Embedded_ site provides information on the toolchain. Link: https://launchpad.net/gcc-arm-embedded
