@@ -1,4 +1,5 @@
-
+# Introduction
+This tutorial aims to get new developers started with the development environment for the Dragonfly FCB project. This includes configuration and usage of the Eclipse CDT IDE, GCC ARM Embedded Toolchain, OpenOCD debug suite etc.
 
 # What you will need
 - Java
