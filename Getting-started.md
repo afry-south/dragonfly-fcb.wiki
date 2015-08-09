@@ -19,7 +19,7 @@ To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual
 Set up environment with GCC for ARM, Eclipse IDE, OpenOCD Debugger and Git. More details on compiler/linker commands, project settings and git usage (see also ToolsTipsTricks).
 Read more: http://gnuarmeclipse.livius.net/
 
-### What you will need
+## What you will need
 - Eclipse CDT
 - GCC ARM Embedded Toolchain
 - GNU ARM Eclipse Plug-in (downloadable through Eclipse Plug-in Manager)
@@ -27,7 +27,7 @@ Read more: http://gnuarmeclipse.livius.net/
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
 
-### Setting up the Eclipse Build Environment
+## Installing the Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
 2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
 3. Install the _GNU ARM Eclipse Plug-ins_ by going to _Help->Install new software..._. In the _Install_ windows, press _Add..._ and fill in:
@@ -35,10 +35,11 @@ Read more: http://gnuarmeclipse.livius.net/
 <br>Location: _http://gnuarmeclipse.sourceforge.net/updates_
 4. Select the top-level item named _GNU ARM C/C++ Cross Development Tools_ and press _Next_ to start the installation procedure
 
+## Workspace configuration
 
-Eclipse Plug-in settings bla bla
+## Installing the GCC ARM Toolchain
 
-### Checking out the source code project
+## Checking out the source code project
 
-### Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
+## Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
