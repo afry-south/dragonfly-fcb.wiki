@@ -22,6 +22,7 @@ Before using your Eclipse workspace, some recommended settings for it are provid
 
 * Enable automatic save when building: _General->Workspace_, check the _Save automatically before build_ box
 * Select text encoding to UTF-8: _General->Workspace_, look under _Text file encoding_ and select _Other: UTF-8_
+* Set line delimeter type to Unix: _General->Workspace_, look under _New text file line delimiter_ and select _Other: Unix_
 
 ## Build Tools
 These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
