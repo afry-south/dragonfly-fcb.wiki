@@ -22,7 +22,7 @@ This tutorial aims to get new developers started with the development environmen
 4. Select the top-level item named _GNU ARM C/C++ Cross Development Tools_ and press _Next_ to start the installation procedure
 
 # Workspace configuration
-Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_.
+Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_. Most of the suggested settings listed in this section can also be set as project-specific settings. If you do not wish to set these settings for the entire workspace, wait until you have the project in place and edit these settings for the project only then.
 
 ### Turn of auto-indexing and discovery
 Messes up include paths in source. TODO: UPDATE WITH INSTRUCTIONS
