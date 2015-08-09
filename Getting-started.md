@@ -12,9 +12,6 @@
 8.	Plug in USB cable from PC to ST-LINK on discovery board
 9.	If STM32 ST-LINK isn't discovered by Windows, try another USB port.
 
-### COM Port
-To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
-
 ### To come
 Set up environment with GCC for ARM, Eclipse IDE, OpenOCD Debugger and Git. More details on compiler/linker commands, project settings and git usage (see also ToolsTipsTricks).
 Read more: http://gnuarmeclipse.livius.net/
@@ -28,6 +25,7 @@ Read more: http://gnuarmeclipse.livius.net/
 - OpenOCD Debugger
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
+- Egit plig-in for Git
 
 ## Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
@@ -53,6 +51,18 @@ That should be it as the Build Tools adds a Windows registry key during installa
 
 ## Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
+
+## Egit plugin for Git
+
+## COM Port
+### Windows
+To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
+
+### Linux
+Try to use the built-in com port driver
+
+### Terminal
+Termite, Putty or equivalent
 
 ## More information
 * The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging and more. Link: http://gnuarmeclipse.livius.net/
