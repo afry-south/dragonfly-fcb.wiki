@@ -8,6 +8,7 @@
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
 - Egit plig-in for Git
+- QEMU
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
@@ -63,6 +64,8 @@ Try to use the built-in com port driver
 ### Terminal
 Termite, Putty or equivalent
 
-## More information
+# QEMU system emulator
+
+# More information
 * The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging and more. Link: http://gnuarmeclipse.livius.net/
 * The _GCC ARM Embedded_ site provides information on the toolchain. Link: https://launchpad.net/gcc-arm-embedded
