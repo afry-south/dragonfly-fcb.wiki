@@ -43,8 +43,13 @@ In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 In the _Preferences_ menu, go to _C/C++->Code Style->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _GNU_.
 
 ### Build console settings
+In the _Preferences_ menu, go to _C/C++->Build->Console_.
 
-### Debug configuration settings
+* Check the _Always clear console before building_, _Open console when building_, _Bring console to top when building_ and _Wrap lines on the console_ boxes.
+* Increase _Limit console output_ to 5000 lines.
+
+### Enable launching of previously launched application
+In the _Preferences_ menu, go to _Run/Debug_. Under _Launch operation_, set _Always launch previously launched application_. This makes Eclipse use the previously launched debug configuration by default.
 
 # Build Tools
 These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
