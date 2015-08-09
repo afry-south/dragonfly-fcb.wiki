@@ -96,7 +96,7 @@ That should be it as the Build Tools adds a Windows registry key during installa
 # Cloning the source code project with git
 The source code is version controlled using git, hosted on github.com. Using a git client, such as _GitBash_, the following command is used to download a local copy of the master branch source code.
 
-`git clone https://github.com/afconsult-south/dragonfly-fcb.git [path/to/local/eclipse/workspace]`
+`git clone https://github.com/afconsult-south/dragonfly-fcb.git [path/to/local/eclipse/workspace]/dragonfly-fcb`
 
 Alternatively, a git client with a GUI can be used, such as _SourceTree_. There is also a git plug-in (EGit) for Eclipse, which could be used for an even more Eclipse-integrated environment.
 
