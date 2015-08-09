@@ -31,9 +31,11 @@ After entering the _Preferences_ menu, go to _General->Workspace_
 * Select text encoding to UTF-8: Look under _Text file encoding_ and select _Other: UTF-8_
 * Set line delimeter type to Unix: Look under _New text file line delimiter_ and select _Other: Unix_
 
-### Line numbers and margins in editor
+### Editor Settings
 After entering the _Preferences_ menu, go to _General->Editors->Text Editors_.
 
+* Set tab width to 2
+* Uses spaces instead of tabs: Check the _Insert spaces for tabs_ box
 * Enable line numbering: Check the _Show line numbering_ box
 * Enable print margin: Check the _Show print margin_ box and set the margin to 80
 
