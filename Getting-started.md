@@ -29,7 +29,11 @@ Read more: http://gnuarmeclipse.livius.net/
 
 ### Setting up the Eclipse Build Environment
 1. Make sure you have the latest version of Java installed on your computer.
-2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to Help->Install new software).
+2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
+3. Install the _GNU ARM Eclipse Plug-ins_ by going to _Help->Install new software..._. In the _Install_ windows, press _Add..._ and fill in:
+Name: _GNU ARM Eclipse Plug-ins_
+Location: _http://gnuarmeclipse.sourceforge.net/updates_
+4. Select the top-level item named _GNU ARM C/C++ Cross Development Tools_ and press _Next_ to start the installation procedure
 
 
 Eclipse Plug-in settings bla bla
