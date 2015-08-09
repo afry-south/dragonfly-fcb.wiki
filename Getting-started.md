@@ -1,4 +1,4 @@
-## What you will need
+# What you will need
 - Java
 - Eclipse CDT
 - GCC ARM Embedded Toolchain
@@ -9,7 +9,7 @@
 - STM32 ST-Link Utility
 - Egit plig-in for Git
 
-## Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
+# Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
 2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
 3. Install the _GNU ARM Eclipse Plug-ins_ by going to _Help->Install new software..._. In the _Install_ windows, press _Add..._ and fill in:
@@ -17,7 +17,7 @@
 <br>Location: _http://gnuarmeclipse.sourceforge.net/updates_
 4. Select the top-level item named _GNU ARM C/C++ Cross Development Tools_ and press _Next_ to start the installation procedure
 
-## Workspace configuration
+# Workspace configuration
 Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_.
 
 ### Turn of auto-indexing and discovery
@@ -36,7 +36,7 @@ After entering the _Preferences_ menu, go to _General->Editors->Text Editors_.
 * Enable line numbering: Check the _Show line numbering_ box
 * Enable print margin: Check the _Show print margin_ box and set the margin to 80
 
-## Build Tools
+# Build Tools
 These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
 
 1. Download the Build Tools from here for 32 or 64 bit Windows:  http://sourceforge.net/projects/gnuarmeclipse/files/Build%20Tools/
@@ -44,16 +44,16 @@ These build tools are only required if you're running Eclipse on a Windows syste
 
 That should be it as the Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
 
-## Installing the GCC ARM Toolchain
+# Installing the GCC ARM Toolchain
 
-## Checking out the source code project
+# Checking out the source code project
 
-## Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
+# Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
 
-## Egit plugin for Git
+# Egit plugin for Git
 
-## COM Port
+# COM Port
 ### Windows
 To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
 
