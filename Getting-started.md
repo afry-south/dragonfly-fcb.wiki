@@ -20,6 +20,9 @@
 ## Workspace configuration
 Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_.
 
+### Turn of auto-indexing and discovery
+Messes up include paths in source. TODO: UPDATE WITH INSTRUCTIONS
+
 ### Set auto-save when build and text encoding
 After entering the _Preferences_ menu, go to _General->Workspace_
 
