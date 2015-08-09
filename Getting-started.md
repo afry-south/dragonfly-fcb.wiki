@@ -51,15 +51,23 @@ In the _Preferences_ menu, go to _C/C++->Build->Console_.
 ### Enable launching of previously launched application
 In the _Preferences_ menu, go to _Run/Debug_. Under _Launch operation_, set _Always launch previously launched application_. This makes Eclipse use the previously launched debug configuration by default.
 
-# Build Tools
+# Installing the GCC ARM Embedded Toolchain
+Download and install the latest release of  the GCC ARM Embedded Toolchain from https://launchpad.net/gcc-arm-embedded
+
+### Windows
+1. Download the latest release's .exe file and start the installation.
+2. It is recommended to **not** change the install path,since the GNU ARM Eclipse plug-in tries to automatically discover the toolchain in this default location.
+3. In the final window be sure you disable adding the toolchain path to the environment.
+
+### Linux
+
+# Build Tools (Windows users only)
 These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
 
 1. Download the Build Tools from here for 32 or 64 bit Windows:  http://sourceforge.net/projects/gnuarmeclipse/files/Build%20Tools/
 2. Install the Build Tools
 
 That should be it as the Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
-
-# Installing the GCC ARM Toolchain
 
 # Checking out the source code project
 
