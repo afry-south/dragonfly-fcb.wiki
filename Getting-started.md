@@ -20,9 +20,18 @@
 ## Workspace configuration
 Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_.
 
-* Enable automatic save when building: _General->Workspace_, check the _Save automatically before build_ box
-* Select text encoding to UTF-8: _General->Workspace_, look under _Text file encoding_ and select _Other: UTF-8_
-* Set line delimeter type to Unix: _General->Workspace_, look under _New text file line delimiter_ and select _Other: Unix_
+### Set auto-save when build and text encoding
+After entering the _Preferences_ menu, go to _General->Workspace_
+
+* Enable automatic save when building: Check the _Save automatically before build_ box
+* Select text encoding to UTF-8: Look under _Text file encoding_ and select _Other: UTF-8_
+* Set line delimeter type to Unix: Look under _New text file line delimiter_ and select _Other: Unix_
+
+### Line numbers and margins in editor
+After entering the _Preferences_ menu, go to _General->Editors->Text Editors_.
+
+* Enable line numbering: Check the _Show line numbering_ box
+* Enable print margin: Check the _Show print margin_ box and set the margin to 80
 
 ## Build Tools
 These build tools are only required if you're running Eclipse on a Windows system and provides **make** and **rm** operations required by the Eclipse external builder.
