@@ -1,3 +1,5 @@
+
+
 # What you will need
 - Java
 - Eclipse CDT
@@ -7,7 +9,7 @@
 - OpenOCD Debugger
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
-- Egit plig-in for Git
+- Git client (GitBash, SourceTree, EGit Eclipse plug-in or other)
 - QEMU
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
