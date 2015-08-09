@@ -20,6 +20,7 @@ Set up environment with GCC for ARM, Eclipse IDE, OpenOCD Debugger and Git. More
 Read more: http://gnuarmeclipse.livius.net/
 
 ## What you will need
+- Java
 - Eclipse CDT
 - GCC ARM Embedded Toolchain
 - GNU ARM Eclipse Plug-in (downloadable through Eclipse Plug-in Manager)
