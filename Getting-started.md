@@ -23,6 +23,7 @@ Read more: http://gnuarmeclipse.livius.net/
 - Eclipse CDT
 - GCC ARM Embedded Toolchain
 - GNU ARM Eclipse Plug-in (downloadable through Eclipse Plug-in Manager)
+- GNU ARM Eclipse Build Tools (needed by Windows systems only)
 - OpenOCD Debugger
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
