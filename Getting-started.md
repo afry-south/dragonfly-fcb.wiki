@@ -27,8 +27,14 @@ Read more: http://gnuarmeclipse.livius.net/
 - ST-Link/V2 Drivers
 - STM32 ST-Link Utility
 
-### Setting up Eclipse Build Environment
+### Setting up the Eclipse Build Environment
+1. Make sure you have the latest version of Java installed on your computer.
+2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to Help->Install new software).
+
+
 Eclipse Plug-in settings bla bla
+
+### Checking out the source code project
 
 ### Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
