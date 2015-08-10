@@ -109,19 +109,21 @@ Alternatively, a git client with a GUI can be used, such as _SourceTree_. There 
 If everything has been performed correctly at this stage, you should be able to build the project in Eclipse. Go to _Project->Build All_ to perform a build.
 
 # Set up the board programming interface
+
+### Windows
 To program the STM32F3Discovery board, the following is needed:
 * The lastest _ST-Link/V2 Drivers_ (Windows executable)
 * The _STM32 ST-Link Utility_
 Both are available on ST's site.
-
-### Linux
-Although no official drivers exist for Linux, OpenOCD provides support for the ST-Link/V2. Read more: http://gnuarmeclipse.livius.net/blog/openocd-install/#ST-LINKV2
 
 After building the project, a .hex and/or .bin file should be available in the current configuration folder (Debug for instance). This is the executable that can now be programmed to the board microcontroller using the ST-Link/V2 SWD interface. This is done by:
 1. Connect the board's USB ST-Link port to your computer's USB port.
 2. Start the _STM32 ST-Link Utility_ program
 3. Press _Target->Connect_
 4. Press _Target->Program_ and locate the .hex or .bin file you want to program to the device.
+
+### Linux
+Although no official drivers exist for Linux, OpenOCD provides support for the ST-Link/V2. Read more: http://gnuarmeclipse.livius.net/blog/openocd-install/#ST-LINKV2
 
 # Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
