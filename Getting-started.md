@@ -104,6 +104,7 @@ Alternatively, a git client with a GUI can be used, such as _SourceTree_. There 
 1. In Eclipse, go to _Help->Install new software..._. 
 2. Enter _http://download.eclipse.org/egit/updates_ in the _Work with_ field and press enter.
 3. Install the _Eclipse Git Team Provider_ plug-in
+4. Make sure the project is connected to the version control system by right-clicking the project in Eclipse and going to _Team->Share project_. If the project is already shared, all version control operations should already be visible, but if not, share the project.
 
 # Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
