@@ -96,6 +96,8 @@ Alternatively, a git client with a GUI can be used, such as _SourceTree_. There 
 # Building the project
 If everything has been performed correctly at this stage, you should be able to build the project in Eclipse. Go to _Project->Build All_ to perform a build.
 
+As a sidenote, it is recommended to create your own working set to include only relevant files in the Eclipse project view.
+
 # Set up the board programming interface
 
 ### Windows
