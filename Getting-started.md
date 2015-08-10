@@ -117,7 +117,12 @@ Although no official drivers exist for Linux, OpenOCD provides support for the S
 OpenOCD (Open On-Chip Debugger) is a debugging software suite supporting many debug probes and interfaces. It does not have a stable binary or branch to use. However, the guys at GNU ARM Eclipse have provided stable releases that work well with GNU ARM Eclipse, which can be downloaded here: http://sourceforge.net/projects/gnuarmeclipse/files/OpenOCD/
 
 1. Download and install OpenOCD using the link above.
-2. 
+2. In Eclipse, specify where the OpenOCD executable is located on your machine. Go to _Window->Preferences_ and proceed to _Run/Debug->String Substitution_ and edit the _openocd_path_ Value to your OpenOCD installation bin folder (on Windows this will be something like _C:/Program Files/GNU ARM Eclipse/OpenOCD/0.9.0-201505190955/bin_).
+3. Rebuild the project and make sure the executable .elf file is present.
+4. To create a debug configuration, go to _Run->Debug Configurations_. Create a new _GDB OpenOCD Debugging_ debug/launch configuration
+5. In the _Main_ tab, the project name and executable .elf file should already be present if project was built earlier
+6. Go to the _Debugger_ tab and verify that _Config options:_ contains `-f board/stm32f3discovery.cfg`
+7. Try to start the debugging in Eclipse with your OpenOCD configuration (your device must be connected).
 
 # COM Port
 ### Windows
