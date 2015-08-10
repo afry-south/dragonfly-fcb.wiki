@@ -29,3 +29,8 @@ We use the following conventions for naming code:
 ## Include files
  * We only use base names in `#include`statements, like so:
   * `#include "myinclude.h"`
+  * never `#include "somepath/myinclude.h"`
+ * Every include file must compile. That is, a C file only having the statement `#include "myinclude.h"` should always compiles.
+  * That means that in practice, every include file must include everything it needs to compile.
+  * The benefit is that include files cease to be sensitive to reordering and this makes refactoring easier should it ever be necessary.
+ 
