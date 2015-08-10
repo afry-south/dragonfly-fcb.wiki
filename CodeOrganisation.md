@@ -25,3 +25,7 @@ We use the following conventions for naming code:
  * set up - tear down
  * assemble - dismantle
  * init - deinit
+
+## Include files
+ * We only use base names in `#include`statements, like so:
+  * `#include "myinclude.h"`
