@@ -26,9 +26,6 @@ The development environment setup presented below should work on both Linux and 
 # Workspace configuration
 Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_. Most of the suggested settings listed in this section can also be set as project-specific settings. If you do not wish to set these settings for the entire workspace, wait until you have the project in place and edit these settings for the project only then.
 
-### Turn of auto-indexing and discovery
-Messes up include paths in source. TODO: UPDATE WITH INSTRUCTIONS
-
 ### Set auto-save when build and text encoding
 In the _Preferences_ menu, go to _General->Workspace_
 
@@ -108,6 +105,24 @@ Alternatively, a git client with a GUI can be used, such as _SourceTree_. There 
 3. Install the _Eclipse Git Team Provider_ plug-in
 4. Make sure the project is connected to the version control system by right-clicking the project in Eclipse and going to _Team->Share project_. If the project is already shared, all version control operations should already be visible, but if not, share the project.
 
+# Building the project
+If everything has been performed correctly at this stage, you should be able to build the project in Eclipse. Go to _Project->Build All_ to perform a build.
+
+# Set up the board programming interface
+To program the STM32F3Discovery board, the following is needed:
+* The lastest _ST-Link/V2 Drivers_ (Windows executable)
+* The _STM32 ST-Link Utility_
+Both are available on ST's site.
+
+### Linux
+Although no official drivers exist for Linux, OpenOCD provides support for the ST-Link/V2. Read more: http://gnuarmeclipse.livius.net/blog/openocd-install/#ST-LINKV2
+
+After building the project, a .hex and/or .bin file should be available in the current configuration folder (Debug for instance). This is the executable that can now be programmed to the board microcontroller using the ST-Link/V2 SWD interface. This is done by:
+1. Connect the board's USB ST-Link port to your computer's USB port.
+2. Start the _STM32 ST-Link Utility_ program
+3. Press _Target->Connect_
+4. Press _Target->Program_ and locate the .hex or .bin file you want to program to the device.
+
 # Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
 
@@ -122,7 +137,7 @@ Try to use the built-in com port driver
 Termite, Putty or equivalent
 
 # QEMU system emulator
-More to come
+_Not yet used. More information to come_
 
 # More information
 * The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging and more. Link: http://gnuarmeclipse.livius.net/
