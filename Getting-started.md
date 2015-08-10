@@ -1,7 +1,7 @@
 # Introduction
 This tutorial aims to get new developers started with the development environment for the Dragonfly FCB project. This includes configuration and usage of the Eclipse CDT IDE, GCC ARM Embedded Toolchain, OpenOCD debug suite etc.
 
-The development environment setup presented below should work on both Linux and Windows systems. Some details may vary on different machines and OS distributions. For more detailed information, consult the respective software's support site, Google, StackOverflow etc.
+The development environment setup presented is mainly aimed at Windows systems, but there definetly does seems to be Linux equivalents. For more detailed information, consult the respective software's support site, Google, StackOverflow etc.
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
@@ -114,9 +114,10 @@ After building the project, a .hex and/or .bin file should be available in the c
 Although no official drivers exist for Linux, OpenOCD provides support for the ST-Link/V2. Read more: http://gnuarmeclipse.livius.net/blog/openocd-install/#ST-LINKV2
 
 # Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
-OpenOCD (Open On-Chip Debugger) is a debugging software suite supporting many debug probes and interfaces. It does not have a stable binary or branch to use. However, the guys at GNU ARM Eclipse have provided stable releases, which can be downloaded here: http://sourceforge.net/projects/gnuarmeclipse/files/OpenOCD/
+OpenOCD (Open On-Chip Debugger) is a debugging software suite supporting many debug probes and interfaces. It does not have a stable binary or branch to use. However, the guys at GNU ARM Eclipse have provided stable releases that work well with GNU ARM Eclipse, which can be downloaded here: http://sourceforge.net/projects/gnuarmeclipse/files/OpenOCD/
 
 1. Download and install OpenOCD using the link above.
+2. 
 
 # COM Port
 ### Windows
