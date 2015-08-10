@@ -3,18 +3,6 @@ This tutorial aims to get new developers started with the development environmen
 
 The development environment setup presented below should work on both Linux and Windows systems. Some details may vary on different machines and OS distributions. For more detailed information, consult the respective software's support site, Google, StackOverflow etc.
 
-# What you will need
-- Java
-- Eclipse CDT
-- GCC ARM Embedded Toolchain
-- GNU ARM Eclipse Plug-in (downloadable through Eclipse Plug-in Manager)
-- GNU ARM Eclipse Build Tools (needed by Windows systems only)
-- OpenOCD Debugger
-- ST-Link/V2 Drivers
-- STM32 ST-Link Utility
-- Git client (GitBash, SourceTree, EGit Eclipse plug-in or other)
-- QEMU
-
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
 2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
@@ -126,17 +114,23 @@ After building the project, a .hex and/or .bin file should be available in the c
 Although no official drivers exist for Linux, OpenOCD provides support for the ST-Link/V2. Read more: http://gnuarmeclipse.livius.net/blog/openocd-install/#ST-LINKV2
 
 # Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
-Eclipse OpenOCD debug settings bla bla
+OpenOCD (Open On-Chip Debugger) is a debugging software suite supporting many debug probes and interfaces. It does not have a stable binary or branch to use. However, the guys at GNU ARM Eclipse have provided stable releases, which can be downloaded here: http://sourceforge.net/projects/gnuarmeclipse/files/OpenOCD/
+
+1. Download and install OpenOCD using the link above.
 
 # COM Port
 ### Windows
 To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
 
 ### Linux
-Try to use the built-in com port driver
+Try to use the built-in COM port driver
 
-### Terminal
+### Terminal program
 Termite, Putty or equivalent
+* Baudrate: 115200
+* Data bits: 8
+* Stop bits: 1
+* Flow control: None
 
 # QEMU system emulator
 _Not yet used. More information to come_
