@@ -101,7 +101,9 @@ The source code is version controlled using git, hosted on github.com. Using a g
 Alternatively, a git client with a GUI can be used, such as _SourceTree_. There is also a git plug-in (EGit) for Eclipse, which could be used for an even more Eclipse-integrated environment.
 
 ### EGit Eclipse plug-in for Git
-_More to come_
+1. In Eclipse, go to _Help->Install new software..._. 
+2. Enter _http://download.eclipse.org/egit/updates_ in the _Work with_ field and press enter.
+3. Install the _Eclipse Git Team Provider_ plug-in
 
 # Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse
 Eclipse OpenOCD debug settings bla bla
@@ -122,3 +124,4 @@ More to come
 # More information
 * The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging and more. Link: http://gnuarmeclipse.livius.net/
 * The _GCC ARM Embedded_ site provides information on the toolchain. Link: https://launchpad.net/gcc-arm-embedded
+* EGit Eclipse plug-in site: http://www.eclipse.org/egit/
