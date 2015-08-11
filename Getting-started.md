@@ -81,7 +81,7 @@ These build tools are only required if you're running Eclipse on a Windows syste
 That should be it as the Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
 
 # Cloning the source code project with Git
-The source code is version controlled using git, hosted on github.com. Using a git client, such as _GitBash_, the following command is used to download a local copy of the master branch source code.
+The source code is version controlled using git, hosted on github.com. Using a git client, such as _GitBash_, the following command is used to download a local copy of the master branch source code. Make sure you name your project folder _dragonfly-fcb_, since the project makes use of workspace-relative paths for includes and source.
 
 `git clone https://github.com/afconsult-south/dragonfly-fcb.git [path/to/local/eclipse/workspace]/dragonfly-fcb`
 
