@@ -161,9 +161,13 @@ If communication has been established, entering `help` will show a list of avail
 _Not yet used. More information to come_
 
 # QEMU system emulator
-_Not yet used. More information to come_
+Note: Before installing and configuring QEMU, the GNU ARM Eclipse Packs Plug-in must already be installed and configured. See the topic on _Adding peripheral register debug with GNU ARM Eclipse Packs Plug-in_ in this Wiki page.
+
+1. Download and install the latest GNU ARM Eclipse supported QEMU version from here: http://sourceforge.net/projects/gnuarmeclipse/files/QEMU/
+2. In Eclipse, go to _Window->Preferences->Run/Debug-QEMU_ and press _Restore Defaults_ to set the QEMU installation path. If a path is not found, try to restart Eclipse first. Verify that both executable name and folder fields are correct.
+3. Associate a device to the project by going to project _Properties->C/C++ Build->Settings/Devies_.
 
 # More information
-* The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging and more. Link: http://gnuarmeclipse.livius.net/
+* The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging, QEMU and more. Link: http://gnuarmeclipse.livius.net/
 * The _GCC ARM Embedded_ site provides information on the toolchain. Link: https://launchpad.net/gcc-arm-embedded
 * EGit Eclipse plug-in site: http://www.eclipse.org/egit/
