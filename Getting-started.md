@@ -127,6 +127,15 @@ OpenOCD (Open On-Chip Debugger) is a debugging software suite supporting many de
 6. Go to the _Debugger_ tab and verify that _Config options:_ contains `-f board/stm32f3discovery.cfg`
 7. Try to start the debugging in Eclipse with your OpenOCD configuration (your device must be connected).
 
+## Troubleshooting OpenOCD
+If you get the following error message:
+
+    Error: open failed
+    in procedure 'init'
+    in procedure 'ocd_bouncer'
+
+try using inserting the USB cable in another port on your PC. The root cause is that the [ST-Link/V2 doesn't work well in USB 3.0 ports on Windows 7, but some ports in the PC aren't 3.0](http://www.mikrocontroller.net/topic/369229).
+
 # COM Port
 ### Windows
 To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
