@@ -149,7 +149,7 @@ Try to use the built-in COM port driver or browse the web for solution.
 ## Terminal program
 1. Download and install Putty, Termite or equivalent program for serial COM port communication. Link to Termite: http://www.compuphase.com/software_termite.htm
 2. Connect an USB cable from your PC to the USB connector labelled _USB USER_ on the STM32F3Discovery device. A new COM port number should appear in your terminal program. If you are unsure of which COM port to use, check under _Ports_ in the _Device Manager_ in Windows. In Linux, use for instance `dmesg | grep tty`.
-3. Select the correct COM port in your terminal program and configure communication according to the specifications listed below :
+3. Select the correct COM port in your terminal program and configure communication according to the specifications listed below:
 * Baudrate: 115200
 * Data bits: 8
 * Stop bits: 1
