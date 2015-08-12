@@ -107,6 +107,7 @@ To program the STM32F3Discovery board, the following is needed:
 Both are available on ST's site.
 
 After building the project, a .hex and/or .bin file should be available in the current configuration folder (Debug for instance). This is the executable that can now be programmed to the board microcontroller using the ST-Link/V2 SWD interface. This is done by:
+
 1. Connect the board's USB ST-Link port to your computer's USB port.
 2. Start the _STM32 ST-Link Utility_ program
 3. Press _Target->Connect_
