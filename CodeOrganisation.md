@@ -26,6 +26,10 @@ We use the following conventions for naming code:
  * assemble - dismantle
  * init - deinit
 
+### Path names
+* File names use underscore: `my_file.txt`
+* Directorries use dash: `my-directory-001`
+
 ## Include files
  * We only use base names in `#include`statements, like so:
   * `#include "myinclude.h"`
