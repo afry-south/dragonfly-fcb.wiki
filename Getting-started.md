@@ -164,11 +164,14 @@ If communication has been established, entering `help` will show a list of avail
 4. Associate the project with the STM32F3Discovery device by going to project _Properties->C/C++ Build->Settings/Devices_ and selecting _STM32F3-Discovery_ under _Boards_. 
 
 # QEMU system emulator
+NOTE: GNU ARM Eclipse QEMU does not seem to support our board at the moment...
+
 Note: Before installing and configuring QEMU, the GNU ARM Eclipse Packs Plug-in must already be installed and configured. See the topic on _Adding peripheral register debug with GNU ARM Eclipse Packs Plug-in_ in this Wiki page.
 
 1. Download and install the latest GNU ARM Eclipse supported QEMU version from here: http://sourceforge.net/projects/gnuarmeclipse/files/QEMU/
 2. In Eclipse, go to _Window->Preferences->Run/Debug-QEMU_ and press _Restore Defaults_ to set the QEMU installation path. If a path is not found, try to restart Eclipse first. Verify that both executable name and folder fields are correct.
-
+3. Build the project and make sure executable file(s) are created.
+4. 
 
 # More information
 * The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging, QEMU and more. Link: http://gnuarmeclipse.livius.net/
