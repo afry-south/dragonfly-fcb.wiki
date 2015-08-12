@@ -1,3 +1,5 @@
+Dragonfly uses the `K&R`coding style setting in Eclipse.
+
 ## Naming
 ### Capitalisation
 We use the following conventions for naming code:
