@@ -30,7 +30,7 @@ In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 * Enable print margin: Check the _Show print margin_ box and set the margin to 120
 
 ### Set code style formatter
-In the _Preferences_ menu, go to _C/C++->Code Style->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _K&R_.
+In the _Preferences_ menu, go to _C/C++ General->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _K&R_.
 
 ### Build console settings
 In the _Preferences_ menu, go to _C/C++->Build->Console_.
