@@ -31,7 +31,7 @@ This is a terminal emulator used to view printouts via a USB cable to a Windows 
 ## Wiki
 * Show Link to image in repository: `![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc_latex/images/AF_Logotype20141_Black.png)`
  * The result will be this: ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc_latex/images/AF_Logotype20141_Black.png)
-* We use Markdown syntax ([see this link](http://daringfireball.net/projects/markdown/syntax)
+* We use Markdown syntax ([see this link](http://daringfireball.net/projects/markdown/syntax))
 
 ## Workstation
 FCB software is developed on a Windows PC running MS Windows 7.
