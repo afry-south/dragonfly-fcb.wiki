@@ -102,7 +102,7 @@ As a sidenote, it is recommended to create your own working set to include only 
 
 ### Windows
 To program the STM32F3Discovery board, the following is needed:
-* The lastest _ST-Link/V2 Drivers_ (Windows executable)
+* The latest _ST-Link/V2 Drivers_ (Windows executable)
 * The _STM32 ST-Link Utility_
 Both are available on ST's site.
 
