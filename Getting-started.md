@@ -27,7 +27,7 @@ In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 * Set tab width to 2
 * Uses spaces instead of tabs: Check the _Insert spaces for tabs_ box
 * Enable line numbering: Check the _Show line numbering_ box
-* Enable print margin: Check the _Show print margin_ box and set the margin to 80
+* Enable print margin: Check the _Show print margin_ box and set the margin to 120
 
 ### Set code style formatter
 In the _Preferences_ menu, go to _C/C++->Code Style->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _K&R_.
