@@ -136,7 +136,7 @@ If you get the following error message:
     in procedure 'init'
     in procedure 'ocd_bouncer'
 
-try using inserting the USB cable in another port on your PC. The root cause is that the [ST-Link/V2 doesn't work well in USB 3.0 ports on Windows 7, but some ports in the PC aren't 3.0](http://www.mikrocontroller.net/topic/369229).
+try inserting the USB cable in to another port on your PC. The root cause is that the [ST-Link/V2 doesn't work well in USB 3.0 ports on Windows 7, but some ports in the PC aren't 3.0](http://www.mikrocontroller.net/topic/369229).
 
 # COM Port
 ### Windows
