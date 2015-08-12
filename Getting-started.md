@@ -157,6 +157,9 @@ Try to use the built-in COM port driver or browse the web for solution.
 
 If communication has been established, entering `help` will show a list of available commands.
 
+# Adding peripheral register debug with GNU ARM Eclipse Packs Plug-in
+_Not yet used. More information to come_
+
 # QEMU system emulator
 _Not yet used. More information to come_
 
