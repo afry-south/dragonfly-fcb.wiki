@@ -78,7 +78,7 @@ These build tools are only required if you're running Eclipse on a Windows syste
 1. Download the Build Tools from here for 32 or 64 bit Windows:  http://sourceforge.net/projects/gnuarmeclipse/files/Build%20Tools/
 2. Install the Build Tools
 
-That should be it as the Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
+Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
 
 # Cloning the source code project with Git
 The source code is version controlled using git, hosted on github.com. Using a git client, such as _GitBash_ or `cygwin`, the following command is used to download a local copy of the master branch source code. Make sure you name your project folder _dragonfly-fcb_, since the project makes use of workspace-relative paths for includes and source.
