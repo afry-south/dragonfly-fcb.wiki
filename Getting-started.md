@@ -88,7 +88,7 @@ The source code is version controlled using git, hosted on github.com. Using a g
 Alternatively, a git client with a GUI can be used, such as _SourceTree_. There is also a git plug-in (EGit) for Eclipse, which could be used for an even more Eclipse-integrated environment.
 
 ### EGit Eclipse plug-in for Git
-1. In Eclipse, go to _Help->Install new software..._. 
+1. In Eclipse, go to _Help->Install new software..._.
 2. Enter _http://download.eclipse.org/egit/updates_ in the _Work with_ field and press enter.
 3. Install the _Eclipse Git Team Provider_ plug-in
 4. Make sure the project is connected to the version control system by right-clicking the project in Eclipse and going to _Team->Share project_. If the project is already shared, all version control operations should already be visible, but if not, share the project.
@@ -122,7 +122,7 @@ Although no official drivers exist for Linux, OpenOCD provides support for the S
 OpenOCD (Open On-Chip Debugger) is a debugging software suite supporting many debug probes and interfaces. It does not have a stable binary or branch to use. However, the guys at GNU ARM Eclipse have provided stable releases that work well with GNU ARM Eclipse, which can be downloaded here: http://sourceforge.net/projects/gnuarmeclipse/files/OpenOCD/
 
 1. Download and install OpenOCD using the link above.
-2. In Eclipse, specify where the OpenOCD executable is located on your machine. Go to _Window->Preferences_ and proceed to _Run/Debug->String Substitution_ and edit the _openocd_path_ Value to your OpenOCD installation bin folder (on Windows this will be something like _C:/Program Files/GNU ARM Eclipse/OpenOCD/0.9.0-201505190955/bin_).
+2. _Probably preconfigured but check for correct values:_ In Eclipse, specify where the OpenOCD executable is located on your machine. Go to _Window->Preferences_ and proceed to _Run/Debug->String Substitution_ and edit the _openocd_path_ Value to your OpenOCD installation bin folder (on Windows this will be something like `C:/Program Files/GNU ARM Eclipse/OpenOCD/0.9.0-201505190955/bin`).
 3. Rebuild the project and make sure the executable .elf file is present.
 4. To create a debug configuration, go to _Run->Debug Configurations_. Create a new _GDB OpenOCD Debugging_ debug/launch configuration
 5. In the _Main_ tab, the project name and executable .elf file should already be present if project was built earlier
