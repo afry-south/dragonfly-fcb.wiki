@@ -81,7 +81,7 @@ These build tools are only required if you're running Eclipse on a Windows syste
 That should be it as the Build Tools adds a Windows registry key during installation which is automatically detected by Eclipse.
 
 # Cloning the source code project with Git
-The source code is version controlled using git, hosted on github.com. Using a git client, such as _GitBash_, the following command is used to download a local copy of the master branch source code. Make sure you name your project folder _dragonfly-fcb_, since the project makes use of workspace-relative paths for includes and source.
+The source code is version controlled using git, hosted on github.com. Using a git client, such as _GitBash_ or `cygwin`, the following command is used to download a local copy of the master branch source code. Make sure you name your project folder _dragonfly-fcb_, since the project makes use of workspace-relative paths for includes and source.
 
 `git clone https://github.com/afconsult-south/dragonfly-fcb.git [path/to/local/eclipse/workspace]/dragonfly-fcb`
 
@@ -92,6 +92,8 @@ Alternatively, a git client with a GUI can be used, such as _SourceTree_. There 
 2. Enter _http://download.eclipse.org/egit/updates_ in the _Work with_ field and press enter.
 3. Install the _Eclipse Git Team Provider_ plug-in
 4. Make sure the project is connected to the version control system by right-clicking the project in Eclipse and going to _Team->Share project_. If the project is already shared, all version control operations should already be visible, but if not, share the project.
+
+If your repository has already been cloned to the hard drive, go to `File->Import->Git->Projects from Git->Next->Existing local repository` and select the folder where the `.git` folder of your cloned repository resides.
 
 # Building the project
 If everything has been performed correctly at this stage, you should be able to build the project in Eclipse. Go to _Project->Build All_ to perform a build.
