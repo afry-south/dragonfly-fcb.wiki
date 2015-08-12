@@ -147,10 +147,14 @@ Try to use the built-in COM port driver
 
 ### Terminal program
 Termite, Putty or equivalent
+
+Settings:
 * Baudrate: 115200
 * Data bits: 8
 * Stop bits: 1
 * Flow control: None
+
+If communication has been established, entering `help` will show a list of available commands.
 
 # QEMU system emulator
 _Not yet used. More information to come_
