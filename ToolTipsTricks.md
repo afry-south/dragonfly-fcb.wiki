@@ -26,6 +26,7 @@ See the README.md file at the top of the git repo for installation and configuri
 
 ## GNU Tools ARM Embedded
 This is our toolchain for compiling FCB, currently we use version `4.9 2015q1`
+* _Troubleshooting_ When we use `sprintf` functions we get errors with `sbrk` not being defined when linking the code. Remedy: add `-specs=nosys.specs` in `Project->properties->C/C++ Build->Settings->Tool settings->Cross ARM C++ Linker->Other target flags`
 
 ## IDE
 Eclipse is being phased in, see [[Getting started]]. CooCox CoIDE is being phased out. See [COIDE](#coide).
