@@ -24,6 +24,9 @@ See the README.md file at the top of the git repo for installation and configuri
  * In `Project Explorer`, there's a button with two arrows, its tooltip says `Link with Editor`. When enabled, the file in your editor is then marked in the `Project Explorer`.
  * Check out http://www.eclipseonetips.com/tips-archive/
 
+## GNU Tools ARM Embedded
+This is our toolchain for compiling FCB, currently we use version `4.9 2015q1`
+
 ## IDE
 Eclipse is being phased in, see [[Getting started]]. CooCox CoIDE is being phased out. See [COIDE](#coide).
 
