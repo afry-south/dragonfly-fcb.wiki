@@ -108,7 +108,7 @@ To program the STM32F3Discovery board, the following is needed:
 * The _STM32 ST-Link Utility_
 Both are available on ST's site.
 
-After building the project, a .hex and/or .bin file should be available in the current configuration folder (Debug for instance). This is the executable that can now be programmed to the board microcontroller using the ST-Link/V2 SWD interface. This is done by:
+After building the project, an executable file should be available in the current configuration folder (Debug for instance). This is the executable that can now be programmed to the board microcontroller using the ST-Link/V2 SWD interface. This is done by:
 
 1. Connect the board's USB ST-Link port to your computer's USB port.
 2. Start the _STM32 ST-Link Utility_ program
@@ -163,15 +163,17 @@ If communication has been established, entering `help` will show a list of avail
 3. Download the packs for _STM32F3 Series_ under STMicroelectronics by opening the packs folder installing the content (right click and press install).
 4. Associate the project with the STM32F3Discovery device by going to project _Properties->C/C++ Build->Settings/Devices_ and selecting _STM32F3-Discovery_ under _Boards_. 
 
-# QEMU system emulator
-NOTE: GNU ARM Eclipse QEMU does not seem to support our board at the moment...
+# QEMU system emulator (not yet used)
+IMPORTANT NOTE: GNU ARM Eclipse QEMU does not seem to support our board at the moment... However, development seems to be under way and hopefully won't be too long before the amount of supported board is expanded for ARM Cortex-Mx cores.
 
 Note: Before installing and configuring QEMU, the GNU ARM Eclipse Packs Plug-in must already be installed and configured. See the topic on _Adding peripheral register debug with GNU ARM Eclipse Packs Plug-in_ in this Wiki page.
 
 1. Download and install the latest GNU ARM Eclipse supported QEMU version from here: http://sourceforge.net/projects/gnuarmeclipse/files/QEMU/
 2. In Eclipse, go to _Window->Preferences->Run/Debug-QEMU_ and press _Restore Defaults_ to set the QEMU installation path. If a path is not found, try to restart Eclipse first. Verify that both executable name and folder fields are correct.
 3. Build the project and make sure executable file(s) are created.
-4. 
+4. Create a new debug configuration by going to _Run->Debug configurations..._ and create a new _GDB QEMU Debugging_ configuration. Everything should already be filled out, but make sure the .elf executable is entered under the _Main_ tab and that the correct device is entered under _Debugger_ (if not, a list of supported boards and devices appear when starting a QEMU debug session). 
+Board: STM32F3-Discovery
+Device: STM32F303VC
 
 # More information
 * The _GNU ARM Eclipse_ website provides detailed information on Eclipse, the GNU ARM Eclipse plug-in, debugging, QEMU and more. Link: http://gnuarmeclipse.livius.net/
