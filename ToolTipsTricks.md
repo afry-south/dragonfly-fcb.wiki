@@ -22,9 +22,10 @@ See the README.md file at the top of the git repo for installation and configuri
 
 ## Eclipse
  * In `Project Explorer`, there's a button with two arrows, its tooltip says `Link with Editor`. When enabled, the file in your editor is then marked in the `Project Explorer`.
+ * Check out http://www.eclipseonetips.com/tips-archive/
 
 ## IDE
-We use CooCox CoIDE. See [CoIDE](#CoIDE)
+Eclipse is being phased in, see [[Getting started]]. CooCox CoIDE is being phased out. See [CoIDE](#CoIDE)
 
 ## Termite
 This is a terminal emulator used to view printouts via a USB cable to a Windows PC.
