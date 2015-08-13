@@ -154,6 +154,7 @@ Try to use the built-in COM port driver or browse the web for solution.
 * Data bits: 8
 * Stop bits: 1
 * Flow control: None
+* Parity: No
 
 If communication has been established, entering `help` will show a list of available commands.
 
