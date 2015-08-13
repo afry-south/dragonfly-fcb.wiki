@@ -20,6 +20,9 @@ See the README.md file at the top of the git repo for installation and configuri
 #### Usage nuisances of CoIDE
 * It has the annyoing habit of re-ordering the `.coproj` files which creates unneccessary `git diff` issues when merging.
 
+## Eclipse
+ * In `Project Explorer`, there's a button with two arrows, its tooltip says `Link with Editor`. When enabled, the file in your editor is then marked in the Project Explorer.
+
 ## IDE
 We use CooCox CoIDE. See [CoIDE](#CoIDE)
 
