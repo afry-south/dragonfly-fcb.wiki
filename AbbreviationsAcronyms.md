@@ -2,10 +2,11 @@ This page has a list of abbreviations and acronyms in the DragonFly project.
 
 Abbreviation or Acronym  | Meaning
 :------------- | :-------------
-AHB | Advanced High-Performance bus (STM32 HW)
-APB | Advanced Peripheral bus (STM32 HW has APB1 and APB2)
+AHB | Advanced High-Performance bus (STM32)
+APB | Advanced Peripheral bus (STM32 has APB1 and APB2)
 BSP | Board-specific Package
 CDC | USB Communication Device Class
+CMSIS | Cortex Microcontroller Software Interface Standard
 CRC | Cyclic Redundancy Check
 DMA | Direct Memory Access
 EKF | Extended Kalman Filter
