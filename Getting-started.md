@@ -11,6 +11,7 @@ The development environment setup presented is mainly aimed at Windows systems, 
 * [Cloning the source code project with Git](#cloning-the-source-code-project-with-git)
 * [Setup the board programming interface](#set-up-the-board-programming-interface)
 * [Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse](#setting-up-debugging-with-st-linkv2-and-openocd-in-eclipse)
+* [USB COM Port](#usb-com-port)
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
@@ -147,7 +148,7 @@ If you get the following error message:
 
 try inserting the USB cable in to another port on your PC. The root cause is that the [ST-Link/V2 doesn't work well in USB 3.0 ports on Windows 7, but some ports in the PC aren't 3.0](http://www.mikrocontroller.net/topic/369229).
 
-# COM Port
+# USB COM Port
 ## Drivers
 ### Windows
 To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual COM Port Driver_ must be installed. There are separate drivers for 32 and 64 bit Windows, which can be downloaded from the repository (STM32_VCP_Drivers.zip file).
