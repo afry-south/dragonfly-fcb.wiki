@@ -3,6 +3,7 @@ This tutorial aims to get new developers started with the development environmen
 
 The development environment setup presented is mainly aimed at Windows systems, but there definetly does seems to be Linux equivalents. For more detailed information, consult the respective software's support site, Google, StackOverflow etc.
 
+### Page contents
 [Installing Eclipse CDT with GCC ARM Eclipse Plug-ins](#installing-eclipse-cdt-with-gcc-arm-eclipse-plug-ins)
 <br>[Workspace configuration](#workspace-configuration)
 <br>[Installing the GCC ARM Embedded Toolchain](#installing-the-gcc-arm-embedded-toolchain)
