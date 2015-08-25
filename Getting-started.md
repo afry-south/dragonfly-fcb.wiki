@@ -7,6 +7,8 @@ The development environment setup presented is mainly aimed at Windows systems, 
 
 [Workspace configuration](#workspace-configuration)
 
+[Installing Eclipse CDT with GCC ARM Eclipse Plug-ins](#installing-the-gcc-arm-embedded-toolchain)
+
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
 2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
