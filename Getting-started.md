@@ -7,7 +7,7 @@ The development environment setup presented is mainly aimed at Windows systems, 
 
 [Workspace configuration](#workspace-configuration)
 
-[Installing Eclipse CDT with GCC ARM Eclipse Plug-ins](#installing-the-gcc-arm-embedded-toolchain)
+[Installing the GCC ARM Embedded Toolchain](#installing-the-gcc-arm-embedded-toolchain)
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
