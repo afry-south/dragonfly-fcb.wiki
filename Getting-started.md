@@ -10,6 +10,7 @@ The development environment setup presented is mainly aimed at Windows systems, 
 * [Build Tools (Windows users only)](#build-tools-windows-users-only)
 * [Cloning the source code project with Git](#cloning-the-source-code-project-with-git)
 * [Setup the board programming interface](#set-up-the-board-programming-interface)
+* [Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse](#setting-up-debugging-with-st-linkv2-and-openocd-in-eclipse)
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
