@@ -12,6 +12,9 @@ The development environment setup presented is mainly aimed at Windows systems, 
 * [Setup the board programming interface](#set-up-the-board-programming-interface)
 * [Setting up debugging with ST-Link/V2 and OpenOCD in Eclipse](#setting-up-debugging-with-st-linkv2-and-openocd-in-eclipse)
 * [USB COM Port](#usb-com-port)
+* [Adding peripheral register debug with GNU ARM Eclipse Packs plug-in](#adding-peripheral-register-debug-with-gnu-arm-eclipse-packs-plug-in)
+* [QEMU system emulator (not yet used)](#qemu-system-emulator-not-yet-used)
+* [More information](#more-information)
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
