@@ -1,3 +1,5 @@
+This page lists the used MCU I/O pins STM32F303VC and their respective function. This is done so that future development does not pins that are already in use by other functionality.
+
 ### PORT A
  * PA.00 USER pushbutton
  * PA.05 SPI1_SCK (L3GD20 Gyroscope)
