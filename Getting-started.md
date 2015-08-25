@@ -3,6 +3,8 @@ This tutorial aims to get new developers started with the development environmen
 
 The development environment setup presented is mainly aimed at Windows systems, but there definetly does seems to be Linux equivalents. For more detailed information, consult the respective software's support site, Google, StackOverflow etc.
 
+[TestLink](#Installing Eclipse CDT with GCC ARM Eclipse Plug-ins)
+
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
 2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._).
