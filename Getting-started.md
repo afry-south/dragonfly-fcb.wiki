@@ -4,6 +4,7 @@ This tutorial aims to get new developers started with the development environmen
 The development environment setup presented is mainly aimed at Windows systems, but there definetly does seems to be Linux equivalents. For more detailed information, consult the respective software's support site, Google, StackOverflow etc.
 
 [Installing Eclipse CDT with GCC ARM Eclipse Plug-ins](https://github.com/afconsult-south/dragonfly-fcb/wiki/Getting-started#installing-eclipse-cdt-with-gcc-arm-eclipse-plug-ins)
+[Workspace configuration](#workspace-configuration)
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
