@@ -11,5 +11,5 @@ Data transmission is handled by two separate tasks for data transmitted and rece
 Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_.
 
 ### Source
-* usbd_cdc_if.c - Provides the lower levels of USB CDC functionality with a communication interface. Contains two separate tasks. One task reads input data through a buffer, sends it to the CLI and outputs command responses to an output buffer and message queue. The other task empties the message queues and reads data from the output buffer.
-* usb_cdc_cli.c - Implements various commands and outputs command data back over USB.
+* **usbd_cdc_if.c** - Provides the lower levels of USB CDC functionality with a communication interface. Contains two separate tasks. One task reads input data through a buffer, sends it to the CLI and outputs command responses to an output buffer and message queue. The other task empties the message queues and reads data from the output buffer.
+* **usb_cdc_cli.c** - Implements various commands and outputs command data back over USB.
