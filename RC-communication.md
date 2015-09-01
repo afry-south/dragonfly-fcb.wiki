@@ -1,8 +1,6 @@
 # Introduction
 The Dragonfly system features a _Spektrum DX6i_ control transmitter and _Spektrum AR610_ receiver which provide a remote interface to pilot the aircraft. The signals are frequency modulated and sent over radio using Spektrum's DSMX technology. The DSMX technology allows the signal to jump between different radio bands depending on the signal quality on each band. The receiver outputs each channel as short pulses (1-2 ms pulse, 22 ms period) where the pulse width indicates the position of the control stick position.
 
-# Transmitter setup
-
 ### DX6i transmitter
 6 channel transmitter where each stick represents a channel each along with the _gear_ and _flap_ switches.
 
@@ -18,6 +16,7 @@ A bind procedure must be performed to bind the DX6i transmitter to the AR610 rec
 6. Release the bind plug. 
 
 ### Transmitter Dragonfly profile setup
+_TODO: Specify how to setup a profile for Dragonfly on the DX6i._
 
 # Reading from the receiver
 STM32 timer peripheral Input Capture feature.
