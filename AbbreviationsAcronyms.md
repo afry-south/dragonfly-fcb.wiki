@@ -9,7 +9,9 @@ CDC | USB Communication Device Class
 CMSIS | Cortex Microcontroller Software Interface Standard
 CRC | Cyclic Redundancy Check
 DMA | Direct Memory Access
+DSP | Digital Signal Processor
 EKF | Extended Kalman Filter
+ETM | Embedded Trace Macrocell
 EXTI | External Interrupt
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
@@ -23,6 +25,7 @@ KF | (Linear) Kalman Filter
 LSE | Low Speed External Clock
 LSI | Low Speed Internal Clock
 MCU | Microcontroller Unit
+MPU | Memory Protection Unit
 MSP | MCU Specific Package
 PCD | Peripheral Controller Driver (USB)
 PID | Proportional Integral Derivative Control Algorithm
