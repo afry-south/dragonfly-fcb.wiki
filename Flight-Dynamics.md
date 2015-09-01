@@ -16,5 +16,5 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 Aircraft equations of motions
 
 # Litterature:
-CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
-Stengel, lectures 8 and 9: http://www.princeton.edu/~stengel/MAE331Lectures.html
+* CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
+* Stengel, lectures 8 and 9: http://www.princeton.edu/~stengel/MAE331Lectures.html
