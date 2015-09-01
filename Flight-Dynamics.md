@@ -31,6 +31,8 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 ### Aircraft equations of motions
 * u, v, w linear velocity along each axis in body frame coordinate system
 * p, q, r rotational velocity around each axis in body frame coordinate system
+* Fx, Fy, Fz forces along each axis in body frame coordinate system
+* Tx, Ty, Tz moments/torques around each axis in body frame coordinate system
 
 ![](http://s2.postimg.org/ed3y7369l/Aircraft_Eq.png)
 
