@@ -23,6 +23,12 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 # Dynamical quadrotor model
 Aircraft equations of motions
 
+Physical properties of quadrotor:
+* Total mass, M [kg]
+* Moment of Inertia around body-frame X-axis, Ixx [kg*m]
+* Moment of Inertia around body-frame Y-axis, Iyy [kg*m]
+* Moment of Inertia around body-frame Z-axis, Izz [kg*m]
+
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
 * Stengel, lectures 8 and 9: http://www.princeton.edu/~stengel/MAE331Lectures.html
