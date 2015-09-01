@@ -33,6 +33,7 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 * p, q, r rotational velocity around each axis in body frame coordinate system
 * Fx, Fy, Fz forces along each axis in body frame coordinate system
 * Tx, Ty, Tz moments/torques around each axis in body frame coordinate system
+* dot above variable indicated time derivative. For instance, u_dot is the linear acceleration along the body frame x-axis since the time derivative of velocity is acceleration
 
 ![](http://s2.postimg.org/ed3y7369l/Aircraft_Eq.png)
 
