@@ -17,6 +17,8 @@ A bind procedure must be performed to bind the DX6i transmitter to the AR610 rec
 5. Wait until the receiver stops flashing, then release the _trainer_ switch.
 6. Release the bind plug. 
 
+### Transmitter Dragonfly profile setup
+
 # Reading from the receiver
 STM32 timer peripheral Input Capture feature.
 
