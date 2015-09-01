@@ -3,11 +3,18 @@ The coordinate system for the aircraft is specified in accordance with internati
 
 ![](http://www.chrobotics.com/wp-content/uploads/2012/11/Inertial-Frame.png)
 
+
+
 ## World frame coordinate system
 
 ## Body frame coordinate system
 
 ## Coordinate system transformations
-Euler angles, quaternions etc etc.
+Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 # Dynamical quadrotor model
+Aircraft equations of motions
+
+# Litterature:
+CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
+Stengel, lectures 8 and 9: http://www.princeton.edu/~stengel/MAE331Lectures.html
