@@ -11,25 +11,21 @@ We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tu
 * `git checkout -b new_local_branch_name remotes/origin/anyremote_branch_name` create a new branch to track a remote branch. 
  * `remote_branch_name` should be `master` if you are starting FCB development.
 
-## CoIDE
-### Installing CoIDE
-See the README.md file at the top of the git repo for installation and configuring the toolchain.
-
-### Using CoIDE
-
-#### Usage nuisances of CoIDE
-* It has the annyoing habit of re-ordering the `.coproj` files which creates unneccessary `git diff` issues when merging.
 
 ## Eclipse
  * In `Project Explorer`, there's a button with two arrows, its tooltip says `Link with Editor`. When enabled, the file in your editor is then marked in the `Project Explorer`.
  * Check out http://www.eclipseonetips.com/tips-archive/
+
+#### Usage nuisances of CoIDE
+ * Do not move files from one directory to another using the project explorer. Doing so will ruin the `#include` for an unkown reason.
+  * Instead, use a git tool (cmd line or other) to move the file. Then open the project in Eclipse again.
 
 ## GNU Tools ARM Embedded
 This is our toolchain for compiling FCB, currently we use version `4.9 2015q1`
 * _Troubleshooting_ When we use `sprintf` functions we get errors with `sbrk` not being defined when linking the code. Remedy: add `-specs=nosys.specs` in `Project->properties->C/C++ Build->Settings->Tool settings->Cross ARM C++ Linker->Other target flags`
 
 ## IDE
-Eclipse is being phased in, see [[Getting started]]. CooCox CoIDE is being phased out. See [COIDE](#coide).
+Eclipse is being phased in, see [[Getting started]].
 
 ## Termite
 This is a terminal emulator used to view printouts via a USB cable to a Windows PC.
