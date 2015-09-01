@@ -21,7 +21,9 @@ Transformations of quantities such as position, speed, rotation angles etc. betw
 Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 # Dynamical quadrotor model
-Aircraft equations of motions
+
+### Aircraft equations of motions
+![](http://s2.postimg.org/ed3y7369l/Aircraft_Eq.png)
 
 Physical properties of quadrotor:
 * Total mass, M [kg]
