@@ -14,42 +14,41 @@ The STM32Cube Embedded Software package includes various tools and libraries use
 * FreeRTOS: Real-Time Operating System
 
 # STM32 HAL Driver Library
-The Hardware Abstraction Layer (HAL) driver library provides a convenient interface for an application to interact with the microcontroller and all of its peripherals. By abstracting the most low-level access to various registers, development can be sped up and simplified. The HAL Library includes the following functionality:
-* ADC
-* CAN
+The Hardware Abstraction Layer (HAL) driver library provides a convenient interface for an application to interact with the microcontroller and all of its peripherals. By abstracting the most low-level access to various registers, development can be sped up and simplified. The HAL Library includes functionality to handle the following MCU and peripheral features:
+* ADC: Analog/Digital Converter
+* CAN: Controller Area Network
 * CEC
 * Comp
-* CRC
-* DAC
-* DMA
+* CRC: Cyclic Redundancy Check
+* DAC: Digital/Analog Converter
+* DMA: Direct Memory Access
 * Flash
-* GPIO
-* Timers
-* I2C
-* I2S
+* GPIO: General Purpose I/O
+* I2C: Inter-Integrated Circuit
+* I2S: Inter-Integrated Circuit Sound
 * IRDA
-* IWDG watchdog
+* IWDG: Independent watchdog
 * NAND
 * NOR
 * OPAMP operational amplifier
 * PCcard
 * PCD
 * PPP
-* Power management
-* RCC
-* RTC
-* Sigma-Delta ADC
+* PWR: Power management
+* RCC: Reset Clock Control
+* RTC: Real-Time Clock
+* SDADC: Sigma-Delta ADC
 * Smartcard
 * SMBus
-* SPI
+* SPI: Serial Peripheral Interface
 * SRAM
+* TIM: Timer peripheral
 * TSC
-* UART
-* USART
-* WWDG watchdog
+* UART: Universal Asynchronous Receiver/Transmitter
+* USART: Universal Synchronous/Asynchronous Receiver/Transmitter
+* WWDG: Windowed watchdog
 * FMC
 
 # More information
 * http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/LN1897
 * http://www.st.com/web/en/news/n3719
-
