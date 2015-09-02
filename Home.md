@@ -25,5 +25,6 @@ The Flight Control board is implemented on an STM32F3Discovery evaluation board 
 * table of [Abbreviations & Acronyms](AbbreviationsAcronyms)
 
 ## Developers
+* Nina Khayyami
 * Adam Steineck - has his [notepad](AdamSteineckNotes)
 * Daniel Stenberg
