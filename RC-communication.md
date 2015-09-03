@@ -33,5 +33,5 @@ Naturally, the receiver must be actively reading from the transmitter so checkin
 During calibration, the command "stop-receiver-calibration" must be sent to finalize the calibration procedure. If it is not sent within RECEIVER_MAX_CALIBRATION_DURATION time, the calibration will time out.
 
 # Manuals
-[Spektrum DX6i Manual](https://www.spektrumrc.com/ProdInfo/Files/SPM6600-Manual_DX6i.pdf)
-[Spektrum AR610 User Guide](https://www.spektrumrc.com/ProdInfo/Files/SPMAR610_Manual_EN.pdf)
+* [Spektrum DX6i Manual](https://www.spektrumrc.com/ProdInfo/Files/SPM6600-Manual_DX6i.pdf)
+* [Spektrum AR610 User Guide](https://www.spektrumrc.com/ProdInfo/Files/SPMAR610_Manual_EN.pdf)
