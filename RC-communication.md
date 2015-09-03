@@ -21,7 +21,16 @@ A bind procedure must be performed to bind the DX6i transmitter to the AR610 rec
 _TODO: Specify how to setup a profile for Dragonfly on the DX6i._
 
 # Reading from the receiver
-STM32 timer peripheral Input Capture feature.
+To read from each of the receiver's channels, the STM32 Timer Peripheral Input Capture (IC) feature is used to get a timer count value for each flank of the channel pulse signal. Since a Timer's IC on STM32 only has up to 4 channels, two timers are  needed to collect the 6 receiver channel pulses. The pulses sent from the receiver are typically ~1-2 ms width with a period of ~22 ms.
+
+It is the pulse width that encodes the received transmitter stick action and is therefore the most relevant quantity when reading the signals from the receiver. As example, the aileron channel outputs ~1 ms when the transmitter control stick is held in one direction and ~2 ms when it is held in the opposite direction.
+
+# Calibrating the RC transmission
+To perform a calibration of the receiver channels, the CLI command "start-receiver-calibration" must be sent over USB COM port. The receiver channels will then be sampled for up to RECEIVER_MAX_CALIBRATION_DURATION during which the user must first set all sticks in their center positions and shortly after push all the sticks in to their top and bottom ranges cyclically as well as toggling the aux1 and gear switches a few times.
+
+Naturally, the receiver must be actively reading from the transmitter so checking that these are binded and by calling IsReceiverActive() before starting the calibration, this is assured.
+
+During calibration, the command "stop-receiver-calibration" must be sent to finalize the calibration procedure. If it is not sent within RECEIVER_MAX_CALIBRATION_DURATION time, the calibration will time out.
 
 # Manuals
 [Spektrum DX6i Manual](https://www.spektrumrc.com/ProdInfo/Files/SPM6600-Manual_DX6i.pdf)
