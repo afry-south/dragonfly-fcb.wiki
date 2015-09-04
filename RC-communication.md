@@ -4,7 +4,9 @@ The Dragonfly system features a _Spektrum DX6i_ control transmitter and _Spektru
 # Transmitter Setup
 
 ### DX6i transmitter
-6 channel transmitter where each stick represents a channel each along with the _gear_ and _flap_ switches.
+6 channel transmitter where each stick represents a channel each along with the _Gear/FMode_ and _Flap/Gyro_ switches.
+
+![](http://s11.postimg.org/a0noqmso3/dx6i_map.png)
 
 ### Bind transmitter and receiver
 A bind procedure must be performed to bind the DX6i transmitter to the AR610 receiver.
