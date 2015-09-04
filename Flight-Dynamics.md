@@ -24,13 +24,13 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 # Dynamical quadrotor model
 
-### Physical properties of quadrotor UAV
+## Physical properties of quadrotor UAV
 * Total mass, M [kg]
 * Moment of Inertia around body-frame X-axis, Ixx [kg*m]
 * Moment of Inertia around body-frame Y-axis, Iyy [kg*m]
 * Moment of Inertia around body-frame Z-axis, Izz [kg*m]
 
-### Aircraft equations of motions
+## Aircraft equations of motions
 * u, v, w linear velocity along each axis in body frame coordinate system
 * p, q, r rotational velocity around each axis in body frame coordinate system
 * Fx, Fy, Fz forces along each axis in body frame coordinate system
@@ -38,6 +38,17 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 * dot above variable indicated time derivative. For instance, u_dot is the linear acceleration along the body frame x-axis since the time derivative of velocity is acceleration
 
 ![](http://s2.postimg.org/ed3y7369l/Aircraft_Eq.png)
+
+### Forces
+The forces in the body-frame dynamical model Fx, Fy and Fz can be summarized as follows:
+* Fx: Aerodynamic drag on the aircraft frame and horizontal forces of the rotors. These are disturbances and in close-to-hover flight in non-windy environments, these will be quite small.
+* Fy: Same as Fx, but along the y axis.
+* Fz: The main rotor thrust force will be applied along the body-frame z axis. Also some disturbances from other sources mentioned for Fx and Fy.
+
+### Moments
+* Tx: 
+* Ty: 
+* Tz: 
 
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
