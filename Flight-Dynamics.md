@@ -41,9 +41,9 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 ### Forces
 The forces in the body-frame dynamical model Fx, Fy and Fz can be summarized as follows:
-* Fx: Aerodynamic drag on the aircraft frame and horizontal forces of the rotors. These are disturbances and in close-to-hover flight in non-windy environments, these will be quite small.
-* Fy: Same as Fx, but along the y axis.
-* Fz: The main rotor thrust force will be applied along the body-frame z axis. Also some disturbances from other sources mentioned for Fx and Fy.
+* **Fx:** Aerodynamic drag on the aircraft frame and horizontal forces of the rotors. These are disturbances and in close-to-hover flight in non-windy environments, these will be quite small. Also, the gravity vector may have a component in the x direction depending on the aircraft orientation.
+* **Fy:** Same as Fx, but along the y axis.
+* **Fz:** The main rotor thrust force will be applied along the body-frame z axis. Also some disturbances from other sources mentioned for Fx and Fy. In level flight (world and body-frame z axes coincide) the gravity vector will be completely along this axis.
 
 ### Moments
 * Tx: 
