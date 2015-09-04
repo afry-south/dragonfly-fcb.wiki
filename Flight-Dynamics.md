@@ -63,20 +63,20 @@ Below, the motor actuation of the quadrotor UAV is described. Mi indicates the s
 ### Thrust Force
 The thrust force is produced by increasing the speed of all four motors simultaneously.
 
-THRUST = B*(M1 + M2 + M3 + M4)
+`THRUST = B*(M1 + M2 + M3 + M4)`
 
 ## Rolling moment actuation
 A rolling moment is produced by increasing/decreasing motor speed of motors on the opposite sides of the body x axis.
 
-ROLL = B*L/SQRT(2)*(-M1 + M2 + M3 - M4)
+`ROLL = B*L/SQRT(2)*(-M1 + M2 + M3 - M4)`
 
 ## Pitch moment actuation
 
-PITCH = B*L/SQRT(2)*(M1 + M2 - M3 - M4)*L/SQRT(2)
+`PITCH = B*L/SQRT(2)*(M1 + M2 - M3 - M4)`
 
 ## Yaw moment actuation
 
-YAW = D*(M1 - M2 + M3 - M4)
+`YAW = D*(M1 - M2 + M3 - M4)`
 
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
