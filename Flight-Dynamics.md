@@ -20,7 +20,7 @@ Transformations of quantities such as position, speed, rotation angles etc. betw
 
 ![](http://www.chrobotics.com/wp-content/uploads/2012/11/BodyFrame.png)
  
-Euler angles, Direction Cosine Matrix, quaternions etc etc.
+_TODO_ Write about Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 # Dynamical quadrotor model
 
@@ -40,10 +40,10 @@ Euler angles, Direction Cosine Matrix, quaternions etc etc.
 ![](http://s2.postimg.org/ed3y7369l/Aircraft_Eq.png)
 
 ### Forces
-The forces in the body-frame dynamical model Fx, Fy and Fz can be summarized as follows:
-* **Fx:** Aerodynamic drag on the aircraft frame and horizontal forces of the rotors. These are disturbances and in close-to-hover flight in non-windy environments, these will be quite small. Also, the gravity vector may have a component in the x direction depending on the aircraft orientation.
-* **Fy:** Same as Fx, but along the y axis.
-* **Fz:** The main rotor thrust force will be applied along the body-frame z axis. Also some disturbances from other sources mentioned for Fx and Fy. In level flight (world and body-frame z axes coincide) the gravity vector will be completely along this axis.
+* **Rotor thrust force:** Each rotors' thrust force will be mainly directed along the body z axis (negative direction since z points down). Depending on flight mode and rotor properties, small portions of the thrust may be directed in the other directions due to phenomenom as blade flapping and flexing etc.
+* **Gravity:** Will point along the positive world-frame z axis. So in the body-frame, it will have components along all of its three axes depending on aircraft orientation.
+* **Aerodynamic drag force:** This force acts in the opposite direction of the aircraft air velocity vector depending on wind and air speed. May be seen as a source of disturbance to flight.
+* **Aerodynamic rotor drag:** Similar to above, the rotors are exposed to drag force opposite to the aircraft air velocity vector.
 
 ### Moments
 * Tx: 
