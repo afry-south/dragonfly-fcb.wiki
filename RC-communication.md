@@ -22,9 +22,17 @@ A bind procedure must be performed to bind the DX6i transmitter to the AR610 rec
 ### Transmitter Dragonfly profile setup
 For the RC transmitter bought for this specific project, a predefined profile should exist on it named "DRAGONFL". The RC transmitter configuration menu is accessed by pressing the bottom right scroller. To select an existing profile, go to "MODEL SELECT" in the menu.
 
+Other RC transmitter settings:
+* Model type: ACRO (not HELI)
+* Reverse: THRO-N, AILE-R, EVEL-R, RUDD-R, GEAR-N, FLAP-N
+* Flaps: Norm 100% UP, LAND 100% DOWN
+
 ### Transmitter flight mode settings
-* **Raw flight mode:** Flap/Gyro switch:1, Gear/FMode switch: 1
+* **Idle mode:** Flap/Gyro switch: 0, Gear/FMode switch: 0
+* **Raw flight mode:** Flap/Gyro switch: 1, Gear/FMode switch: 1
 * **Controlled flight mode:** TBD
+
+Normally, all D/R switches (AIL, ELEV, RUDD) should be set to 0. The MIX/TH HOLD switch should also be set to 0.
 
 # Reading from the receiver
 To read from each of the receiver's channels, the STM32 Timer Peripheral Input Capture (IC) feature is used to get a timer count value for each flank of the channel pulse signal. Since a Timer's IC on STM32 only has up to 4 channels, two timers are  needed to collect the 6 receiver channel pulses. The pulses sent from the receiver are typically ~1-2 ms width with a period of ~22 ms.
