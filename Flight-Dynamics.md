@@ -11,12 +11,14 @@ The coordinate system for the aircraft is specified in accordance with internati
 The world frame coordinate system is the ground-fixed coordinate system. Its origin point is located at the quadrotor take-off location.
 
 ## Body frame coordinate system
-The body fram coordinate system follows the aircraft body orientation. Its origin point is located in the aircraft center of gravity (CoG)
+The body fram coordinate system follows the aircraft body orientation. Its origin point is located in the aircraft center of gravity (CoG). How the axes are defined for the Dragonfly quadrotor is shown by the image below.
 
-![](http://www.chrobotics.com/wp-content/uploads/2012/11/BodyFrame.png)
+![](http://s30.postimg.org/rfd5nuz2p/dragonfly_bodyframecoord.png)
 
 ## Coordinate system transformations
 Transformations of quantities such as position, speed, rotation angles etc. between the two coordinate frames can be represented in a number of ways. A common method is to represent the attitude of the quadrotor with _Euler Angles_ and using the _Direction Cosine Matrix_ to go from one coordinate fram to another.
+
+![](http://www.chrobotics.com/wp-content/uploads/2012/11/BodyFrame.png)
  
 Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
