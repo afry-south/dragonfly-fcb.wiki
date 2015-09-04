@@ -23,9 +23,9 @@ A bind procedure must be performed to bind the DX6i transmitter to the AR610 rec
 For the RC transmitter bought for this specific project, a predefined profile should exist on it named "DRAGONFL". The RC transmitter configuration menu is accessed by pressing the bottom right scroller. To select an existing profile, go to "MODEL SELECT" in the menu.
 
 Other RC transmitter settings:
-* Model type: ACRO (not HELI)
-* Reverse: THRO-N, AILE-R, EVEL-R, RUDD-R, GEAR-N, FLAP-N
-* Flaps: Norm 100% UP, LAND 100% DOWN
+* **Model type:** ACRO (not HELI)
+* **Reverse:** THRO-N, AILE-R, EVEL-R, RUDD-R, GEAR-N, FLAP-N
+* **Flaps:** Norm 100% UP, LAND 100% DOWN
 
 ### Transmitter flight mode settings
 * **Idle mode:** Flap/Gyro switch: 0, Gear/FMode switch: 0
