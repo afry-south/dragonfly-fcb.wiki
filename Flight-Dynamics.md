@@ -55,7 +55,7 @@ _TODO_ Write about Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 ### Yaw moments
 * **Yaw moment actuation:** The motors produce a yaw moment (around the z axis) by distributing their individual thrust around the z axis. Depending on the motor rotation direction (clockwise or counter-clockwise), a yaw moment is produced in the opposite direction of the motor rotation direction. This effect is reliant on the rotor drag force as it rotates in the air around the motor axis.
-* **Motor inertial counter-torque:** When changing motor speed, the motor experience a counter torque.
+* **Motor inertial counter-torque:** When changing motor speed, the motor experiences a counter torque.
 
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
