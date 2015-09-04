@@ -66,15 +66,17 @@ The thrust force is produced by increasing the speed of all four motors simultan
 `THRUST = B*(M1 + M2 + M3 + M4)`
 
 ## Rolling moment actuation
-A rolling moment is produced by increasing/decreasing motor speed of motors on the opposite sides of the body x axis.
+A roll moment is produced by increasing/decreasing motor speed of motors on the opposite sides of the body x axis.
 
 `ROLL = B*L*(-M1 + M2 + M3 - M4)/SQRT(2)`
 
 ## Pitch moment actuation
+A pitch moment is produced by increasing/decreasing motor speed of motors on the opposite sides of the body y axis.
 
 `PITCH = B*L*(M1 + M2 - M3 - M4)/SQRT(2)`
 
 ## Yaw moment actuation
+A yaw moment is produced by increasing/decreasing motor speed of motors with different rotational directions. Remember that the positive yaw moment direction is defined around the body-frame z axis, which points down.
 
 `YAW = D*(M1 - M2 + M3 - M4)`
 
