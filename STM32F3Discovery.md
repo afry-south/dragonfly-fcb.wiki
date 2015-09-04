@@ -10,6 +10,8 @@ On-board ST-LINK/V2 with selection mode switch to use the kit as a standaloneST-
 * USB USER with Mini-B connector
 * Extension header for all LQFP100 I/Os for quick connection to prototyping board and easy probing
 
+![](http://evo.net.ua/Evocom/Public/News/images/image_large_32.jpg)
+
 ## Manuals & Documentation
 
 ### STM manuals
