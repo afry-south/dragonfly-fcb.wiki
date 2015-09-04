@@ -40,15 +40,19 @@ _TODO_ Write about Euler angles, Direction Cosine Matrix, quaternions etc etc.
 ![](http://s2.postimg.org/ed3y7369l/Aircraft_Eq.png)
 
 ### Forces
-* **Rotor thrust force:** Each rotors' thrust force will be mainly directed along the body z axis (negative direction since z points down). Depending on flight mode and rotor properties, small portions of the thrust may be directed in the other directions due to phenomenom as blade flapping and flexing etc.
+* **Rotor thrust force actuation:** Each rotors' thrust force will be mainly directed along the body z axis (negative direction since z points down). Depending on flight mode and rotor properties, small portions of the thrust may be directed in the other directions due to phenomenom as blade flapping and flexing etc.
 * **Gravity:** Will point along the positive world-frame z axis. So in the body-frame, it will have components along all of its three axes depending on aircraft orientation.
 * **Aerodynamic drag force:** This force acts in the opposite direction of the aircraft air velocity vector depending on wind and air speed. May be seen as a source of disturbance to flight.
 * **Aerodynamic rotor drag:** Similar to above, the rotors are exposed to drag force opposite to the aircraft air velocity vector.
 
-### Moments
-* Tx: 
-* Ty: 
-* Tz: 
+### Roll moments
+* **Roll moment actuation:** The motors produce a roll moment (around the x axis) by distributing their individual thrust around the x axis. This depends on the motors' respective thrust force and their distance from the x axis.
+
+### Pitch moments
+* **Pitch moment actuation:** The motors produce a pitch moment (around the y axis) by distributing their individual thrust around the y axis. This depends on the motors' respective thrust force and their distance from the y axis.
+
+### Yaw moments
+* **Yaw moment actuation:** The motors produce a yaw moment (around the z axis) by distributing their individual thrust around the z axis. Depending on the motor rotation direction (clockwise or counter-clockwise), a yaw moment is produced in the opposite direction of the motor rotation direction. This effect is reliant on the rotor drag force as it rotates in the air around the motor axis.
 
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
