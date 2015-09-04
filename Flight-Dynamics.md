@@ -68,11 +68,11 @@ The thrust force is produced by increasing the speed of all four motors simultan
 ## Rolling moment actuation
 A rolling moment is produced by increasing/decreasing motor speed of motors on the opposite sides of the body x axis.
 
-`ROLL = B*L/SQRT(2)*(-M1 + M2 + M3 - M4)`
+`ROLL = B*L*(-M1 + M2 + M3 - M4)/SQRT(2)`
 
 ## Pitch moment actuation
 
-`PITCH = B*L/SQRT(2)*(M1 + M2 - M3 - M4)`
+`PITCH = B*L*(M1 + M2 - M3 - M4)/SQRT(2)`
 
 ## Yaw moment actuation
 
