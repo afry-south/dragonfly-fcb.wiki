@@ -58,11 +58,25 @@ _TODO_ Write about Euler angles, Direction Cosine Matrix, quaternions etc etc.
 * **Motor inertial counter-torque:** During when the motor changes speed, the motor experiences a temporary counter torque.
 
 ## System actuation
+Below, the motor actuation of the quadrotor UAV is described. Mi indicates the speed of motor i (i=1,2,3,4) and L is the motor arm length from the quadrotor center of gravity (CoG). Note that the arms are oriented in a 45 degree offset from the coordinate system axes (cos(45deg)=sin(45deg)=1/SQRT(2)). B and D are thrust and drag torque coefficients determined by motor/propeller data sheets or by experiment.
 
 ### Thrust Force
 The thrust force is produced by increasing the speed of all four motors simultaneously.
 
-THRUST = M1 + M2 + M3 + M4.
+THRUST = B*(M1 + M2 + M3 + M4)
+
+## Rolling moment actuation
+A rolling moment is produced by increasing/decreasing motor speed of motors on the opposite sides of the body x axis.
+
+ROLL = B*L/SQRT(2)*(-M1 + M2 + M3 - M4)
+
+## Pitch moment actuation
+
+PITCH = B*L/SQRT(2)*(M1 + M2 - M3 - M4)*L/SQRT(2)
+
+## Yaw moment actuation
+
+YAW = D*(M1 - M2 + M3 - M4)
 
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
