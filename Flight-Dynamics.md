@@ -47,15 +47,22 @@ _TODO_ Write about Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 ### Roll moments
 * **Roll moment actuation:** The motors produce a roll moment (around the x axis) by distributing their individual thrust around the x axis. This depends on the motors' respective thrust force and their distance from the x axis.
-* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a moment.
+* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a temporary moment.
 
 ### Pitch moments
 * **Pitch moment actuation:** The motors produce a pitch moment (around the y axis) by distributing their individual thrust around the y axis. This depends on the motors' respective thrust force and their distance from the y axis.
-* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a moment.
+* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a temporary moment.
 
 ### Yaw moments
 * **Yaw moment actuation:** The motors produce a yaw moment (around the z axis) by distributing their individual thrust around the z axis. Depending on the motor rotation direction (clockwise or counter-clockwise), a yaw moment is produced in the opposite direction of the motor rotation direction. This effect is reliant on the rotor drag force as it rotates in the air around the motor axis.
-* **Motor inertial counter-torque:** When changing motor speed, the motor experiences a counter torque.
+* **Motor inertial counter-torque:** During when the motor changes speed, the motor experiences a temporary counter torque.
+
+## System actuation
+
+### Thrust Force
+The thrust force is produced by increasing the speed of all four motors simultaneously.
+
+THRUST = M1 + M2 + M3 + M4.
 
 # Litterature:
 * CHRobotics: http://www.chrobotics.com/library/understanding-euler-angles
