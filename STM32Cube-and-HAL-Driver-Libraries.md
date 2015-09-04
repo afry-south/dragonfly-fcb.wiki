@@ -19,12 +19,12 @@ The Hardware Abstraction Layer (HAL) driver library provides a convenient interf
 * CAN: Controller Area Network
 * CEC
 * Comp
-* CRC: Cyclic Redundancy Check
+* CRC: Cyclic Redundancy Check. Currently used to verify data integrity of data backed up to flash memory.
 * DAC: Digital/Analog Converter
 * DMA: Direct Memory Access
-* Flash
-* GPIO: General Purpose I/O
-* I2C: Inter-Integrated Circuit
+* Flash: Currently used to backup settings structs to flash memory for persistent storage.
+* GPIO: General Purpose I/O. Currently used to toggle LEDs and read button input.
+* I2C: Inter-Integrated Circuit. Currently used to read LSM303DLHC MEMS accelerometer and magnetometer.
 * I2S: Inter-Integrated Circuit Sound
 * IRDA
 * IWDG: Independent watchdog
@@ -32,17 +32,17 @@ The Hardware Abstraction Layer (HAL) driver library provides a convenient interf
 * NOR
 * OPAMP operational amplifier
 * PCcard
-* PCD
+* PCD: Peripheral Controller Driver. Currently used for low-level USB communication.
 * PPP
 * PWR: Power management
-* RCC: Reset Clock Control
+* RCC: Reset Clock Control. Used to configure and handle clocking of peripherals and I/O.
 * RTC: Real-Time Clock
 * SDADC: Sigma-Delta ADC
 * Smartcard
 * SMBus
-* SPI: Serial Peripheral Interface
+* SPI: Serial Peripheral Interface. Currently used to read L3DG20 MEMS gyroscope.
 * SRAM
-* TIM: Timer peripheral
+* TIM: Timer peripheral. Currently used to provide hardware timer with timebase, control PWM output and read PWM input.
 * TSC
 * UART: Universal Asynchronous Receiver/Transmitter
 * USART: Universal Synchronous/Asynchronous Receiver/Transmitter
