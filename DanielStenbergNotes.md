@@ -26,6 +26,7 @@ This is where Daniel keeps his FCB notes.
 * Kalman various setups
 * Extended Kalman, Sigma-Point Kalman, Unscented Kalman
 * True multi-sensor sensor fusion based on Kalman proof
+* Complementary filter
 
 ### Control
 * PID various setups
