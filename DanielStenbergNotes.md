@@ -9,6 +9,7 @@ This is where Daniel keeps his FCB notes.
 * Fault detection and handling
 * Scilab + XCos simulator (also used for HIL?)
 * Use low power mode / sleep mode in main loop to save MCU power? (Peripheral must be kept running and system must be able to wake up from any interrupt source)
+* Orientation with quaternions
 
 # Future ideas and plans
 * Online identification of thrust and drag coefficients (using sensor readings/estimation)
