@@ -24,7 +24,7 @@ For the RC transmitter bought for this specific project, a predefined profile sh
 
 Other RC transmitter settings:
 * **Model type:** ACRO (not HELI)
-* **Reverse:** THRO-N, AILE-R, EVEL-R, RUDD-R, GEAR-N, FLAP-N
+* **Reverse:** THRO-N, AILE-N, ELEV-N, RUDD-N, GEAR-N, FLAP-N
 * **Flaps:** Norm 100% UP, LAND 100% DOWN
 
 ### Transmitter flight mode settings
