@@ -1,4 +1,4 @@
-This page lists the used MCU I/O pins STM32F303VC and their respective function. This is done so that future development does not pins that are already in use by other functionality.
+This page lists the used MCU I/O pins STM32F303VC and their respective function. This is done so that future development does not pins that are already in use by other functionality. Also see Table 6 in ST document UM1570 User Manual for STM32F3 Discovery, Doc ID 023594 Rev 3.
 
 ### PORT A
  * PA.00 USER pushbutton
