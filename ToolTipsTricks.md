@@ -33,7 +33,7 @@ This is a terminal emulator used to view printouts via a USB cable to a Windows 
 ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/Tools/Termite/termite_settings_dragonfly-fcb.png)
 
 ## Wiki
-* Show Link to image in repository: `![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png?)`. The link can be obtained by right-clicking the image in the repository browswer and select `Copy location` in Windows or similar.
+* Show Link to image in repository: `![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png)`. The link can be obtained by right-clicking the image in the repository browswer and select `Copy location` in Windows or similar.
  * The result will be this: ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png)
 * We use Markdown syntax ([see this link](http://daringfireball.net/projects/markdown/syntax))
 
