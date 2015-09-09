@@ -24,10 +24,10 @@ For instance `get-receiver p` will get the receiver values encoded with protocol
 
 ## Data serialization message types
 The following protobuffer serialization message types are specified by the following enums
-`RC_VALUES_MSG_ENUM = 1,`
-`MOTOR_VALUES_MSG_ENUM,`
-`SENSOR_SAMPLES_MSG_ENUM,`
-`FLIGHT_STATE_MSG_ENUM,`
-`PID_CTRLPARAMS_MSG_ENUM,`
-`CTRL_REFSIGNALS_MSG_ENUM,`
+`RC_VALUES_MSG_ENUM = 1,`<br>
+`MOTOR_VALUES_MSG_ENUM,`<br>
+`SENSOR_SAMPLES_MSG_ENUM,`<br>
+`FLIGHT_STATE_MSG_ENUM,`<br>
+`PID_CTRLPARAMS_MSG_ENUM,`<br>
+`CTRL_REFSIGNALS_MSG_ENUM,`<br>
 `SIMULATED_STATES_ENUM`
