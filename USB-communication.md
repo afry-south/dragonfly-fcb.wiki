@@ -21,3 +21,13 @@ Received messages are parsed and executed by a _Command Line Interface (CLI)_ ma
 For some CLI commands, the data response can optionally be encoded with Protocol Buffer (protobuffer) serialization (most often entering the parameter p). Each serialized response is started by a header which states the data message type (enum encoded as byte) and size (encoded as byte(s)).
 
 For instance `get-receiver p` will get the receiver values encoded with protocol buffer (`get-receiver n` will print it as human-readable text).
+
+## Data serialization message types
+The following protobuffer serialization message types are specified by the following enums
+`RC_VALUES_MSG_ENUM = 1,
+MOTOR_VALUES_MSG_ENUM = 2,
+SENSOR_SAMPLES_MSG_ENUM = 3,
+FLIGHT_STATE_MSG_ENUM = 4,
+PID_CTRLPARAMS_MSG_ENUM = 5,
+CTRL_REFSIGNALS_MSG_ENUM = 6,
+SIMULATED_STATES_ENUM = 7`
