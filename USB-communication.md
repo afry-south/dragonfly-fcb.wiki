@@ -1,9 +1,9 @@
 # USB COM Port
 
-### Settings up communication with USB over COM Port
+## Settings up communication with USB over COM Port
 Read more about setting up your system for USB COM Port communication under the "Getting started" section of this Wiki.
 
-### Design overview
+## Design overview
 The FCB communicates over USB as a client using the _Communications Device Class (CDC)_. The USB communication is implemented using the _STM32 USB Device Library_. Interacting with the library, an interface has been created with functions to initialize, receive and transmit data over USB.
 
 Data transmission is handled by two separate tasks for data transmitted and received. The data enters FIFO buffers protected by mutexes. Upon data transmission, references to messages entered in the FIFO buffer are stored in a queue on which the transmission thread pends on.
@@ -13,6 +13,11 @@ Data transmission is handled by two separate tasks for data transmitted and rece
 
 Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_.
 
-### Source
+## Source
 * **usbd_cdc_if.c** - Provides the lower levels of USB CDC functionality with a communication interface. Contains two separate tasks. One task reads input data through a buffer, sends it to the CLI and outputs command responses to an output buffer and message queue. The other task empties the message queues and reads data from the output buffer.
 * **usb_cdc_cli.c** - Implements various commands and outputs command data back over USB.
+
+# Data serialization
+For some CLI commands, the data response can optionally be encoded with Protocol Buffer (protobuffer) serialization (most often entering the parameter p). Each serialized response is started by a header which states the data message type (enum encoded as byte) and size (encoded as byte(s)).
+
+For instance `get-receiver p` will get the receiver values encoded with protocol buffer (`get-receiver n` will print it as human-readable text).
