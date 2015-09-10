@@ -7,7 +7,7 @@ This is where Daniel keeps his FCB notes.
 * Risk analysis, functional safety analysis - classification (SIL?)
 * On-board IT security analysis. Radio transmission security.
 * Fault detection and handling
-* Scilab + XCos simulator (also used for HIL?)
+* Scilab + XCos simulator (also used for HIL?). Simulate disturbances, motor unbalance etc.
 * Use low power mode / sleep mode in main loop to save MCU power? (Peripheral must be kept running and system must be able to wake up from any interrupt source)
 * Orientation with quaternions
 
