@@ -10,6 +10,8 @@ This is where Daniel keeps his FCB notes.
 * Scilab + XCos simulator (also used for HIL?). Simulate disturbances, motor unbalance etc.
 * Use low power mode / sleep mode in main loop to save MCU power? (Peripheral must be kept running and system must be able to wake up from any interrupt source)
 * Orientation with quaternions
+* Should we order some more spare parts? Motors, propellers, ESC:s?
+* Experiment setup to evaluate sensors. We need constant rotational velocity (DC motor and perhaps rotational velocity sensor/optical sensor) to check gyroscope.
 
 # Future ideas and plans
 * Online identification of thrust and drag coefficients (using sensor readings/estimation)
