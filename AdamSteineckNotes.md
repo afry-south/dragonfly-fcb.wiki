@@ -15,8 +15,12 @@ This is where I keep notes about DragonFly development.
  * Reset the gyroscope upon boot of FCB.
   * For instance if the USB cable is attached, the code uploaded power remains on and the gyroscope doesn't reset and code doesn't work.
  * Figure out why it isn't possible to read the gyro from the ISR when no FreeRTOS scheduler is launched. This is odd and should work just fine.
-* CRC
- * separate initialisation and use of `Calculate_CRC`
+* http://stackoverflow.com/questions/19161872/meaning-of-lsb-unit-and-unit-lsb "There are several things on this MEMS you have to know, but which are not mentioned in the datasheet:
+ * The accelerometer's output register is just 12 bits and not 16 bits, so you need to right-shift the value by 4 and multiply it with 0,001 G. Furthermore it's little-endian.
+ * The magnetometer's output register is 16 bits, but big-endian. Furthermore the vector order is (X|Z|Y) not (X|Y|Z). To calculate the correct value you need to devide X and Y by 980 gauss⁻¹, while it's 1100 gauss⁻¹ for Z.
+ * The temperature sensor works, but it's not calibrated. So you can use it to measure temperature change, but no absolute temperatures. It's also just 12 bits, but big-endian and you have to devide the output by 8 C⁻¹. "
+
+
 
 ## Theory
 * A Kalman filter provides an estimated state from measurements, in cases where the state is not directly observable.
