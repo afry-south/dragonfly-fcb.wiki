@@ -2,7 +2,7 @@ This is where I keep notes about DragonFly development.
 
 ## To Do
 * Select the "navigation" camera perhaps from this one: https://pixhawk.org/modules/px4flow
- * Find out whether our STM32F3 accelerometer sensor is accurate enought to actually use for speed estimates.
+ * Find out whether our STM32F3 accelerometer sensor is accurate enough to actually use for speed estimates.
 * Magnetometer & accelerometer LSM303DLHC
  * DRDY (Data Ready) interrupt on GPIO PE2 (user manual UM1570 page 27/36)
  * Magnetometer
