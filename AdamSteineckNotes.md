@@ -9,12 +9,8 @@ This is where I keep notes about DragonFly development.
  * an example: https://my.st.com/public/STe2ecommunities/mcu/Lists/STM32Discovery/Attachments/10198/main.c
  * See this [AN3192 application note for the magnetometer](https://www.pololu.com/file/0J434/LSM303DLH-compass-app-note.pdf)
  * When the LSM303dlhc manual talks about DRDY1, accelerometer data ready is meant even though never explicitly written.
- * Make accelerometer config prettier, like magnetometer.
 * Gyro 
- * Apparently BSP_GYRO_GetXYZ has to be called from ''both'' the ISR and the looping thread in order for the DRDY interrupt to be triggered at the 95Hz rate. So it seems that BSP is probably broken somewhere.
- * Reset the gyroscope upon boot of FCB.
   * For instance if the USB cable is attached, the code uploaded power remains on and the gyroscope doesn't reset and code doesn't work.
- * Figure out why it isn't possible to read the gyro from the ISR when no FreeRTOS scheduler is launched. This is odd and should work just fine.
 * http://stackoverflow.com/questions/19161872/meaning-of-lsb-unit-and-unit-lsb "There are several things on this MEMS you have to know, but which are not mentioned in the datasheet:
  * The accelerometer's output register is just 12 bits and not 16 bits, so you need to right-shift the value by 4 and multiply it with 0,001 G. Furthermore it's little-endian.
  * The magnetometer's output register is 16 bits, but big-endian. Furthermore the vector order is (X|Z|Y) not (X|Y|Z). To calculate the correct value you need to devide X and Y by 980 gauss⁻¹, while it's 1100 gauss⁻¹ for Z.
