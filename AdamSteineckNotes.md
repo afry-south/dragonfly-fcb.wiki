@@ -9,6 +9,7 @@ This is where I keep notes about DragonFly development.
  * an example: https://my.st.com/public/STe2ecommunities/mcu/Lists/STM32Discovery/Attachments/10198/main.c
  * See this [AN3192 application note for the magnetometer](https://www.pololu.com/file/0J434/LSM303DLH-compass-app-note.pdf)
  * When the LSM303dlhc manual talks about DRDY1, accelerometer data ready is meant even though never explicitly written.
+ * Accelerometer axis orientation was arrived at by monitoring values from over the USB-COM port and swinging the STM32F3 card in a circular trajectory and observing positive/negative values, while making sure that one axis was pointing towards the center of the circle. This would then give the centripetal force as the acceleration.
 * Gyro 
   * For instance if the USB cable is attached, the code uploaded power remains on and the gyroscope doesn't reset and code doesn't work.
 * http://stackoverflow.com/questions/19161872/meaning-of-lsb-unit-and-unit-lsb "There are several things on this MEMS you have to know, but which are not mentioned in the datasheet:
