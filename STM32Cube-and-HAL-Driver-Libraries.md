@@ -52,3 +52,4 @@ The Hardware Abstraction Layer (HAL) driver library provides a convenient interf
 # More information
 * http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/LN1897
 * http://www.st.com/web/en/news/n3719
+* http://www.keil.com/pack/doc/CMSIS/DSP/html/index.html (CMSIS DSP library)
