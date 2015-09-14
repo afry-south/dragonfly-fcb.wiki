@@ -3,6 +3,7 @@ LaTeX is a high-quality typesetting system; it includes features designed for th
 
 # Download and install
 1. Download and install MikTeX (Windows users) from http://miktex.org/
+2. When installing, you will be asked if you want to install missing packages on-the-fly. This is quite convenient.
 
 # Start documenting
 The documentation is stored in this repository's top-level folder _doc-latex_. The .tex file is the one where new information is entered, and is best edited with a LaTeX editor such as _TeXWorks_ (included in MikTex package). The output .pdf is then built with `pdflatex`, which can be performed from TeXWorks.
