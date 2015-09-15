@@ -41,3 +41,4 @@ This is where Daniel keeps his FCB notes.
 * Sliding mode
 * Backstepping
 * (Non-linear) Model Predictive Control (MPC)
+* Adaptive Control
