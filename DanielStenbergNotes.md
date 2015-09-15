@@ -2,6 +2,8 @@ This is where Daniel keeps his FCB notes.
 
 # Notes to self
 * Calculate Moment of inertia (approx.) and Mass of quadrotor UAV. Could these be identified online somehow? Or determined by experiment?
+* Make number of motors, location of motors etc. configurable.
+* Automatic identification of thrust, drag moment etc.
 * Uses of DMA to set/read PWM?
 * Investigate motor and ESC:s. Check how input signals relate to 3-phase sinusoid output. Make a DC motor model (first order, use motor KV value, Jr inertia of motor+propeller etc) and calculate time constant. Set up an optical rpm sensor (led lamp+photoresistor) and check the rpm on oscilloscope (2 pulses per revolution if measured through propeller disc).
 * Risk analysis, functional safety analysis - classification (SIL?)
