@@ -40,3 +40,4 @@ This is where Daniel keeps his FCB notes.
 * LQG
 * Sliding mode
 * Backstepping
+* (Non-linear) Model Predictive Control (MPC)
