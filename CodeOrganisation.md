@@ -1,5 +1,11 @@
 Dragonfly uses the `K&R`coding style setting in Eclipse, standard indent is 2 spaces.
 
+## Floating point
+Read [10 useful tips to using the floating point unit on the ARM® Cortex®-M4 processor](http://community.arm.com/docs/DOC-7544).
+ * The hardware FPU supports `float` but not `double`
+ * Avoid using floating point calculation in `ISR`s.
+ * We can select which  IEEE-754 rounding mode to use with the `fesetround` function??
+
 ## Naming
 ### Capitalisation
 We use the following conventions for naming code:
