@@ -40,6 +40,8 @@ This is a terminal emulator used to view printouts via a USB cable to a Windows 
  * The result will be this: ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png)
 * We use Markdown syntax ([see this link](http://daringfireball.net/projects/markdown/syntax))
 * To introduce a search field for the repository's Github wiki, install the following browser plugin: https://github.com/linyows/github-wiki-search
+ * Firefox installation is a bit broken. First [install GreaseMonkey](https://addons.mozilla.org/ja/firefox/addon/greasemonkey/)
+ * Then click the `github-wiki-search.user.js` in the linyows repository. Then click `Raw` Firefox should now display a dialog box to install.
 
 ## Workstation
 FCB software is developed on a Windows PC running MS Windows 7.
