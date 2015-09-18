@@ -34,6 +34,8 @@ This is where I keep notes about DragonFly development.
 * The sensitivity is set in DPS (degrees per second) - convert into radians??
 
 ## Tools, Tips & Tricks
+* [floating point converter](http://www.h-schmidt.net/FloatConverter/IEEE754.html)
+
 Look [here](ToolTipsTricks).
 
 ## To Read
