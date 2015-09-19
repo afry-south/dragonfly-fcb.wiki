@@ -6,7 +6,7 @@ AHB | Advanced High-Performance bus (STM32)
 APB | Advanced Peripheral bus (STM32 has APB1 and APB2)
 BSP | Board-specific Package
 CDC | USB Communication Device Class
-CMSIS | Cortex Microcontroller Software Interface Standard
+CMSIS | [Cortex Microcontroller Software Interface Standard by ARM](http://www.arm.com/products/processors/cortex-m/cortex-microcontroller-software-interface-standard.php)
 CRC | Cyclic Redundancy Check
 DIN | Deutsches Institut für Normung - the official industrial standards organisation of Germany
 DMA | Direct Memory Access
