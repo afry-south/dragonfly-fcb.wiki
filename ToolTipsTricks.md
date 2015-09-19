@@ -3,6 +3,9 @@ The tools we use in alphabetic order.
 ## Drawing tools
 * [Draw IO](https://www.draw.io/) - this will make Dia obsolete!
 
+## floating point conversion
+ * See [this link](http://www.h-schmidt.net/FloatConverter/IEEE754.html) for binary representations of IEEE 754 floating point (which is used in Cortex M4 FPU)
+
 ## git
 
 We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tutorial.
