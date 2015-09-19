@@ -25,6 +25,7 @@ This is where I keep notes about DragonFly development.
 ## Hardware
 ### Interrupts
  * [Powerpoint presentation about interrupts in Cortex M4](http://homepage.cem.itesm.mx/carbajal/Microcontrollers/SLIDES/Interrupts.pdf)
+
 ### L3GD20 Gyroscope
 * We set the full scale setting to 500 dps, because 250 dps is a rather slow roll and a wind gust could easily create this roll rate.
 * `L3GD20_ReadXYZAngRate` seems to check MSB/LSB convention with each read, this should be possible to optimise away as this should be set at start time. Consequently we save communications time.
