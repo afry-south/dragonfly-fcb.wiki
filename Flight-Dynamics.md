@@ -1,5 +1,5 @@
 # Cordinate system representation
-The coordinate system for the aircraft is specified in accordance with international aerospace standards (DIN 9300 and ISO 1151–2:1985) where the axes point in the North-East-Down (NED) directions.
+The coordinate system for the aircraft is specified in accordance with international aerospace standards DIN 9300 (adopted as ISO 1151–2:1985) where the axes point in the North-East-Down (NED) directions.
 
 * X axis: North/forward direction
 * Y axis: East/right direction
