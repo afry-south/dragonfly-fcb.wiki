@@ -8,6 +8,7 @@ BSP | Board-specific Package
 CDC | USB Communication Device Class
 CMSIS | Cortex Microcontroller Software Interface Standard
 CRC | Cyclic Redundancy Check
+DIN | Deutsches Institut für Normung - the official industrial standards organisation of Germany
 DMA | Direct Memory Access
 DSP | Digital Signal Processor
 EKF | Extended Kalman Filter
