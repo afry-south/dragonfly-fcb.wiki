@@ -23,6 +23,7 @@ HCLK | CPU clock
 HSE | High Speed External Clock
 HSI | High Speed Internal Clock
 I2C | Inter-integrated Circuit
+ISR | Interrupt Service Routine
 KF | (Linear) Kalman Filter
 LSE | Low Speed External Clock
 LSI | Low Speed Internal Clock
