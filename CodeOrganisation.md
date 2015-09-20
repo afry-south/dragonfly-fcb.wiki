@@ -1,6 +1,18 @@
 Dragonfly uses the `K&R`coding style setting in Eclipse, standard indent is 2 spaces.
 
-## Floating point
+
+## Data Types
+
+For everything except maybe array indices and loop counters, we should use C types such as:
+
+`uint8_t` instead of `char`
+`int32_t` instead of `int`
+`float32_t` instead of `float`
+
+this way there is no confusion as to which type we are really using.
+
+### Floating point
+
 Read [10 useful tips to using the floating point unit on the ARM® Cortex®-M4 processor](http://community.arm.com/docs/DOC-7544).
  * The hardware FPU supports `float` but not `double`
  * Avoid using floating point calculation in `ISR`s.
