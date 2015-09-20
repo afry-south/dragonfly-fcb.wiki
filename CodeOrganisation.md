@@ -5,9 +5,9 @@ Dragonfly uses the `K&R`coding style setting in Eclipse, standard indent is 2 sp
 
 For everything except maybe array indices and loop counters, we should use C types such as:
 
-`uint8_t` instead of `char`
-`int32_t` instead of `int`
-`float32_t` instead of `float`
+* `uint8_t` instead of `char`
+* `int32_t` instead of `int`
+* `float32_t` instead of `float`
 
 this way there is no confusion as to which type we are really using.
 
