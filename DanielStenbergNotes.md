@@ -43,4 +43,5 @@ This is where Daniel keeps his FCB notes.
 * Sliding mode
 * Backstepping
 * (Non-linear) Model Predictive Control (MPC)
-* Adaptive Control
+* Adaptive Control - fine tune control parameters online depending on flight. Would be awesome!
+* Autotuning with step responses at quadcopter startup.
