@@ -25,6 +25,7 @@ This is where Daniel keeps his FCB notes.
 * USB: If CDC is deemed to slow, perhaps use other class such as HID
 * mp3-player and speaker to give audio feedback to user?
 * Voice recognition. Command the UAV with voice commands.
+* GSM/3G/4G modem on UAV? IoT!
 
 # Control theory methods
 ### State estimation
