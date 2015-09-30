@@ -25,6 +25,7 @@ HSI | High Speed Internal Clock
 I2C | Inter-integrated Circuit
 ISR | Interrupt Service Routine
 KF | (Linear) Kalman Filter
+LQR | [Linear Quadratic Regulator](https://en.wikipedia.org/wiki/Linear-quadratic_regulator)
 LSE | Low Speed External Clock
 LSI | Low Speed Internal Clock
 MCU | Microcontroller Unit
