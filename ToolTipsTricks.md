@@ -36,6 +36,7 @@ Eclipse is being phased in, see [[Getting started]].
 ## SciLab
 SciLab is free mathematics software, its syntax is not compatible with MatLab although there is a MatLab-to-SciLab script conversion tool
 * Introduction (PDF): http://www.scilab.org/content/download/247/1702/file/introscilab.pdf
+* There is a debugger named [SciPad](http://wiki.scilab.org/Scipad%20debugger%20inner%20beauties#The_Scipad_debugger_-_Some_sort_of_a_white_paper) - not yet evaluated.
 
 ## Termite
 This is a terminal emulator used to view printouts via a USB cable to a Windows PC.
