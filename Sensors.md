@@ -4,6 +4,10 @@ The below diagram describes how the sensor and their respective axes are releate
 
 ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/CoordinateFrames.png)
 
+## Accelerometer
+* Is part of the ST LSM303DLHC accelerometer-magnetometer combination sensor.
+
 
 ## Magnetometer
+* Is part of the ST LSM303DLHC accelerometer-magnetometer combination sensor.
 * The Magnetometer has been calibrated to earth's magnetic field according to the US [National Oceanic and Atmospheric Administration](http://www.ngdc.noaa.gov/geomag-web/)'s data for Malmo.
