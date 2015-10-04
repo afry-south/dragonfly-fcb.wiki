@@ -48,5 +48,5 @@ This is where Daniel keeps his FCB notes.
 * Autotuning with step responses at quadcopter startup.
 
 ### Controlled states
-* Control DCM matrix (recalculate setpoints to reference DCM)
+* Control DCM matrix (recalculate setpoints to reference DCM). One control signal for each matrix elements.
 * Control quaternions
