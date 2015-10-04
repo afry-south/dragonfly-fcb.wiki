@@ -11,3 +11,6 @@ The below diagram describes how the sensor and their respective axes are releate
 ## Magnetometer
 * Is part of the ST LSM303DLHC accelerometer-magnetometer combination sensor.
 * The Magnetometer has been calibrated to earth's magnetic field according to the US [National Oceanic and Atmospheric Administration](http://www.ngdc.noaa.gov/geomag-web/)'s data for Malmo.
+
+## References
+* Accelerometer & gyro tutorial: http://www.instructables.com/id/Accelerometer-Gyro-Tutorial/
