@@ -46,3 +46,7 @@ This is where Daniel keeps his FCB notes.
 * (Non-linear) Model Predictive Control (MPC)
 * Adaptive Control - fine tune control parameters online depending on flight. Would be awesome!
 * Autotuning with step responses at quadcopter startup.
+
+### Controlled states
+* Control DCM matrix (recalculate setpoints to reference DCM)
+* Control quaternions
