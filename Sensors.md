@@ -6,7 +6,7 @@ The below diagram describes how the sensor and their respective axes are releate
 
 ## Accelerometer
 * Is part of the ST LSM303DLHC accelerometer-magnetometer combination sensor.
-
+* Is sampled at 50Hz at the time of writing, but other rates may be configured in the `LSM303DLHC_AccConfig` function.
 
 ## Magnetometer
 * Is part of the ST LSM303DLHC accelerometer-magnetometer combination sensor.
