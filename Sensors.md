@@ -19,7 +19,7 @@ The below diagram describes how the sensor and their respective axes are releate
 * It is sampled at 94.5Hz according to the oscilloscope, the nominal value is 96Hz. Other values may be configured in the `BSP_GYRO_Init` function.
 
 ## Calibration
-The Accelerometer and Magnetometer is calibrated using a Least Squares Gauss-Newton method to find offsets and scalings that minimise the square of the errors.
+The Accelerometer and Magnetometer is calibrated using a Least Squares Gauss-Newton method to find offsets and scalings that minimise the square of the errors, see ref[3].
 
 ## References
 * [1] Accelerometer & gyro tutorial: http://www.instructables.com/id/Accelerometer-Gyro-Tutorial/
