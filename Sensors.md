@@ -5,6 +5,8 @@ The below diagram describes how the sensor and their respective axes are releate
 ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/CoordinateFrames.png)
 
 ## Sensors
+* *Note* in practice, sampling rates are a few percent slower than the nominal values.
+
 ### Accelerometer
 * Is part of the ST LSM303DLHC accelerometer-magnetometer combination sensor mounted on the STM32F3-Discovery board.
 * Is sampled at 50Hz at the time of writing, but other rates may be configured in the `LSM303DLHC_AccConfig` function.
