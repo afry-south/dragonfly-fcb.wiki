@@ -3,6 +3,8 @@
 ## Welcome 
 Welcome to the Dragonfly Flight Control Board Wiki! From now on, this is where the Dragonfly Flight Control Board source will be developed.
 
+![Dragonfly](http://s1.postimg.org/8ecsbnxbz/IMG_20150921_143126.jpg)
+
 ## Introduction
 Dragonfly is an internal competence enhancement project for ÅF employees. The goal is to combine technology fields from various fields including mechanics, electronics, physics, mathematics and software development in order to construct a quadrotor UAV system. 
 
