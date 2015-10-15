@@ -21,11 +21,10 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 
 # Multirotor UAV Theory
 
-## Modeling
+## Modeling and Control
 * Månsson C, Stenberg D, Model-based Design Development and Control of a Wind Resistant Multirotor UAV http://www.control.lth.se/documents/2014/5947.pdf
 * Bresciani T, Modelling, Identification and Control of a Quadrotor Helicopter http://www.control.lth.se/documents/2008/5823.pdf
 * Bouabdallah S, Design and Control of Quadrotors with Application to Autonomous Flying http://biblion.epfl.ch/EPFL/theses/2007/3727/EPFL_TH3727.pdf
+* Ohlsson H, Corluka H, Modellering och reglering av en oktakopter http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4352002&fileOId=4360572
 
-## State Estimation / Kalman Filtering
-
-## Control Theory
+## State Estimation
