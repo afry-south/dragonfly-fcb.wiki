@@ -9,6 +9,7 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Reference manual STM32F303xC advanced ARM®-based MCUs http://www.st.com/web/en/resource/technical/document/reference_manual/DM00043574.pdf
 * User manual STM32Cube USB device library http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00108129.pdf
 * User manual Description of STM32F3xx HAL drivers http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00122016.pdf
+* User manual Developing Applications on STM32Cube with RTOS http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105262.pdf
 
 ## Sensors
 
