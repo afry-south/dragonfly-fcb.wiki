@@ -1,7 +1,7 @@
 # Introduction
 Documents useful to the Dragonfly project are listed on this page. For ÅF employees, the documents should also be available at the internal project site on ÅF ONE. The reason for storing them there are in case the documents are removed from their original source.
 
-# Hardware Documentation
+# Manufacturer Documentation
 
 ## STM32 Documents
 * User manual STM32F3DISCOVERY http://www.st.com/st-web-ui/static/active/jp/resource/technical/document/user_manual/DM00063382.pdf
@@ -12,6 +12,9 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * User manual Developing Applications on STM32Cube with RTOS http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105262.pdf
 
 ## Sensors
+* Datasheet LSM303DLHC 3D accelerometer and 3D magnetometer http://www.st.com/web/en/resource/technical/document/datasheet/DM00027543.pdf
+* Application note Using LSM303DLH for a tilt compensated electronic compass https://www.pololu.com/file/download/LSM303DLH-compass-app-note.pdf?file_id=0J434
+* L3GD20 three-axis digital output gyroscope http://www.st.com/web/en/resource/technical/document/datasheet/DM00036465.pdf
 
 ## Other
 
