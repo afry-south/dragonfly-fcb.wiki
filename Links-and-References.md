@@ -16,8 +16,9 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Application note Using LSM303DLH for a tilt compensated electronic compass https://www.pololu.com/file/download/LSM303DLH-compass-app-note.pdf?file_id=0J434
 * L3GD20 three-axis digital output gyroscope http://www.st.com/web/en/resource/technical/document/datasheet/DM00036465.pdf
 
-## Other
+# Software
 * FreeRTOS website http://www.freertos.org/
+* NanoPB website http://koti.kapsi.fi/jpa/nanopb/
 
 # Multirotor UAV Theory
 
