@@ -15,6 +15,7 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Datasheet LSM303DLHC 3D accelerometer and 3D magnetometer http://www.st.com/web/en/resource/technical/document/datasheet/DM00027543.pdf
 * Application note Using LSM303DLH for a tilt compensated electronic compass https://www.pololu.com/file/download/LSM303DLH-compass-app-note.pdf?file_id=0J434
 * L3GD20 three-axis digital output gyroscope http://www.st.com/web/en/resource/technical/document/datasheet/DM00036465.pdf
+* I2CXL-MaxSonar® Sonar Range Finder - EZ™ Series MB1242 http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf
 
 # Software References
 * GNU ARM Eclipse http://gnuarmeclipse.github.io/
