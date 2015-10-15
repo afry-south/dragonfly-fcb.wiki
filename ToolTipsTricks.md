@@ -33,6 +33,10 @@ This is our toolchain for compiling FCB, currently we use version `4.9 2015q1`
 ## IDE
 Eclipse is being phased in, see [[Getting started]].
 
+## Python
+* We use Python 2 due to it having more libraries than Python 3.
+* Download appropriate Python 2.7.10 version from: https://www.python.org/downloads/windows/
+
 ## SciLab
 SciLab is free mathematics software, its syntax is not compatible with MatLab although there is a MatLab-to-SciLab script conversion tool
 * Introduction (PDF): http://www.scilab.org/content/download/247/1702/file/introscilab.pdf
