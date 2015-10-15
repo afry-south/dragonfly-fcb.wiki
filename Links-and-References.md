@@ -28,3 +28,4 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Ohlsson H, Corluka H, Modellering och reglering av en oktakopter http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4352002&fileOId=4360572
 
 ## State Estimation
+* Henriques B, Estimation and Control of a Quadrotor Attitude https://fenix.tecnico.ulisboa.pt/downloadFile/395142711217/Thesis.pdf
