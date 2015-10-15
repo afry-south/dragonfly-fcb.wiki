@@ -17,6 +17,7 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * L3GD20 three-axis digital output gyroscope http://www.st.com/web/en/resource/technical/document/datasheet/DM00036465.pdf
 
 # Software
+* GNU ARM Eclipse http://gnuarmeclipse.github.io/
 * FreeRTOS website http://www.freertos.org/
 * NanoPB website http://koti.kapsi.fi/jpa/nanopb/
 
