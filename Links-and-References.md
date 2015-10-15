@@ -29,6 +29,7 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Bouabdallah S, Design and Control of Quadrotors with Application to Autonomous Flying http://biblion.epfl.ch/EPFL/theses/2007/3727/EPFL_TH3727.pdf
 * Ohlsson H, Corluka H, Modellering och reglering av en oktakopter http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4352002&fileOId=4360572
 * Princeton: Lecture Slides for Aircraft Flight Dynamics (Lectures 8 and 9 used) http://www.princeton.edu/~stengel/MAE331Lectures.html
+* Lund University: Real-time Systems Course Material http://www.control.lth.se/Education/EngineeringProgram/FRTN01/course-material-2015.html
 
 ## State Estimation
 * Henriques B, Estimation and Control of a Quadrotor Attitude https://fenix.tecnico.ulisboa.pt/downloadFile/395142711217/Thesis.pdf
