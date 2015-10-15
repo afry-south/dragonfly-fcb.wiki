@@ -20,7 +20,8 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 
 
 # Multirotor UAV Modeling
-* Månsson C, Stenberg D, Model-based Design Development and Control of a Wind Resistant Multirotor UAV http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4610294&fileOId=4610295
+* Månsson C, Stenberg D, Model-based Design Development and Control of a Wind Resistant Multirotor UAV http://www.control.lth.se/documents/2014/5947.pdf
+* Bresciani T, Modelling, Identification and Control of a Quadrotor Helicopter http://www.control.lth.se/documents/2008/5823.pdf
 
 # State Estimation / Kalman Filtering
 
