@@ -29,3 +29,5 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 
 ## State Estimation
 * Henriques B, Estimation and Control of a Quadrotor Attitude https://fenix.tecnico.ulisboa.pt/downloadFile/395142711217/Thesis.pdf
+* Magnusson T, State Estimation of UAV using Extended Kalman
+Filter http://liu.diva-portal.org/smash/get/diva2:627864/FULLTEXT01.pdf
