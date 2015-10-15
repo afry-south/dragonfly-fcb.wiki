@@ -38,6 +38,7 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Magnusson T, State Estimation of UAV using Extended Kalman
 Filter http://liu.diva-portal.org/smash/get/diva2:627864/FULLTEXT01.pdf
 * A practical approach to Kalman filter and how to implement it http://blog.tkjelectronics.dk/2012/09/a-practical-approach-to-kalman-filter-and-how-to-implement-it/
+* Fundamentals of Attitude Estimation http://www.chrobotics.com/library/attitude-estimation
 
 # Other
 * Rolf Schmidt, Sphere fitting sensor calibration https://chionophilous.wordpress.com/
