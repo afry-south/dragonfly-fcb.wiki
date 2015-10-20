@@ -39,7 +39,9 @@ Eclipse is being phased in, see [[Getting started]].
  * Create a folder named `C:\Programs` on your workstation. Having an installation folder without blank spaces always helps with CLI usage.
  * Download appropriate Python 2.7.10 version from: https://www.python.org/downloads/windows/
  * Install IDE: google Python IDLE & install unless included with above install.
-* It is possible to use Eclipse as a python IDE with for instance the `PyDev`plugin. See further suggestions: http://pythoncentral.io/the-best-python-ides-you-can-use-for-development
+* It is possible to use Eclipse as a python IDE with for instance the `PyDev`plugin. 
+ * How to install & configure PyDev: https://www.youtube.com/watch?v=fAa80SpQJHo
+ * See further suggestions: http://pythoncentral.io/the-best-python-ides-you-can-use-for-development
 
 
 ## SciLab
