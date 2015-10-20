@@ -35,7 +35,12 @@ Eclipse is being phased in, see [[Getting started]].
 
 ## Python
 * We use Python 2 due to it having more libraries than Python 3.
-* Download appropriate Python 2.7.10 version from: https://www.python.org/downloads/windows/
+* Installation on Win7 PC:
+ * Create a folder named `C:\Programs` on your workstation. Having an installation folder without blank spaces always helps with CLI usage.
+ * Download appropriate Python 2.7.10 version from: https://www.python.org/downloads/windows/
+ * Install IDE: google Python IDLE & install unless included with above install.
+* It is possible to use Eclipse as a python IDE with for instance the `PyDev`plugin. See further suggestions: http://pythoncentral.io/the-best-python-ides-you-can-use-for-development
+
 
 ## SciLab
 SciLab is free mathematics software, its syntax is not compatible with MatLab although there is a MatLab-to-SciLab script conversion tool
