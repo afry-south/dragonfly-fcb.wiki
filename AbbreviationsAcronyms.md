@@ -43,3 +43,4 @@ SPI | Serial Peripheral Interface
 SWD | Serial Wire Debug
 SYSCLK | System Clock
 VCP | Virtual Com Port
+WIP | Work in progress
