@@ -26,6 +26,7 @@ This is where Daniel keeps his FCB notes.
 * mp3-player and speaker to give audio feedback to user?
 * Voice recognition. Command the UAV with voice commands.
 * GSM/3G/4G modem on UAV? IoT!
+* Flying 4G-WiFi router?!
 
 # Control theory methods
 ### State estimation
