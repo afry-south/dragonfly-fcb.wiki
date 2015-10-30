@@ -3,6 +3,10 @@ The tools we use in alphabetic order.
 ## Drawing tools
 * [Draw IO](https://www.draw.io/) - this will make Dia obsolete!
 
+## Eclipse
+ * In `Project Explorer`, there's a button with two arrows, its tooltip says `Link with Editor`. When enabled, the file in your editor is then marked in the `Project Explorer`.
+ * Check out http://www.eclipseonetips.com/tips-archive/
+
 ## floating point conversion
  * See [this link](http://www.h-schmidt.net/FloatConverter/IEEE754.html) for binary representations of IEEE 754 floating point (which is used in Cortex M4 FPU)
 
@@ -18,13 +22,6 @@ We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tu
  * `remote_branch_name` should be `master` if you are starting FCB development.
 
 
-## Eclipse
- * In `Project Explorer`, there's a button with two arrows, its tooltip says `Link with Editor`. When enabled, the file in your editor is then marked in the `Project Explorer`.
- * Check out http://www.eclipseonetips.com/tips-archive/
-
-#### Usage nuisances of CoIDE
- * Do not move files from one directory to another using the project explorer. Doing so will ruin the `#include` for an unkown reason.
-  * Instead, use a git tool (cmd line or other) to move the file. Then open the project in Eclipse again.
 
 ## GNU Tools ARM Embedded
 This is our toolchain for compiling FCB, currently we use version `4.9 2015q1`
