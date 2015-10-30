@@ -16,11 +16,15 @@ We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tu
 *  `git update-index --chmod=-x FILENAME` remove executable permissions (they show up in cygwin).
 
 ### git workflow
+* The FCB team uses different approaches:
+ * There is also `git` integration available for Eclipse
+ * `git` may be used from the command line in `cygwin`
+ * There are also tools like [GitHub for Windows)[https://desktop.github.com/] and [SourceTree](https://www.atlassian.com/software/sourcetree/overview)
 * `git config user.email "someone@somewhere.com"` set email address BEFORE committing
 * Clone repo: `git clone https://github.com/afconsult-south/dragonfly-fcb.git your-repo-name`
 * `git checkout -b new_local_branch_name remotes/origin/anyremote_branch_name` create a new branch to track a remote branch. 
  * `remote_branch_name` should be `master` if you are starting FCB development.
-
+ 
 
 
 ## GNU Tools ARM Embedded
