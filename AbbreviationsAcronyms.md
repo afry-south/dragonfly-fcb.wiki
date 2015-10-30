@@ -16,6 +16,7 @@ ETM | Embedded Trace Macrocell
 EXTI | External Interrupt
 FCB | Flight Control Board
 FMS | Flight Management System - the system running on the Olinuxino card
+FOSS | [Free and Open Source Software](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 FPU | [Floating Point Unit circuit in the ARM Cortex M4](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0553a/BABGHFIB.html)
 GPIO | General-purpose Input/Output
 HAL | Hardware Abstraction Layer
