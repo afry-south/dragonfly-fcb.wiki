@@ -22,9 +22,12 @@ We use `git`. Look [here](https://www.atlassian.com/git/tutorials) for a good tu
  * There are also tools like [GitHub for Windows](https://desktop.github.com/) and [SourceTree](https://www.atlassian.com/software/sourcetree/overview)
 * `git config user.email "someone@somewhere.com"` set email address BEFORE committing
 * Clone repo: `git clone https://github.com/afconsult-south/dragonfly-fcb.git your-repo-name`
-* `git checkout -b new_local_branch_name remotes/origin/anyremote_branch_name` create a new branch to track a remote branch. 
- * `remote_branch_name` should be `master` if you are starting FCB development.
- 
+* Development:
+ * `git checkout -b issueNNN_this_issue_is_about remotes/origin/any_remote_branch_name` create a new branch to track a remote branch. `any_remote_branch_name` should be `master` if you are starting FCB development.
+ * commit changes to this branch. 
+ * Periodically rebase or merge from master branch to pull in the latest `master` changes.
+ * When done: make sure local branch is up to date with remote `master` then push this branch to remote `master` branch. 
+ * Alternatively, push the local branch to a remote similarly named `issueNN_this_issue_is_about` to collaborate with other team members or to back up changes.
 
 
 ## GNU Tools ARM Embedded
