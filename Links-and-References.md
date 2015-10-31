@@ -32,7 +32,9 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Ohlsson H, Corluka H, Modellering och reglering av en oktakopter http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=4352002&fileOId=4360572
 * Princeton: Lecture Slides for Aircraft Flight Dynamics (Lectures 8 and 9 used) http://www.princeton.edu/~stengel/MAE331Lectures.html
 * Lund University: Real-time Systems Course Material http://www.control.lth.se/Education/EngineeringProgram/FRTN01/course-material-2015.html
-* Uddacity: [Euler Angles - Interactive 3D Graphics](https://www.youtube.com/watch?v=q0jgqeS_ACM) - short video visualising Euler angles in 3D graphics.
+* Euler Angles:
+ * Udacity: [Euler Angles - Interactive 3D Graphics](https://www.youtube.com/watch?v=q0jgqeS_ACM) - short video visualising Euler angles in 3D graphics.
+ * [Euler Angle rotation sequence 3D video](https://www.youtube.com/watch?v=tmtGEHTBSdQ)
 
 ## State Estimation
 * Henriques B, Estimation and Control of a Quadrotor Attitude https://fenix.tecnico.ulisboa.pt/downloadFile/395142711217/Thesis.pdf
