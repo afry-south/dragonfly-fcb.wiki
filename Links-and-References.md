@@ -35,6 +35,7 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 * Euler Angles:
  * Udacity: [Euler Angles - Interactive 3D Graphics](https://www.youtube.com/watch?v=q0jgqeS_ACM) - short video visualising Euler angles in 3D graphics.
  * [Euler Angle rotation sequence 3D video](https://www.youtube.com/watch?v=tmtGEHTBSdQ)
+ * [Euler Angles Gimbal Lock video](https://www.youtube.com/watch?v=zc8b2Jo7mno)
 
 ## State Estimation
 * Henriques B, Estimation and Control of a Quadrotor Attitude https://fenix.tecnico.ulisboa.pt/downloadFile/395142711217/Thesis.pdf
