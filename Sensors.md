@@ -19,6 +19,7 @@ The below diagram describes how the sensor and their respective axes are releate
 * Is sampled at 50Hz at the time of writing, but other rates may be configured in the `LSM303DLHC_AccConfig` function.
 * The sensor measures _milli g_, but using SI means accelerometer data is converted into _m/s^2_.
 * It is calibrated using a Gauss-Newton Least-Squares fit.
+* Accelerometer axes orientations were arrived at by monitoring values over the USB-COM port and swinging the STM32F3 card in an arc (a circular trajectory) and observing positive/negative values, while making sure that one axis was pointing towards the center of the circle. This would then give the centripetal force as the acceleration.
 
 #### Magnetometer
 * The Magnetometer has been calibrated to earth's magnetic field according to the US [National Oceanic and Atmospheric Administration](http://www.ngdc.noaa.gov/geomag-web/)'s data for Malmo.
