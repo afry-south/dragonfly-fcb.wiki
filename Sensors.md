@@ -9,7 +9,7 @@ The below diagram describes how the sensor and their respective axes are releate
 
 ### Accelero/magneto meter LSM303DLHC
 * The ST LSM303DLHC accelerometer-magnetometer combination sensor mounted on the STM32F3-Discovery board. It connects with the MCU via I2C bus nr 1.
- * [See this page on StackOverflow](http://stackoverflow.com/questions/19161872/meaning-of-lsb-unit-and-unit-lsb), *In particular:* "There are several things on this MEMS you have to know, but which are not mentioned in the datasheet:
+* [See this page on StackOverflow](http://stackoverflow.com/questions/19161872/meaning-of-lsb-unit-and-unit-lsb), *In particular:* "There are several things on this MEMS you have to know, but which are not mentioned in the datasheet:
  * The accelerometer's output register is just 12 bits and not 16 bits, so you need to right-shift the value by 4 and multiply it with 0,001 G. Furthermore it's little-endian.
  * The magnetometer's output register is 16 bits, but big-endian. Furthermore the vector order is (X|Z|Y) not (X|Y|Z). To calculate the correct value you need to devide X and Y by 980 gauss⁻¹, while it's 1100 gauss⁻¹ for Z.
  * The temperature sensor works, but it's not calibrated. So you can use it to measure temperature change, but no absolute temperatures. It's also just 12 bits, but big-endian and you have to devide the output by 8 C⁻¹. "
