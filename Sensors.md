@@ -31,8 +31,13 @@ The below diagram describes how the sensor and their respective axes are releate
 * The gyroscope is the L3GD20 sensor mounted on the STM32F3-Discovery board.
 * It is sampled at 94.5Hz according to the oscilloscope, the nominal value is 96Hz. Other values may be configured in the `BSP_GYRO_Init` function.
 
+### Barometer/Altimeter
+This barometer will serve as the altimeter, the hardware is the Bosch BMP180. Its [datasheet](http://cdn.sparkfun.com/datasheets/Sensors/Pressure/BMP180.pdf) has been added to ONE.afconsult.com in case the link goes down.
+* The sensor communication is intended to communicate over I2C bus 2.
+
 ### Proximity sensor
-This is a sonar model [MaxSonar BM1242 ](http://www.maxbotix.com/Ultrasonic_Sensors/I2C_Sensors.htm) by MaxBotix. A copy of its [datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf) has been added to ONE.
+This is a sonar model [MaxSonar BM1242 ](http://www.maxbotix.com/Ultrasonic_Sensors/I2C_Sensors.htm) by MaxBotix. A copy of its [datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf) has been added to ONE.afconsult.com in case the link goes down.
+* The sensor communication is intended to communicate over I2C bus 2.
 
 ## Calibration
 The Accelerometer and Magnetometer is calibrated using a Least Squares Gauss-Newton method to find offsets and scalings that minimise the square of the errors, see ref[3] for implementation, theoretical background and its applicability to our sensors.
