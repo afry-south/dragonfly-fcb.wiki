@@ -48,4 +48,4 @@ The Accelerometer and Magnetometer is calibrated using a Least Squares Gauss-New
 * [3] Rolfe Schmidt's implementation of the Gauss-Newton method (with theory): https://chionophilous.wordpress.com/2012/09/01/implementing-the-gauss-newton-algorithm-for-sphere-fitting-1-of-3/
 * [4] [en.Wikipedia: Gauss–Newton algorithm](https://en.wikipedia.org/wiki/Gauss%E2%80%93Newton_algorithm)
 * [5] MaxBotix [MaxSonar BM1242 datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf has been added to ONE
-* [5] Dragonfly [list of issues for sensors](https://github.com/afconsult-south/dragonfly-fcb/labels/sensors)
+* [6] Dragonfly [list of issues for sensors](https://github.com/afconsult-south/dragonfly-fcb/labels/sensors)
