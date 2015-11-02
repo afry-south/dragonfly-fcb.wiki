@@ -19,9 +19,9 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
  * PB.06 I2C1_SCL (LSM303 Accelerometer/Magnetometer)
  * PB.07 I2C1_SDA (LSM303 Accelerometer/Magnetometer)
  * PB.12 SPI2_NSS (SPI-2_NNN: communication with FMS)
- * PB.13 SPI2_SCK -""-
- * PB.14 SPI2_MISO -""-
- * PB.15 SPI2_MOSI -""-
+ * PB.13 SPI2_SCK ditto
+ * PB.14 SPI2_MISO ditto
+ * PB.15 SPI2_MOSI ditto
 
 ### PORT C
  * PC.14 OSC32_IN
