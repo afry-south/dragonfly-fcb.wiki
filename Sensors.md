@@ -35,6 +35,8 @@ The below diagram describes how the sensor and their respective axes are releate
 ### Barometer/Altimeter
 This barometer will serve as the altimeter, the hardware is the Bosch BMP180. Its [datasheet](http://cdn.sparkfun.com/datasheets/Sensors/Pressure/BMP180.pdf) has been added to ONE.afconsult.com in case the link goes down.
 * The altimeter is intended to communicate over I2C bus 2.
+* It supports bus speed up to 3.4 Mbit/s but our STM32F3 board only supports up to 1 Mbit/s.
+* For power, it wants DC voltage in the range 1.62 -  3.6V
 
 ### Proximity sensor
 This is a sonar model [MaxSonar BM1242 ](http://www.maxbotix.com/Ultrasonic_Sensors/I2C_Sensors.htm) by MaxBotix. A copy of its [datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf) has been added to ONE.afconsult.com in case the link goes down.
