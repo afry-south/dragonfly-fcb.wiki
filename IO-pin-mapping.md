@@ -5,8 +5,8 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
  * PA.05 SPI1_SCK (L3GD20 Gyroscope)
  * PA.06 SPI1_MISO (L3GD20 Gyroscope)
  * PA.07 SPI1_MOSI (L3GD20 Gyroscope)
- * PA.09 I2C2 SCL
- * PA.10 I2C2 SDA
+ * PA.09 I2C2 SCL (BMP180 barometer comms)
+ * PA.10 I2C2 SDA (BMP180 barometer comms)
  * PA.11 USBDM
  * PA.12 USBDP
  * PA.13 SWDAT
