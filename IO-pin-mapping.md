@@ -36,9 +36,9 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 ### PORT E
  * PE.00 L3GD20 INT1 (Interrupt 1)
  * PE.01 L3GD20 DRDY/INT2 (Data ready/interrupt 2)
- * PE.02 LSM303 DRDY (Data ready)
+ * PE.02 LSM303DLHC DRDY (Magnetometer data ready)
  * PE.03 L3GD20 CS_I2C/SPI (Chip select I2C/SPI)
- * PE.04 LSM303 INT1 (Interrupt 1)
+ * PE.04 LSM303DLHC INT1 (Accelerometer DRDY)
  * PE.05 LSM303 INT2 (Interrupt 2)
  * PE.08 LD4 (BLUE LED)
  * PE.09 LD3 (RED LED)
