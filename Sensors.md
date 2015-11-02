@@ -32,7 +32,7 @@ The below diagram describes how the sensor and their respective axes are releate
 * It is sampled at 94.5Hz according to the oscilloscope, the nominal value is 96Hz. Other values may be configured in the `BSP_GYRO_Init` function.
 
 ### Proximity sensor
-This is a sonar model [MaxSonar BM1242 ](http://www.maxbotix.com/Ultrasonic_Sensors/I2C_Sensors.htm) by MaxBotix. A copy of its [datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf has been added to ONE).
+This is a sonar model [MaxSonar BM1242 ](http://www.maxbotix.com/Ultrasonic_Sensors/I2C_Sensors.htm) by MaxBotix. A copy of its [datasheet](http://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf) has been added to ONE.
 
 ## Calibration
 The Accelerometer and Magnetometer is calibrated using a Least Squares Gauss-Newton method to find offsets and scalings that minimise the square of the errors, see ref[3] for implementation, theoretical background and its applicability to our sensors.
