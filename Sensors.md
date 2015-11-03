@@ -8,6 +8,8 @@ The below diagram describes how the sensor and their respective axes are releate
 ## Sensors
 * **Note** in practice, sampling rates are a few percent slower than the nominal values when measured on the DRDY pins with the oscilloscope.
 
+![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/FcbSensorHWConfiguration.png
+
 ### Accelero/magneto meter LSM303DLHC
 * The ST LSM303DLHC accelerometer-magnetometer combination sensor mounted on the STM32F3-Discovery board. It connects with the MCU via I2C bus nr 1.
 * [See this page on StackOverflow](http://stackoverflow.com/questions/19161872/meaning-of-lsb-unit-and-unit-lsb), *In particular:* "There are several things on this MEMS you have to know, but which are not mentioned in the datasheet:
