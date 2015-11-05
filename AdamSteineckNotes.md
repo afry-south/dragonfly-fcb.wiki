@@ -1,14 +1,7 @@
 This is where I keep notes about DragonFly development.
 
 ## To Do
-* Select the "navigation" camera perhaps from this one: https://pixhawk.org/modules/px4flow
- * Find out whether our STM32F3 accelerometer sensor is accurate enough to actually use for speed estimates.
-* Magnetometer & accelerometer LSM303DLHC
- * an example: https://my.st.com/public/STe2ecommunities/mcu/Lists/STM32Discovery/Attachments/10198/main.c
- * See this [AN3192 application note for the magnetometer](https://www.pololu.com/file/0J434/LSM303DLH-compass-app-note.pdf)
-
-## Theory
-* A Kalman filter provides an estimated state from measurements, in cases where the state is not directly observable.
+* Move the state estimation code from the `FLIGHT_CTRL` thread to the `tFcbSensors` thread.
 
 ## Hardware
 ### Interrupts
