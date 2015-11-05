@@ -33,6 +33,7 @@ The below diagram describes how the sensor and their respective axes are releate
 ### Gyroscope
 * The gyroscope is the L3GD20 sensor mounted on the STM32F3-Discovery board.
 * It is sampled at 94.5Hz according to the oscilloscope, the nominal value is 96Hz. Other values may be configured in the `BSP_GYRO_Init` function.
+* The full scale reading is set to 500 dps, because 250 dps is a rather slow roll and a wind gust could easily create this roll rate.
 
 ### Barometer/Altimeter
 This barometer will serve as the altimeter, the hardware is the Bosch BMP180. Its [datasheet](http://cdn.sparkfun.com/datasheets/Sensors/Pressure/BMP180.pdf) has been added to ONE.afconsult.com in case the link goes down.
