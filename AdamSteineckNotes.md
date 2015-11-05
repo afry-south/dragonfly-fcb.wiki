@@ -14,15 +14,8 @@ This is where I keep notes about DragonFly development.
 ### Interrupts
  * [Powerpoint presentation about interrupts in Cortex M4](http://homepage.cem.itesm.mx/carbajal/Microcontrollers/SLIDES/Interrupts.pdf)
 
-### L3GD20 Gyroscope
-* We set the full scale setting to 500 dps, because 250 dps is a rather slow roll and a wind gust could easily create this roll rate.
-* Although the gyroscope circuit supports both I2C and SPI communications, the `stm32f3_discovery.c` file appears to initiate SPI communication only.
-* The sensitivity is set in DPS (degrees per second) - convert into radians??
-
 ## Tools, Tips & Tricks
-* [floating point converter](http://www.h-schmidt.net/FloatConverter/IEEE754.html)
-
-Look [here](ToolTipsTricks).
+Look [here](ToolTipsTricks) for the wiki page
 
 ## To Read
 * http://biorobotics.ri.cmu.edu/papers/sbp_papers/integrated3/kleeman_kalman_basics.pdf
