@@ -1,8 +1,9 @@
 This is where I keep notes about DragonFly development.
 
 ## To Do
-* Issue #119 Move the state estimation code from the `FLIGHT_CTRL` thread to the `tFcbSensors` thread.
-* Issue #119 test pitch & roll estimation with the tipping jig.
+* Issue 119 Move the state estimation code from the `FLIGHT_CTRL` thread to the `tFcbSensors` thread.
+* Issue 119 test pitch & roll estimation with the tipping jig.
+* Implement I2C bus for altimeter and sonar.
 
 
 ## Hardware
