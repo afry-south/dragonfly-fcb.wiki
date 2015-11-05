@@ -3,6 +3,7 @@ This is where I keep notes about DragonFly development.
 ## To Do
 * Issue 119 Move the state estimation code from the `FLIGHT_CTRL` thread to the `tFcbSensors` thread.
  * move mutexes from protecting sensor values to protecting the states.
+ * update threads diagram in .tex document (wiki?)
 * Issue 119 test pitch & roll estimation with the tipping jig.
 * Power & I2C comms bus for altimeter and 
  * ditto for sonar sonar (same bus)
