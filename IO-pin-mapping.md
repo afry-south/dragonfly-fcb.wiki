@@ -42,6 +42,8 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PC.15 | int | OSC32_OUT |
 
 ### PORT D
+| port  | Int/Ext |  Description |
+|-------|---------|--------------| 
 | PD.03 | ext | TIM2_CH1 (Receiver PWM input) |
 | PD.04 | ext | TIM2_CH2 (Receiver PWM input) |
 | PD.06 | ext | TIM2_CH4 (Receiver PWM input) |
