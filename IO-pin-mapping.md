@@ -3,19 +3,22 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 ### PORT A
 | port  | Int/Ext |  Description |
 |-------|---------|--------------| 
-| PA.00 |         | USER pushbutton |
-| PA.05 |         |SPI1_SCK (L3GD20 Gyroscope) |
-
- * PA.04 SPI1_NSS (L3GD20 Gyroscope)
- * PA.06 SPI1_MISO (L3GD20 Gyroscope)
- * PA.07 SPI1_MOSI (L3GD20 Gyroscope)
- * PA.09 I2C2 SCL (BMP180 barometer comms)
- * PA.10 I2C2 SDA (BMP180 barometer comms)
- * PA.11 USBDM
- * PA.12 USBDP
- * PA.13 SWDAT
- * PA.14 SWCLK
-
+| PA.00 | int     | USER pushbutton |
+| PA.01 | ext     | general IO |
+| PA.02 | ext     | general IO |
+| PA.03 | ext     | general IO |
+| PA.04 | int     | SPI1_NSS (L3GD20 Gyroscope) |
+| PA.05 | int     | SPI1_SCK (L3GD20 Gyroscope) |
+| PA.06 | int     | SPI1_MISO (L3GD20 Gyroscope) |
+| PA.07 | int     |SPI1_MOSI (L3GD20 Gyroscope) |
+| PA.09 | ext     |I2C2 SCL (BMP180 barometer comms) |
+| PA.10 | ext     |I2C2 SDA (BMP180 barometer comms) |
+| PA.11 | int     | USBDM |
+| PA.12 | int     | USBDP |
+| PA.13 | int     | SWDAT |
+| PA.14 | int     | SWCLK |
+| PA.15 | ext | SPI3_NSS |
+| *B*   |     |   |
 ### PORT B
  * PB.03 TRACESWO
  * PB.04 TIM3_CH1 (Receiver PWM input)
