@@ -42,9 +42,7 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PC.15 | int | OSC32_OUT |
 
 ### PORT D
-| port  | Int/Ext |  Description |
-|-------|---------|--------------| 
-| PD.03 | ext | TIM2_CH1 (Receiver PWM input) |
+`| PD.03 | ext | TIM2_CH1 (Receiver PWM input) |
 | PD.04 | ext | TIM2_CH2 (Receiver PWM input) |
 | PD.06 | ext | TIM2_CH4 (Receiver PWM input) |
 | PD.07 | ext | TIM2_CH3 (Receiver PWM input) |
@@ -56,17 +54,19 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PD.15 | ext | TIM4_CH4 (ESC/Motor PWM output) |
 
 ### PORT E
- * PE.00 L3GD20 INT1 (Interrupt 1)
- * PE.01 L3GD20 DRDY/INT2 (Data ready/interrupt 2)
- * PE.02 LSM303DLHC DRDY (Magnetometer data ready)
- * PE.03 L3GD20 CS_I2C/SPI (Chip select I2C/SPI)
- * PE.04 LSM303DLHC INT1 (Accelerometer DRDY)
- * PE.05 LSM303DLHC INT2 (Interrupt 2)
- * PE.08 LD4 (BLUE LED)
- * PE.09 LD3 (RED LED)
- * PE.10 LD5 (ORANGE LED)
- * PE.11 LD7 (GREEN LED)
- * PE.12 LD9 (BLUE LED)
- * PE.13 LD10 (RED LED)
- * PE.14 LD8 (ORANGE LED)
- * PE.15 LD6 (GREEN LED)
+| port  | Int/Ext |  Description |
+|-------|---------|--------------| 
+| PE.00  | int |  L3GD20 INT1 (Interrupt 1) |
+| PE.01  | int | L3GD20 DRDY/INT2 (Data ready/interrupt 2) |
+| PE.02  | int | LSM303DLHC DRDY (Magnetometer data ready) |
+| PE.03  | int | L3GD20 CS_I2C/SPI (Chip select I2C/SPI) |
+| PE.04  | int | LSM303DLHC INT1 (Accelerometer DRDY) |
+| PE.05  | int | LSM303DLHC INT2 (Interrupt 2) |
+| PE.08  | int | LD4 (BLUE LED) |
+| PE.09  | int | LD3 (RED LED) |
+| PE.10  | int | LD5 (ORANGE LED) |
+| PE.11  | int | LD7 (GREEN LED) |
+| PE.12  | int | LD9 (BLUE LED) |
+| PE.13  | int | LD10 (RED LED) |
+| PE.14  | int | LD8 (ORANGE LED) |
+| PE.15  | int | LD6 (GREEN LED) |
