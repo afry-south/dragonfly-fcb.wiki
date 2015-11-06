@@ -18,17 +18,19 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PA.13 | int     | SWDAT |
 | PA.14 | int     | SWCLK |
 | PA.15 | ext | SPI3_NSS |
-| *B*   |     |   |
+
 ### PORT B
- * PB.03 TRACESWO
- * PB.04 TIM3_CH1 (Receiver PWM input)
- * PB.05 TIM3_CH2 (Receiver PWM input)
- * PB.06 I2C1_SCL (LSM303 Accelerometer/Magnetometer)
- * PB.07 I2C1_SDA (LSM303 Accelerometer/Magnetometer)
- * PB.12 SPI2_NSS (SPI-2_NNN: communication with FMS)
- * PB.13 SPI2_SCK ditto
- * PB.14 SPI2_MISO ditto
- * PB.15 SPI2_MOSI ditto
+| port  | Int/Ext |  Description |
+|-------|---------|--------------| 
+| PB.03 | int     | TRACESWO |
+| PB.04 | int     | TIM3_CH1 (Receiver PWM input) |
+| PB.05 | int     | TIM3_CH2 (Receiver PWM input) |
+| PB.06 | int     |   I2C1_SCL (LSM303 Accelerometer/Magnetometer) |
+| PB.07 | int     | I2C1_SDA (LSM303 Accelerometer/Magnetometer) |
+| PB.12 | ext     | SPI2_NSS (SPI-2_NNN: communication with FMS) |
+| PB.13 | ext     | SPI2_SCK ditto |
+| PB.14 | ext     | SPI2_MISO ditto |
+| PB.15 | ext     | SPI2_MOSI ditto |
 
 ### PORT C
  * PC.14 OSC32_IN
