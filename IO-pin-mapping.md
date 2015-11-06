@@ -48,7 +48,7 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PD.04 | ext | TIM2_CH2 (Receiver PWM input) |
 | PD.06 | ext | TIM2_CH4 (Receiver PWM input) |
 | PD.07 | ext | TIM2_CH3 (Receiver PWM input) |
- | PD.09|  int | Accelerometer value reading duration measurable when `FCB_ACCMAG_DEBUG` is defined in `fcb_accelerometer_magnetometer.h` |
+| PD.09|  int | Accelerometer value reading duration measurable when `FCB_ACCMAG_DEBUG` is defined in fcb_accelerometer_magnetometer.h` |
 | PD.11 | int | Ditto for accelerometer (same define)  |
 | PD.12 | ext | TIM4_CH1 (ESC/Motor PWM output) |
 | PD.13 | ext | TIM4_CH2 (ESC/Motor PWM output) |
