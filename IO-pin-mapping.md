@@ -33,8 +33,13 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PB.15 | ext     | SPI2_MOSI ditto |
 
 ### PORT C
- * PC.14 OSC32_IN
- * PC.15 OSC32_OUT
+| port  | Int/Ext |  Description |
+|-------|---------|--------------| 
+| PC.10 | ext | SPI3_SCK  |
+| PC.11 | ext | SPI3_MISO |
+| PC.12 | ext | SPI3_MOSI |
+| PC.14 | int | OSC32_IN |
+| PC.15 | int |  OSC32_OUT |
 
 ### PORT D
  * PD.03 TIM2_CH1 (Receiver PWM input)
