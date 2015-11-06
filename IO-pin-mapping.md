@@ -72,3 +72,8 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PE.13  | int | LD10 (RED LED) |
 | PE.14  | int | LD8 (ORANGE LED) |
 | PE.15  | int | LD6 (GREEN LED) |
+
+### PORT F
+| port  | Int/Ext |  Description |
+|-------|---------|--------------| 
+|PF.04  |  ext    | COMP1_OUT    |
