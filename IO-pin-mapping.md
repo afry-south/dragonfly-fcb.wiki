@@ -28,8 +28,8 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PB.03 | int     | TRACESWO |
 | PB.04 | int     | TIM3_CH1 (Receiver PWM input) |
 | PB.05 | int     | TIM3_CH2 (Receiver PWM input) |
-| PB.06 | int     |   I2C1_SCL (LSM303 Accelerometer/Magnetometer) |
-| PB.07 | int     | I2C1_SDA (LSM303 Accelerometer/Magnetometer) |
+| PB.06 | ext     |   I2C1_SCL (LSM303 Accelerometer/Magnetometer) |
+| PB.07 | ext     | I2C1_SDA (LSM303 Accelerometer/Magnetometer) |
 | PB.12 | ext     | SPI2_NSS (SPI-2_NNN: communication with FMS) |
 | PB.13 | ext     | SPI2_SCK ditto |
 | PB.14 | ext     | SPI2_MISO ditto |
