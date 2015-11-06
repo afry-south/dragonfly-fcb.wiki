@@ -1,10 +1,16 @@
 # Control Design
 ![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/ControlDiagram.png)
 
-Information on PID control and discretization can be found here: http://www.control.lth.se/Education/EngineeringProgram/FRTN01/course-material-2015.html
+Both classical and parallell PID controller forms have been discretized (using Euler backward-difference) and implemented with:
+* Set-point weighting for P and D parts
+* Internal actuator model with saturation levels
+* Back-calculation anti-windup scheme
+* Gain-limiting of D part
+
+http://www.control.lth.se/Education/EngineeringProgram/FRTN01/course-material-2015.html
 
 # Kalman State Estimation
-* http://www.linushelgesson.se/2012/04/pitch-and-roll-estimating-kalman-filter-for-stabilizing-quadrocopters/
+Using model where gyroscope measurements acts as system input in prediction part of filter. Angle approximation made from accelerometer is used for correction part of filter.
 
 # Motor Control
 The control algotihms outputs are considered in terms of forces and moments around the quadrotor CoG. Using datasheet information from the motor and propeller provider, the following maps between thrust force and motor signal values  x=[0, 65535] has been performed. Similar mapping has also been done for the rotor drag torque based on aerodynamic theory equations. These mapping could be further improved if a lab setup was done where we could measure rotor thrust force, torque, rpm and motor signal value.
