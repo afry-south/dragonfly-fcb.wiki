@@ -39,19 +39,21 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | PC.11 | ext | SPI3_MISO |
 | PC.12 | ext | SPI3_MOSI |
 | PC.14 | int | OSC32_IN |
-| PC.15 | int |  OSC32_OUT |
+| PC.15 | int | OSC32_OUT |
 
 ### PORT D
- * PD.03 TIM2_CH1 (Receiver PWM input)
- * PD.04 TIM2_CH2 (Receiver PWM input)
- * PD.06 TIM2_CH4 (Receiver PWM input)
- * PD.07 TIM2_CH3 (Receiver PWM input)
- * PD.09 Accelerometer value reading duration measurable when `FCB_ACCMAG_DEBUG` is defined in `fcb_accelerometer_magnetometer.h`
- * PD.11 Ditto for accelerometer (same define) 
- * PD.12 TIM4_CH1 (ESC/Motor PWM output)
- * PD.13 TIM4_CH2 (ESC/Motor PWM output)
- * PD.14 TIM4_CH3 (ESC/Motor PWM output)
- * PD.15 TIM4_CH4 (ESC/Motor PWM output)
+| port  | Int/Ext |  Description |
+|-------|---------|--------------| 
+| PD.03 | ext | TIM2_CH1 (Receiver PWM input) |
+| PD.04 | ext | TIM2_CH2 (Receiver PWM input) |
+| PD.06 | ext | TIM2_CH4 (Receiver PWM input) |
+| PD.07 | ext | TIM2_CH3 (Receiver PWM input) |
+ | PD.09|  int | Accelerometer value reading duration measurable when `FCB_ACCMAG_DEBUG` is defined in `fcb_accelerometer_magnetometer.h` |
+| PD.11 | int | Ditto for accelerometer (same define)  |
+| PD.12 | ext | TIM4_CH1 (ESC/Motor PWM output) |
+| PD.13 | ext | TIM4_CH2 (ESC/Motor PWM output) |
+| PD.14 | ext | TIM4_CH3 (ESC/Motor PWM output) |
+| PD.15 | ext | TIM4_CH4 (ESC/Motor PWM output) |
 
 ### PORT E
  * PE.00 L3GD20 INT1 (Interrupt 1)
