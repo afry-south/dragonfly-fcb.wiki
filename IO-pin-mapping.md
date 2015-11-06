@@ -1,7 +1,7 @@
 This page lists the used MCU I/O pins STM32F303VC and their respective function. This is done so that future development does not pins that are already in use by other functionality. Also see Table 6 in ST document UM1570 User Manual for STM32F3 Discovery, Doc ID 023594 Rev 3.
 
-* *int = internal* means that the GPIO pin function is used by software but that the pin doesn't need an external connection because it's already wired on the STM32F3 board to something.
-* **ext = external ** means that the GPIO pin function is wired to an external unit.
+* **int = internal** means that the GPIO pin function is used by software but that the pin doesn't need an external connection because it's already wired on the STM32F3 board to something.
+* **ext = external** means that the GPIO pin function is wired to an external unit.
 
 ### PORT A
 | port  | Int/Ext |  Description |
