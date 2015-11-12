@@ -47,11 +47,11 @@ _TODO_ Write about Euler angles, Direction Cosine Matrix, quaternions etc etc.
 
 ### Roll moments
 * **Roll moment actuation:** The motors produce a roll moment (around the x axis) by distributing their individual thrust around the x axis. This depends on the motors' respective thrust force and their distance from the x axis.
-* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a temporary moment.
+* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a temporary moment due to conservation of angular momentum.
 
 ### Pitch moments
 * **Pitch moment actuation:** The motors produce a pitch moment (around the y axis) by distributing their individual thrust around the y axis. This depends on the motors' respective thrust force and their distance from the y axis.
-* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a temporary moment.
+* **Propeller gyro effect:** When rotating around the y axis, propeller gyro effect creates a temporary moment due to conservation of angular momentum.
 
 ### Yaw moments
 * **Yaw moment actuation:** The motors produce a yaw moment (around the z axis) by distributing their individual thrust around the z axis. Depending on the motor rotation direction (clockwise or counter-clockwise), a yaw moment is produced in the opposite direction of the motor rotation direction. This effect is reliant on the rotor drag force as it rotates in the air around the motor axis.
