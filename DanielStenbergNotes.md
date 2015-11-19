@@ -27,6 +27,7 @@ This is where Daniel keeps his FCB notes.
 * Voice recognition. Command the UAV with voice commands.
 * GSM/3G/4G modem on UAV? IoT!
 * Flying 4G-WiFi router?!
+* Get the augmented reality up and running (API Dragonfly<->Unity graphic)
 
 # Control theory methods
 ### State estimation
