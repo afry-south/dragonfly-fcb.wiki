@@ -5,6 +5,8 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 
 ![IO extension pinout ](https://raw.githubusercontent.com/afconsult-south/dragonfly-fcb/master/doc-latex/images/Pin_out.PNG)
 
+![STM32F3Discovery pinout ](http://www.element14.com/community/servlet/JiveServlet/showImage/102-55746-1-180544/STM32F3DISCOVERY+blk.png)
+
 ### PORT A
 | port  | Int/Ext |  Description |
 |-------|---------|--------------| 
