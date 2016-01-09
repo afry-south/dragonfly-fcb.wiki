@@ -7,9 +7,9 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | port  | Int/Ext |  Description |
 |-------|---------|--------------| 
 | PA.00 | int     | USER pushbutton |
-| PA.01 | ext     | general IO |
-| PA.02 | ext     | general IO |
-| PA.03 | ext     | general IO |
+| PA.01 | ext     | General IO |
+| PA.02 | ext     | USART2_TX |
+| PA.03 | ext     | USART2_RX |
 | PA.04 | int     | SPI1_NSS (L3GD20 Gyroscope) |
 | PA.05 | int     | SPI1_SCK (L3GD20 Gyroscope) |
 | PA.06 | int     | SPI1_MISO (L3GD20 Gyroscope) |
