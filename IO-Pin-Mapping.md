@@ -81,7 +81,7 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 |-------|---------|--------------| 
 |PF.04  |  ext    | COMP1_OUT    |
 
-### Pin-out Physical map
+### Physical Map
 
 ![IO extension pinout ](https://raw.githubusercontent.com/afconsult-south/dragonfly-fcb/master/doc-latex/images/Pin_out.PNG)
 
