@@ -3,10 +3,6 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 * **int = internal** means that the GPIO pin function is used by software but that the pin doesn't need an external connection because it's already wired on the STM32F3 board to something.
 * **ext = external** means that the GPIO pin function is wired to an external unit.
 
-![IO extension pinout ](https://raw.githubusercontent.com/afconsult-south/dragonfly-fcb/master/doc-latex/images/Pin_out.PNG)
-
-![STM32F3Discovery pinout ](http://www.element14.com/community/servlet/JiveServlet/showImage/102-55746-1-180544/STM32F3DISCOVERY+blk.png)
-
 ### PORT A
 | port  | Int/Ext |  Description |
 |-------|---------|--------------| 
@@ -84,3 +80,9 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | port  | Int/Ext |  Description |
 |-------|---------|--------------| 
 |PF.04  |  ext    | COMP1_OUT    |
+
+### Pin-out Physical map
+
+![IO extension pinout ](https://raw.githubusercontent.com/afconsult-south/dragonfly-fcb/master/doc-latex/images/Pin_out.PNG)
+
+![STM32F3Discovery pinout ](http://www.element14.com/community/servlet/JiveServlet/showImage/102-55746-1-180544/STM32F3DISCOVERY+blk.png)
