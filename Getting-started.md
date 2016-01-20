@@ -158,14 +158,16 @@ To communicate with the STM32F3Discovery FCB over a COM port, the _STM32 Virtual
 
 ### Linux
 Make sure the USB device is has correct permissions if the device /dev/ttyACM0 does not show up when connected.
- sudo vi /etc/udev/rules.d/99-stlink.rules
+    sudo vi /etc/udev/rules.d/99-stlink.rules
+
 with the following content
- ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", ENV{ID_MM_DEVICE_IGNORE}="1"
- ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", ENV{MTP_NO_PROBE}="1"
- ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", MODE="0666"
- ATTRS{idVendor}=="0483", ATTRS{idProduct}=="3748", MODE="0666"
+    ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", ENV{ID_MM_DEVICE_IGNORE}="1"
+    ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", ENV{MTP_NO_PROBE}="1"
+    ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", MODE="0666"
+    ATTRS{idVendor}=="0483", ATTRS{idProduct}=="3748", MODE="0666"
+
 and restart the daemon
-  sudo udevadm control --reload-rules
+     sudo udevadm control --reload-rules
 
 ## Terminal program
 1. Download and install Putty, Termite or equivalent program for serial COM port communication. Link to Termite: http://www.compuphase.com/software_termite.htm
