@@ -26,8 +26,8 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 | port  | Int/Ext |  Description |
 |-------|---------|--------------| 
 | PB.03 | int     | TRACESWO |
-| PB.06 | ext     | TIM3_CH1 (Receiver PWM input) |
-| PB.07 | ext     | TIM3_CH2 (Receiver PWM input) |
+| PB.04 | ext     | TIM3_CH1 (Receiver PWM input) |
+| PB.05 | ext     | TIM3_CH2 (Receiver PWM input) |
 | PB.12 | ext     | SPI2_NSS (SPI-2_NNN: communication with FMS) |
 | PB.13 | ext     | SPI2_SCK ditto |
 | PB.14 | ext     | SPI2_MISO ditto |
