@@ -83,4 +83,4 @@ This page lists the used MCU I/O pins STM32F303VC and their respective function.
 ![STM32F3Discovery pinout ](http://www.element14.com/community/servlet/JiveServlet/showImage/102-55746-1-180544/STM32F3DISCOVERY+blk.png)
 
 ### Extension Header Map
-![IO extension pinout ](https://raw.githubusercontent.com/afconsult-south/dragonfly-fcb/master/doc-latex/images/Pin_out.PNG)
+![IO extension pinout ](https://cloud.githubusercontent.com/assets/11966072/13566859/009ce9e6-e458-11e5-8229-08fd3d610c64.PNG)
