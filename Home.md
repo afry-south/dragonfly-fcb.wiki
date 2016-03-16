@@ -1,7 +1,13 @@
 # Dragonfly Flight Control Board
 
 ## Welcome 
-Welcome to the Dragonfly Flight Control Board Wiki! From now on, this is where the Dragonfly Flight Control Board source will be developed.
+Welcome to the Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed.
+
+Top-level repository
+* [Dragonfly](https://github.com/afconsult-south/dragonfly)
+
+Parallell repository
+* [Dragonfly FMS (Flight Management System)](https://github.com/afconsult-south/dragonfly-fms)
 
 ![Dragonfly](http://s1.postimg.org/8ecsbnxbz/IMG_20150921_143126.jpg)
 
