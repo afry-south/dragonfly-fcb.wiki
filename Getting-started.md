@@ -98,6 +98,10 @@ The source code is version controlled using git, hosted on github.com. Using a g
 
 `git clone https://github.com/afconsult-south/dragonfly-fcb.git [path/to/local/eclipse/workspace]/dragonfly-fcb`
 
+You also have to clone project _dragonfly_ to get some include files used by both FCB and FMS.
+
+`git clone https://github.com/afconsult-south/dragonfly.git [path/to/local/eclipse/workspace]/dragonfly`
+
 Alternatively, a git client with a GUI can be used, such as _SourceTree_. There is also a git plug-in (EGit) for Eclipse, which could be used for an even more Eclipse-integrated environment.
 
 ### EGit Eclipse plug-in for Git
