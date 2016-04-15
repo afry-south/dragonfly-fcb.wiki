@@ -18,7 +18,7 @@ Data transmission is handled by two separate tasks for data transmitted and rece
 * **USB and UART Tx tasks:** Pends on queue, pends on buffer that queue items refere to, reads data from queue item buffer then sends data over USB/UART.
 
 ## Command Line Interface
-Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_. A command consists of the command string and a number of parameters and ends with the newline character `\r` (`\r\n` also works). A list of all available commands are presented if the `help` command is entered. Henceforth in this page, the end of command character(s) will be implied.
+Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_. A command consists of the command string and a number of parameters and ends with the newline character `\r` (`\r\n` also works). A list of all available commands is presented if the `help` command is entered.
 
 ## Source
 * **usbd_cdc_if.c** - Provides the lower levels of USB CDC functionality with a communication interface. Contains two separate tasks. One task reads input data through a buffer, sends it to the CLI and outputs command responses to an output buffer and message queue. The other task empties the message queues and reads data from the output buffer.
