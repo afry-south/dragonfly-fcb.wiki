@@ -19,9 +19,9 @@ Received messages are parsed and executed by a _Command Line Interface (CLI)_ ma
 * **usb_cdc_cli.c** - Implements various commands and outputs command data back over USB.
 
 # Data serialization
-For some CLI commands, the data response can optionally be encoded with _Google Protocol Buffer_ (protobuffer) serialization (most often entering the parameter `p`). Each serialized response is started by a header which states the data message type (enum encoded as byte) and size (encoded as byte(s)).
+For some CLI commands, the data response can optionally be encoded with _Google Protocol Buffer_ (protobuffer) serialization (most often entering the parameter `p`). Each serialized response is started by a header which states the data message type (enum encoded as a single byte value) and size (encoded as byte(s)).
 
-For instance `get-receiver p` will get the receiver values encoded with protocol buffer (`get-receiver n` will print it as human-readable text). The response will be on the form `[01] B [encoded receiver values]`, where `01` is the receiver values enum, `B` is equivalent to 66 (ASCII) indicating size of data in this case.
+For instance `get-receiver p` will get the receiver values encoded with protocol buffer (`get-receiver n` will print it as human-readable text). The response in a terminal window will be on the form `[01][00]B[encoded receiver values]\r\n`, where `01` is the receiver values enum, `[00]B` is equivalent to 66 (ASCII) indicating size of data in this case.
 
 The Protocol Buffer implementation used for FCB is nanopb, which is a light-weight implementation design for use in memory-constrained systems. 
 
