@@ -14,8 +14,8 @@ The FCB communicates over USB as a client using the _Communications Device Class
 
 Data transmission is handled by two separate tasks for data transmitted and received. The data enters FIFO buffers protected by mutexes. Upon data transmission, references to messages entered in the FIFO buffer are stored in a queue on which the transmission thread pends on.
 
-* **USB Rx Task:** Pends on receive semaphore, enters data into FIFO buffer, enters reference to data in FIFO buffer into queue
-* **USB Tx Task:** Pends on queue, pends on buffer that queue items referes to, reads data from queue item buffer then sends data over USB
+* **USB and UART Rx tasks:** Pends on receive semaphore, enters data into FIFO buffer, enters reference to data in FIFO buffer into queue.
+* **USB and UART Tx tasks:** Pends on queue, pends on buffer that queue items refere to, reads data from queue item buffer then sends data over USB/UART.
 
 ## Command Line Interface
 Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_. A command consists of the command string and a number of parameters and ends with the newline character `\r` (`\r\n` also works). A list of all available commands are presented if the `help` command is entered. Henceforth in this page, the end of command character(s) will be implied.
