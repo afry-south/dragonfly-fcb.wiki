@@ -6,8 +6,8 @@ Read more about setting up your system for USB COM Port communication under the 
 ## Setting up communication over UART/RS232
 The UART communication can be debugged with a PC using a UART-RS232/USB converter such as the FTDI TTL-232r cable. The UART if configured as follows:
 
-*Baudrate: 115200
-*Data format: 8N1
+* Baudrate: 115200
+* Data format: 8N1
 
 ## Design overview
 The FCB communicates over USB as a client using the _Communications Device Class (CDC)_. The USB communication is implemented using the _STM32 USB Device Library_. Interacting with the library, an interface has been created with functions to initialize, receive and transmit data over USB.
