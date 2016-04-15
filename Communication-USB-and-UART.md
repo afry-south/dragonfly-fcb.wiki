@@ -12,7 +12,7 @@ Data transmission is handled by two separate tasks for data transmitted and rece
 * **USB Tx Task:** Pends on queue, pends on buffer that queue items referes to, reads data from queue item buffer then sends data over USB
 
 ## Command Line Interface
-Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_. A command consists of the command string and a number of parameters and ends with the newline character `\n` (`\r\n` also works). A list of all available commands are presented if the `help` command is entered. Henceforth in this page, the end of command character(s) will be implied.
+Received messages are parsed and executed by a _Command Line Interface (CLI)_ making use of the _FreeRTOS+CLI Library_. A command consists of the command string and a number of parameters and ends with the newline character `\r` (`\r\n` also works). A list of all available commands are presented if the `help` command is entered. Henceforth in this page, the end of command character(s) will be implied.
 
 ## Source
 * **usbd_cdc_if.c** - Provides the lower levels of USB CDC functionality with a communication interface. Contains two separate tasks. One task reads input data through a buffer, sends it to the CLI and outputs command responses to an output buffer and message queue. The other task empties the message queues and reads data from the output buffer.
@@ -21,7 +21,7 @@ Received messages are parsed and executed by a _Command Line Interface (CLI)_ ma
 # Data serialization
 For some CLI commands, the data response can optionally be encoded with _Google Protocol Buffer_ (protobuffer) serialization (most often entering the parameter `p`). Each serialized response is started by a header which states the data message type (enum encoded as a single byte value) and size (encoded as byte(s)).
 
-For instance `get-receiver p` will get the receiver values encoded with protocol buffer (`get-receiver n` will print it as human-readable text). The response in a terminal window will be on the form `[01][00]B[encoded receiver values]\r\n`, where `01` is the receiver values enum, `[00]B` is equivalent to 66 (ASCII) indicating size of data in this case.
+For instance `get-receiver p\r` will get the receiver values encoded with protocol buffer (`get-receiver n` will print it as human-readable text). The response in a terminal window will be on the form `[01][00]B[encoded receiver values]\r\n`, where `01` is the receiver values enum, `[00]B` is equivalent to 66 (ASCII) indicating size of data in this case.
 
 The Protocol Buffer implementation used for FCB is nanopb, which is a light-weight implementation design for use in memory-constrained systems. 
 
