@@ -1,7 +1,12 @@
-# USB COM Port
+# Serial Communication
 
 ## Settings up communication with USB over COM Port
 Read more about setting up your system for USB COM Port communication under the "Getting started" section of this Wiki.
+
+## Setting up communication over UART/RS232
+The UART communication can be debugged with a PC using a UART-RS232/USB converter such as the FTDI TTL-232r cable. The UART if configured as follows:
+*Baudrate: 115200
+*Data format: 8N1
 
 ## Design overview
 The FCB communicates over USB as a client using the _Communications Device Class (CDC)_. The USB communication is implemented using the _STM32 USB Device Library_. Interacting with the library, an interface has been created with functions to initialize, receive and transmit data over USB.
@@ -16,7 +21,8 @@ Received messages are parsed and executed by a _Command Line Interface (CLI)_ ma
 
 ## Source
 * **usbd_cdc_if.c** - Provides the lower levels of USB CDC functionality with a communication interface. Contains two separate tasks. One task reads input data through a buffer, sends it to the CLI and outputs command responses to an output buffer and message queue. The other task empties the message queues and reads data from the output buffer.
-* **usb_cdc_cli.c** - Implements various commands and outputs command data back over USB.
+* **uart.c** - Similar to its USB counterpart, this module configures and handles the UART and calls the CLI parser.
+* **com_cli.c** - Implements various commands and outputs command data back to CLI caller.
 
 # Data serialization
 For some CLI commands, the data response can optionally be encoded with _Google Protocol Buffer_ (protobuffer) serialization (most often entering the parameter `p`). Each serialized response is started by a header which states the data message type (enum encoded as a single byte value) and size (encoded as byte(s)).
