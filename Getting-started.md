@@ -157,6 +157,8 @@ If you get the following error message:
 
 try inserting the USB cable in to another port on your PC. The root cause is that the [ST-Link/V2 doesn't work well in USB 3.0 ports on Windows 7, but some ports in the PC aren't 3.0](http://www.mikrocontroller.net/topic/369229).
 
+If you're getting an error message containing `LIBUSB_ERROR_ACCESS`, then try running Eclipse as superuser: `sudo ./eclipse`
+
 # USB COM Port
 ## Drivers
 ### Windows
