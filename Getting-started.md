@@ -43,7 +43,7 @@ In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 * Enable print margin: Check the _Show print margin_ box and set the margin to 80
 
 ### Set code style formatter
-In the _Preferences_ menu, go to _C/C++ General->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _K&R_.
+In the _Preferences_ menu, go to _C/C++->Code style->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _K&R_.
 
 ### Build console settings
 In the _Preferences_ menu, go to _C/C++->Build->Console_.
@@ -52,7 +52,7 @@ In the _Preferences_ menu, go to _C/C++->Build->Console_.
 * Increase _Limit console output_ to 5000 lines.
 
 ### Enable launching of previously launched application
-In the _Preferences_ menu, go to _Run/Debug_. Under _Launch operation_, set _Always launch previously launched application_. This makes Eclipse use the previously launched debug configuration by default.
+In the _Preferences_ menu, go to _Run/Debug->Launching_. Under _Launch operation_, set _Always launch previously launched application_. This makes Eclipse use the previously launched debug configuration by default.
 
 # Installing the GCC ARM Embedded Toolchain
 Download and install the latest release of  the GCC ARM Embedded Toolchain from https://launchpad.net/gcc-arm-embedded
