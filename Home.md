@@ -1,7 +1,7 @@
 # Dragonfly Flight Control Board
 
 ## Welcome 
-Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed and maintained.
+Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed and maintained. It aims to provide a complete program for low-level flight control of a self-built quadcopter UAV system.
 
 ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contribution from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
 
