@@ -1,0 +1,3 @@
+# Daniels notes
+
+# Adams notes
