@@ -113,6 +113,8 @@ Alternatively, a git client with a GUI can be used, such as _SourceTree_. There 
 If your repository has already been cloned to the hard drive, go to `File->Import->Git->Projects from Git->Next->Existing local repository` and select the folder where the `.git` folder of your cloned repository resides.
 
 # Building the project
+Import the project to the Eclipse workspace by going to _File->Import..._ and selecting _General->Existing Projects into workspace_.
+
 If everything has been performed correctly at this stage, you should be able to build the project in Eclipse. Go to _Project->Build All_ to perform a build, or press `Ctrl B`
 
 As a sidenote, it is recommended to create your own working set to include only relevant files in the Eclipse project view.
