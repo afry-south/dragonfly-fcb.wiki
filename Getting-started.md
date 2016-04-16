@@ -37,7 +37,7 @@ In the _Preferences_ menu, go to _General->Workspace_
 ### Editor Settings
 In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 
-* Set tab width to 2
+* Set tab width to 4
 * Uses spaces instead of tabs: Check the _Insert spaces for tabs_ box
 * Enable line numbering: Check the _Show line numbering_ box
 * Enable print margin: Check the _Show print margin_ box and set the margin to 80
