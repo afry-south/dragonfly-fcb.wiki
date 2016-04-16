@@ -7,6 +7,8 @@ Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This 
 
 Visit the ÅF website at [www.afconsult.com](http://www.afconsult.com/)
 
+![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png)
+
 ## Linked Repositories
 Top-level repository
 * [Dragonfly](https://github.com/afconsult-south/dragonfly)
