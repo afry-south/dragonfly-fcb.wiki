@@ -18,7 +18,7 @@ The development environment setup presented is mainly aimed at Windows systems, 
 
 # Installing Eclipse CDT with GCC ARM Eclipse Plug-ins
 1. Make sure you have the latest version of Java installed on your computer.
-2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._). If you're using Linux do `sudo apt-get install eclipse eclipse-cdt g++` or equivalent
+2. Download the latest version of the _Eclipse CDT_ IDE package from https://eclipse.org/cdt/. If you previously have an Eclipse installation, make sure you have the _C/C++ Development Tools_ plug-in feature installed (go to _Help->Install new software..._). If you're using Linux do `sudo apt-get install eclipse eclipse-cdt` or equivalent.
 3. Install the _GNU ARM Eclipse Plug-ins_ by going to _Help->Install new software..._. In the _Install_ windows, press _Add..._ and fill in:
 <br>Name: _GNU ARM Eclipse Plug-ins_
 <br>Location: _http://gnuarmeclipse.sourceforge.net/updates_
