@@ -4,9 +4,9 @@
 Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed and maintained.
 
 ## Introduction
-Dragonfly is an internal competence enhancement project for ÅF employees. The goal is to combine technology fields from various fields including mechanics, electronics, physics, mathematics and software development in order to construct a complete and highly advanced quadrotor UAV system. 
+Dragonfly is an internal competence enhancement project for ÅF employees. The goal is to combine technology from various engineering fields in order to construct a complete and highly advanced quadrotor UAV system. 
 
-The Flight Control Board (FCB) firmware is responsible for low level control of quadrotor flight, focusing on embedded real-time system development coupled with control theory design and application.
+The Flight Control Board (FCB) firmware is responsible for low level flight control, focusing on embedded real-time system development coupled with control theory design and application.
 
 ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contribution from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
 
