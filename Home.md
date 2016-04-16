@@ -1,7 +1,12 @@
 # Dragonfly Flight Control Board
 
 ## Welcome 
-Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed and maintained. It aims to provide a complete program for low-level flight control of a self-built quadcopter UAV system.
+Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed and maintained.
+
+## Introduction
+Dragonfly is an internal competence enhancement project for ÅF employees. The goal is to combine technology fields from various fields including mechanics, electronics, physics, mathematics and software development in order to construct a complete and highly advanced quadrotor UAV system. 
+
+The Flight Control Board (FCB) firmware is responsible for low level control of quadrotor flight, focusing on embedded real-time system development coupled with control theory design and application.
 
 ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contribution from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
 
@@ -16,13 +21,6 @@ Top-level repository
 Parallell repository
 * [Dragonfly FMS (Flight Management System)](https://github.com/afconsult-south/dragonfly-fms)
 
-![Dragonfly](http://s1.postimg.org/8ecsbnxbz/IMG_20150921_143126.jpg)
-
-## Introduction
-Dragonfly is an internal competence enhancement project for ÅF employees. The goal is to combine technology fields from various fields including mechanics, electronics, physics, mathematics and software development in order to construct a quadrotor UAV system. 
-
-The Flight Control Board (FCB) firmware is responsible for low level control of quadrotor flight, focusing on embedded real-time system development coupled with control theory design and application.
-
 ## Getting started
 To get involved in the ÅF Dragonfly Flight Control Board project, visit the Wiki page on [Getting started](https://github.com/afconsult-south/dragonfly-fcb/wiki/Getting-started)
 
@@ -30,6 +28,8 @@ To get involved in the ÅF Dragonfly Flight Control Board project, visit the Wik
 * [Code Organisation - structure and coding conventions](CodeOrganisation)
 
 ### Design
+![Dragonfly](http://s1.postimg.org/8ecsbnxbz/IMG_20150921_143126.jpg)
+
 ### Tools
 See the [Tools, Tips & Tricks page](ToolTipsTricks). It has work instructions for tools used to develop FCB.
 
