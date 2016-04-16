@@ -1,7 +1,12 @@
 # Dragonfly Flight Control Board
 
 ## Welcome 
-Welcome to the Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed.
+Welcome to the ÅF Dragonfly Flight Control Board git repository and Wiki! This is where the Dragonfly Flight Control Board source is developed and maintained.
+
+ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contribution from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
+
+Visit the ÅF website at [www.afconsult.com](http://www.afconsult.com/)
+`![](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/AF_Logotype20141_Black.png)`
 
 Top-level repository
 * [Dragonfly](https://github.com/afconsult-south/dragonfly)
