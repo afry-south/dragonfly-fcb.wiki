@@ -8,7 +8,7 @@ Dragonfly is an internal competence enhancement project for ÅF employees. The g
 
 The Flight Control Board (FCB) firmware is responsible for low level flight control, focusing on embedded real-time system development coupled with control theory design and application.
 
-ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contribution from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
+ÅF is a major engineering consultancy firm based in Sweden. This project is driven by its southern region (mostly the Malmö office) with contributions from the Embedded Systems, IT Solutions and Mechanical Engineering departments.
 
 Visit the ÅF website at [www.afconsult.com](http://www.afconsult.com/)
 
