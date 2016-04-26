@@ -28,7 +28,7 @@ Received messages are parsed and executed by a _Command Line Interface (CLI)_ ma
 # Data serialization
 For some CLI commands, the data response can optionally be encoded with _Google Protocol Buffer_ (protobuffer) serialization (most often entering the parameter `p`). Each serialized response is started by a header which states the data message type ID (encoded as a single byte value), the size of encoded data (encoded as 2 bytes value, not including the end of message characters `\r\n`) and a 32-bit CRC (CRC-32-IEEE standard) of the encoded data (4 bytes).
 
-`[ID 1 byte][Length 2 bytes][CRC 2 bytes][Encoded data n bytes]\r\n`
+`[ID 1 byte][Length 2 bytes][CRC 4 bytes][Encoded data n bytes]\r\n`
 
 For instance `get-receiver p\r` will get the receiver values encoded with protocol buffer (`get-receiver n\r` will print it as human-readable text). The response in a terminal window will be on the form `[01][00]B3C23~j3([encoded receiver values]\r\n`, where `[01]` is the receiver values enum, `[00]B` is equivalent to 66 (ASCII) indicating size of data in this case and `B3C23~j3` is the CRC taken over the encoded data.
 
