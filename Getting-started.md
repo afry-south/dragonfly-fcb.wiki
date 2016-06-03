@@ -125,7 +125,7 @@ As a sidenote, it is recommended to create your own working set to include only 
 To program the STM32F3Discovery board, the following is needed:
 * The latest _ST-Link/V2 Drivers_ (Windows executable)
 * The _STM32 ST-Link Utility_
-Both are available on ST's site.
+Both are available on ST's site: [Link to ST](http://www.st.com/content/st_com/en/products/development-tools/hardware-development-tools/development-tool-hardware-for-mcus/debug-hardware-for-mcus/debug-hardware-for-stm32-mcus/st-link-v2.html)
 
 After building the project, an executable file should be available in the current configuration folder (Debug for instance). This is the executable that can now be programmed to the board microcontroller using the ST-Link/V2 SWD interface. This is done by:
 
