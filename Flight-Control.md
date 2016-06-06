@@ -9,8 +9,12 @@ Both classical and parallell PID controller forms have been discretized (using E
 
 http://www.control.lth.se/Education/EngineeringProgram/FRTN01/course-material-2015.html
 
+See the documentation for more details.
+
 # Kalman State Estimation
-Using model where gyroscope measurements acts as system input in prediction part of filter. Angle approximation made from accelerometer is used for correction part of filter.
+A standard Kalman filter has been implemented to estimate the attitude/orientation of the UAV. In order to estimate each angle, it fuses data from accelerometer, gyroscope and magnetometer with a prediction model to obtain a much better indication of the system states. Internally, it uses a slowly-changing bias state to account for the gyroscope bias drift. The real-time implementation has been performed in such a way that it is event-driven where the different parts of the filter is triggered when new sensor data is available and "fresh" or when a periodic time-event occurs.
+
+See the documentation for more details.
 
 # Motor Control
 The control algotihms outputs are considered in terms of forces and moments around the quadrotor CoG. Using datasheet information from the motor and propeller provider, the following maps between thrust force and motor signal values  x=[0, 65535] has been performed. Similar mapping has also been done for the rotor drag torque based on aerodynamic theory equations. These mapping could be further improved if a lab setup was done where we could measure rotor thrust force, torque, rpm and motor signal value.
