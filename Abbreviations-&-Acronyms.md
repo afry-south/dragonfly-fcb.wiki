@@ -43,6 +43,7 @@ SLAM | Simultaneous Location And Mapping Computer Vision Algorithm
 SPI | Serial Peripheral Interface
 SWD | Serial Wire Debug
 SYSCLK | System Clock
+UART | Universal Asynchronous Receiver/Transmitter 
 UAV | Unmanned Aerial Vehicle
 VCP | Virtual Com Port
 WIP | Work in progress
