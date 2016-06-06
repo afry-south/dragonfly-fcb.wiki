@@ -47,5 +47,5 @@ Filter http://liu.diva-portal.org/smash/get/diva2:627864/FULLTEXT01.pdf
 * Linus Helgesson, Pitch and roll estimating Kalman filter for stabilizing quadrocopters http://www.linushelgesson.se/2012/04/pitch-and-roll-estimating-kalman-filter-for-stabilizing-quadrocopters/
 
 # Other
-* Rolef Schmidt, Sphere fitting sensor calibration https://chionophilous.wordpress.com/
+* Rolfe Schmidt, Sphere fitting sensor calibration https://chionophilous.wordpress.com/
 * MaxSonar Operation on a Multi-Copter http://www.maxbotix.com/articles/067.htm
