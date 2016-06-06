@@ -44,7 +44,8 @@ Documents useful to the Dragonfly project are listed on this page. For ÅF emplo
 Filter http://liu.diva-portal.org/smash/get/diva2:627864/FULLTEXT01.pdf
 * A practical approach to Kalman filter and how to implement it http://blog.tkjelectronics.dk/2012/09/a-practical-approach-to-kalman-filter-and-how-to-implement-it/
 * Fundamentals of Attitude Estimation http://www.chrobotics.com/library/attitude-estimation
+* Linus Helgesson, Pitch and roll estimating Kalman filter for stabilizing quadrocopters http://www.linushelgesson.se/2012/04/pitch-and-roll-estimating-kalman-filter-for-stabilizing-quadrocopters/
 
 # Other
-* Rolf Schmidt, Sphere fitting sensor calibration https://chionophilous.wordpress.com/
+* Rolef Schmidt, Sphere fitting sensor calibration https://chionophilous.wordpress.com/
 * MaxSonar Operation on a Multi-Copter http://www.maxbotix.com/articles/067.htm
