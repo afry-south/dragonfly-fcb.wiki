@@ -37,7 +37,7 @@ See the [Tools, Tips & Tricks page](ToolTipsTricks). It has work instructions fo
 The Flight Control board is implemented on an STM32F3Discovery evaluation board which features on-board gyro, accelerometer and magnetometer sensors along with a USB interface, on-board programmer/debugger and more. The microcontroller is based on the ARM Cortex-M4 core. See the [STM32F3Discovery](STM32F3Discovery) page, there are links and specifications on that page.
 
 ## See also
-* table of [Abbreviations & Acronyms](AbbreviationsAcronyms)
+* table of [Abbreviations & Acronyms](Abbreviations&Acronyms)
 
 ## Contact
 Daniel Stenberg
