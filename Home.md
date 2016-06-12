@@ -21,6 +21,10 @@ Top-level repository
 Parallell repository
 * [Dragonfly FMS (Flight Management System)](https://github.com/afconsult-south/dragonfly-fms)
 
+## For ÅF employees
+Internal project site: https://one.afconsult.com/projects/38671/default.aspx
+Unit site: https://one.afconsult.com/units/professional/Dragonfly%20-%20quadcopter/default.aspx
+
 ## Getting started
 To get involved in the ÅF Dragonfly Flight Control Board project, visit the Wiki page on [Getting started](https://github.com/afconsult-south/dragonfly-fcb/wiki/Getting-started)
 
