@@ -49,3 +49,4 @@ Filter http://liu.diva-portal.org/smash/get/diva2:627864/FULLTEXT01.pdf
 # Other
 * Rolfe Schmidt, Sphere fitting sensor calibration https://chionophilous.wordpress.com/
 * MaxSonar Operation on a Multi-Copter http://www.maxbotix.com/articles/067.htm
+* CH Robotics: Sensors of Orientation Estimation http://www.chrobotics.com/library/sensors-for-estimation
