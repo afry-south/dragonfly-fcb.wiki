@@ -1,5 +1,7 @@
 This page describes general information about how we use the gyroscope, acceleroeter and magnetometer sensors in Dragonfly FCB, there's a [list of references](https://github.com/afconsult-south/dragonfly-fcb/wiki/Sensors#references) at the bottom of the page.
 
+Some basic information about the operational principles of the on-board sensor can be found here: http://www.chrobotics.com/library/sensors-for-estimation
+
 ## Axes orientation
 The below diagram describes how the sensor and their respective axes are releated to the body frame of the quadcopter. It has been created from a [.dia file in the repository](https://github.com/afconsult-south/dragonfly-fcb/blob/master/doc-latex/images/src/CoordinateFrames.dia).
 
