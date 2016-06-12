@@ -1,7 +1,6 @@
 # Daniels notes
 
 ## Misc
-* Calculate Moment of inertia (approx.) and Mass of quadrotor UAV. Could these be identified online somehow? Or determined by experiment?
 * Make number of motors, location of motors etc. configurable.
 * Automatic identification of thrust, drag moment etc.
 * Uses of DMA to set/read PWM?
