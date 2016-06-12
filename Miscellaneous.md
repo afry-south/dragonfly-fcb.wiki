@@ -33,6 +33,7 @@
 ### State estimation
 * Kalman various setups
 * Extended Kalman, Sigma-Point Kalman, Unscented Kalman
+* Kalman filter using DCM propagation
 * True multi-sensor sensor fusion based on Kalman proof
 * Complementary filter
 
