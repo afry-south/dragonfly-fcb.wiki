@@ -1,4 +1,4 @@
-Dragonfly uses the `K&R`coding style setting in Eclipse, standard indent is 2 spaces.
+Dragonfly uses the `K&R`coding style setting in Eclipse, standard indent is 4 spaces.
 
 
 ## Data Types
