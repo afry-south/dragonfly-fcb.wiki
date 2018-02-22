@@ -198,7 +198,7 @@ If communication has been established, entering `help` will show a list of avail
 3. Download the packs for _STM32F3 Series_ under STMicroelectronics by opening the packs folder installing the content (right click and press install).
 4. Associate the project with the STM32F3Discovery device by going to project _Properties->C/C++ Build->Settings/Devices_ and selecting _STM32F3-Discovery_ under _Boards_. 
 
-# QEMU system emulator (not yet used)
+# QEMU system emulator (Currently, the STM32F3 board is not supported!)
 IMPORTANT NOTE: GNU ARM Eclipse QEMU does not seem to support our board at the moment... However, development seems to be under way and hopefully won't be too long before the amount of supported board is expanded for ARM Cortex-Mx cores.
 
 Note: Before installing and configuring QEMU, the GNU ARM Eclipse Packs Plug-in must already be installed and configured. See the topic on _Adding peripheral register debug with GNU ARM Eclipse Packs Plug-in_ in this Wiki page.
