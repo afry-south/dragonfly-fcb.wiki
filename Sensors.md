@@ -1,4 +1,4 @@
-This page describes general information about how we use the gyroscope, acceleroeter and magnetometer sensors in Dragonfly FCB, there's a [list of references](https://github.com/afconsult-south/dragonfly-fcb/wiki/Sensors#references) at the bottom of the page.
+This page describes general information about how we use the gyroscope, acceleroeter and magnetometer sensors in AJR FCB, there's a [list of references](https://github.com/afconsult-south/dragonfly-fcb/wiki/Sensors#references) at the bottom of the page.
 
 Some basic information about the operational principles of the on-board sensor can be found here: http://www.chrobotics.com/library/sensors-for-estimation
 
